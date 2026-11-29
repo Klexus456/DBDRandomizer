@@ -1,0 +1,602 @@
+@page "/manual"
+
+@using DBDRandomizerWeb.Manual
+@using DBDRandomizerWeb.Services
+
+@* Esta página no carga ningún JSON del juego (salvo al importar),
+   así sigue funcionando aunque los datos estén desactualizados. *@
+
+<PageTitle>A prueba de updates</PageTitle>
+
+<div class="manual-page">
+
+    <header class="manual-header">
+        <h1>A PRUEBA DE UPDATES</h1>
+        <p>Randomizador por números (créditos a Franco)</p>
+    </header>
+
+    @if (!loaded)
+    {
+        <p class="manual-center">Cargando configuración...</p>
+    }
+    else
+    {
+        <div class="manual-content">
+
+            <div class="tabs">
+                <button class="tab survivor @(tab == Tab.Survivor ? "active" : "")" @onclick="() => tab = Tab.Survivor">SOBREVIVIENTE</button>
+                <button class="tab killer @(tab == Tab.Killer ? "active" : "")" @onclick="() => tab = Tab.Killer">ASESINO</button>
+                <button class="tab @(tab == Tab.Settings ? "active" : "")" @onclick="() => tab = Tab.Settings">CONFIGURACIÓN</button>
+            </div>
+
+            @if (tab == Tab.Settings)
+            {
+                @SettingsView()
+            }
+            else
+            {
+                @ResultView(tab == Tab.Survivor)
+            }
+
+        </div>
+    }
+
+</div>
+
+@code
+{
+    private enum Tab { Survivor, Killer, Settings }
+
+    private const int SkinParts = 3;
+
+    // Lo sorteado para un rol. Las cantidades de skins y de addons de
+    // sobreviviente dependen de lo que salió, así que no se guardan.
+    private class RoleState
+    {
+        public bool HasResult;
+        public ManualRoll? Character;
+        public ManualRoll? Item;
+        public ManualRoll? Offering;
+        public ManualRoll[]? Perks;
+        public ManualRoll[]? Addons;
+        public ManualRoll?[] Skins = new ManualRoll?[SkinParts];
+        public int[] SkinCounts = new int[SkinParts];
+        public int ItemAddonCount;
+    }
+
+    [Inject] private IJSRuntime JS { get; set; } = default!;
+    [Inject] private HttpClient Http { get; set; } = default!;
+    [Inject] private LocalStorageService MainStorage { get; set; } = default!;
+
+    private readonly ManualRandomizer randomizer = new();
+    private ManualStorage storage = default!;
+    private ManualConfig config = new();
+    private bool loaded;
+    private Tab tab = Tab.Survivor;
+
+    private RoleState survivor = new();
+    private RoleState killer = new();
+
+    private ManualImport? pendingImport;
+    private bool importing;
+    private bool confirmReset;
+    private string message = "";
+
+    protected override async Task OnInitializedAsync()
+    {
+        storage = new ManualStorage(JS);
+        config = await storage.Load();
+        loaded = true;
+    }
+
+    // =========================================================
+    // SORTEOS
+    // =========================================================
+
+    private void RandomizeAll(bool isSurvivor)
+    {
+        ManualRoleConfig c = Config(isSurvivor);
+        RoleState state = State(isSurvivor);
+
+        state.HasResult = true;
+        if (c.UseCharacter) RollCharacter(c, state);
+        if (c.UseSkin) RollSkins(state);
+        if (c.UsePerks) RollPerks(c, state);
+        if (isSurvivor && c.UseItem) RollItem(c, state);
+        if (c.UseAddons) RollAddons(isSurvivor, c, state);
+        if (c.UseOffering) RollOffering(c, state);
+    }
+
+    private void RollCharacter(ManualRoleConfig c, RoleState state)
+    {
+        ManualRoll? previous = state.Character;
+        state.Character = randomizer.Number(c.CharacterCount);
+
+        // Otro personaje tiene otra cantidad de skins.
+        if (previous != state.Character)
+        {
+            state.SkinCounts = new int[SkinParts];
+            state.Skins = new ManualRoll?[SkinParts];
+        }
+    }
+
+    private void RerollCharacter(ManualRoleConfig c, RoleState state)
+    {
+        RollCharacter(c, state);
+        if (c.UseSkin) RollSkins(state);
+    }
+
+    private void RollSkins(RoleState state)
+    {
+        for (int i = 0; i < SkinParts; i++) RollSkin(state, i);
+    }
+
+    private void RollSkin(RoleState state, int part) =>
+        state.Skins[part] = randomizer.Number(state.SkinCounts[part]);
+
+    private void SetSkinCount(RoleState state, int part, int count)
+    {
+        state.SkinCounts[part] = count;
+        RollSkin(state, part);
+    }
+
+    private void RollPerks(ManualRoleConfig c, RoleState state) =>
+        state.Perks = randomizer.Slots(c.PerkCount, ManualRoleConfig.PerkSlots, c.PerkEmptyChance, c.MaxEmptyPerks);
+
+    private void RollItem(ManualRoleConfig c, RoleState state)
+    {
+        ManualRoll? previous = state.Item;
+        state.Item = randomizer.NumberOrEmpty(c.ItemCount, c.ItemEmptyChance);
+
+        // Otro item puede tener otra cantidad de addons.
+        if (previous != state.Item)
+        {
+            state.ItemAddonCount = 0;
+            state.Addons = null;
+        }
+    }
+
+    private void RerollItem(ManualRoleConfig c, RoleState state)
+    {
+        RollItem(c, state);
+        if (c.UseAddons) RollAddons(true, c, state);
+    }
+
+    private static int AddonCount(bool isSurvivor, ManualRoleConfig c, RoleState state) =>
+        isSurvivor ? state.ItemAddonCount : c.AddonCount;
+
+    private void RollAddons(bool isSurvivor, ManualRoleConfig c, RoleState state) =>
+        state.Addons = randomizer.Slots(AddonCount(isSurvivor, c, state), ManualRoleConfig.AddonSlots, c.AddonEmptyChance, c.MaxEmptyAddons);
+
+    private void SetItemAddonCount(ManualRoleConfig c, RoleState state, int count)
+    {
+        state.ItemAddonCount = count;
+        RollAddons(true, c, state);
+    }
+
+    private void RollOffering(ManualRoleConfig c, RoleState state) =>
+        state.Offering = randomizer.NumberOrEmpty(c.OfferingCount, c.OfferingEmptyChance);
+
+    private ManualRoleConfig Config(bool isSurvivor) => isSurvivor ? config.Survivor : config.Killer;
+
+    private RoleState State(bool isSurvivor) => isSurvivor ? survivor : killer;
+
+    // =========================================================
+    // CONFIGURACIÓN
+    // =========================================================
+
+    // Todo cambio se guarda solo. Los resultados anteriores se descartan
+    // porque podrían no respetar la configuración nueva.
+    private async Task Change(Action change)
+    {
+        change();
+        config.Normalize();
+        survivor = new();
+        killer = new();
+        pendingImport = null;
+        confirmReset = false;
+        message = "";
+        await storage.Save(config);
+    }
+
+    private async Task PrepareImport(bool includeCounts)
+    {
+        importing = true;
+        pendingImport = null;
+        message = "";
+
+        try
+        {
+            pendingImport = await ManualImporter.Import(Http, MainStorage, config, includeCounts);
+        }
+        catch (Exception ex)
+        {
+            message = $"No se pudo importar ({ex.Message}). Podés cargar los valores a mano.";
+        }
+
+        importing = false;
+    }
+
+    private async Task ApplyImport()
+    {
+        ManualConfig imported = pendingImport!.Config;
+        await Change(() => config = imported);
+        message = "Importación aplicada. Podés editar cualquier valor.";
+    }
+
+    private async Task LoadFile(InputFileChangeEventArgs e)
+    {
+        try
+        {
+            using StreamReader reader = new(e.File.OpenReadStream(maxAllowedSize: 100_000));
+            ManualConfig fromFile = ManualStorage.FromJson(await reader.ReadToEndAsync());
+            await Change(() => config = fromFile);
+            message = "Configuración cargada.";
+        }
+        catch (Exception ex) when (ex is System.Text.Json.JsonException or IOException)
+        {
+            message = "Ese archivo no es una configuración válida del modo a prueba de updates.";
+        }
+    }
+
+    private async Task Reset()
+    {
+        await Change(() => config = new ManualConfig());
+        message = "Configuración restablecida.";
+    }
+
+    private string DownloadHref =>
+        "data:application/json;charset=utf-8," + Uri.EscapeDataString(ManualStorage.ToJson(config));
+
+    // =========================================================
+    // VISTA: RESULTADOS
+    // =========================================================
+
+    private string CharacterText(ManualRoll roll)
+    {
+        var (row, column) = ManualRandomizer.CharacterPosition(roll.Value, config.CharactersPerRow);
+        return $"Fila {row} · Columna {column}";
+    }
+
+    private string PerkText(ManualRoll roll)
+    {
+        var (page, row, column) = ManualRandomizer.PerkPosition(roll.Value, config.PerkColumns, config.PerkRows);
+        return $"Página {page} · Fila {row} · Columna {column}";
+    }
+
+    private static string GridText(ManualRoll roll, ManualGrid grid)
+    {
+        var (page, row, column) = ManualRandomizer.PerkPosition(roll.Value, grid.Columns, grid.Rows);
+        return $"Página {page} · Fila {row} · Columna {column}";
+    }
+
+    private RenderFragment Value(ManualRoll? roll, Func<ManualRoll, string>? detail = null) => __builder =>
+    {
+        if (roll is null)
+        {
+            <p class="missing">Falta cargar la cantidad</p>
+        }
+        else if (roll.Value.IsEmpty)
+        {
+            <p class="empty">Vacío</p>
+        }
+        else
+        {
+            <p class="number">@roll.Value.Value</p>
+            @if (detail != null)
+            {
+                <p class="detail">@detail(roll.Value)</p>
+            }
+        }
+    };
+
+    private RenderFragment ResultView(bool isSurvivor) => __builder =>
+    {
+        ManualRoleConfig c = Config(isSurvivor);
+        RoleState state = State(isSurvivor);
+        string role = isSurvivor ? "SOBREVIVIENTE" : "ASESINO";
+        string[] parts = isSurvivor
+            ? new[] { "Cabeza", "Torso", "Pantalones" }
+            : new[] { "Cabeza", "Cuerpo", "Arma" };
+
+        <button class="main-button" @onclick="() => RandomizeAll(isSurvivor)">RANDOMIZAR @role</button>
+
+        @if (config.ShowHelp)
+        {
+            <p class="help">Los números se cuentan en el orden en que aparecen en el juego, de izquierda a derecha y de arriba hacia abajo.</p>
+        }
+
+        @if (!state.HasResult)
+        {
+            return;
+        }
+
+        @if (c.UseCharacter)
+        {
+            <section class="panel">
+                <div class="panel-header">
+                    <h3>PERSONAJE</h3>
+                    <button class="reroll" title="Randomizar personaje" @onclick="() => RerollCharacter(c, state)">↻</button>
+                </div>
+                <div class="card">@Value(state.Character, CharacterText)</div>
+            </section>
+        }
+
+        @if (c.UseSkin)
+        {
+            <section class="panel">
+                <div class="panel-header"><h3>SKIN</h3></div>
+                @if (config.ShowHelp)
+                {
+                    <p class="help">Entrá al personaje que salió y cargá cuántas piezas tenés de cada una.</p>
+                }
+                <div class="grid three">
+                    @for (int i = 0; i < SkinParts; i++)
+                    {
+                        int part = i;
+                        <div class="card" @key="part">
+                            <span class="card-title">@parts[part]</span>
+                            <NumberField Label="Cantidad" Value="state.SkinCounts[part]"
+                                         ValueChanged="v => SetSkinCount(state, part, v)" />
+                            @Value(state.Skins[part])
+                            <button class="reroll" title="Randomizar esta pieza" @onclick="() => RollSkin(state, part)">↻</button>
+                        </div>
+                    }
+                </div>
+            </section>
+        }
+
+        @if (c.UsePerks)
+        {
+            <section class="panel">
+                <div class="panel-header">
+                    <h3>PERKS</h3>
+                    <button class="reroll" title="Randomizar las 4 perks" @onclick="() => RollPerks(c, state)">↻ TODAS</button>
+                </div>
+                @if (state.Perks == null)
+                {
+                    @Value(null)
+                }
+                else
+                {
+                    <div class="grid four">
+                        @for (int i = 0; i < state.Perks.Length; i++)
+                        {
+                            int index = i;
+                            <div class="card">
+                                @Value(state.Perks[index], PerkText)
+                                <button class="reroll" title="Randomizar esta perk"
+                                        @onclick="() => randomizer.RerollSlot(state.Perks!, index, c.PerkCount, c.PerkEmptyChance, c.MaxEmptyPerks)">↻</button>
+                            </div>
+                        }
+                    </div>
+                }
+            </section>
+        }
+
+        @if (isSurvivor && c.UseItem)
+        {
+            <section class="panel">
+                <div class="panel-header">
+                    <h3>ITEM</h3>
+                    <button class="reroll" title="Randomizar item" @onclick="() => RerollItem(c, state)">↻</button>
+                </div>
+                <div class="card">@Value(state.Item)</div>
+            </section>
+        }
+
+        @* Si el item salió vacío, no hay addons para sortear. *@
+        @if (c.UseAddons && !(isSurvivor && c.UseItem && state.Item is { IsEmpty: true }))
+        {
+            <section class="panel">
+                <div class="panel-header">
+                    <h3>ADDONS</h3>
+                    <button class="reroll" title="Randomizar los 2 addons" @onclick="() => RollAddons(isSurvivor, c, state)">↻ TODOS</button>
+                </div>
+                @if (isSurvivor)
+                {
+                    <NumberField Label="Addons que tenés para este item" Value="state.ItemAddonCount"
+                                 ValueChanged="v => SetItemAddonCount(c, state, v)" />
+                }
+                @if (state.Addons == null)
+                {
+                    @Value(null)
+                }
+                else
+                {
+                    <div class="grid two">
+                        @for (int i = 0; i < state.Addons.Length; i++)
+                        {
+                            int index = i;
+                            <div class="card">
+                                @Value(state.Addons[index], r => GridText(r, isSurvivor ? config.SurvivorAddonGrid : config.KillerAddonGrid))
+                                <button class="reroll" title="Randomizar este addon"
+                                        @onclick="() => randomizer.RerollSlot(state.Addons!, index, AddonCount(isSurvivor, c, state), c.AddonEmptyChance, c.MaxEmptyAddons)">↻</button>
+                            </div>
+                        }
+                    </div>
+                }
+            </section>
+        }
+
+        @if (c.UseOffering)
+        {
+            <section class="panel">
+                <div class="panel-header">
+                    <h3>OFRENDA</h3>
+                    <button class="reroll" title="Randomizar ofrenda" @onclick="() => RollOffering(c, state)">↻</button>
+                </div>
+                <div class="card">@Value(state.Offering, r => GridText(r, config.OfferingGrid))</div>
+            </section>
+        }
+    };
+
+    // =========================================================
+    // VISTA: CONFIGURACIÓN
+    // =========================================================
+
+    private RenderFragment Toggle(string label, bool value, Action<bool> set) => __builder =>
+    {
+        <label class="toggle">
+            <input type="checkbox" checked="@value"
+                   @onchange="e => Change(() => set((bool)e.Value!))" />
+            <span>@label</span>
+        </label>
+    };
+
+    private RenderFragment Number(string label, int value, Action<int> set, int max = ManualRoleConfig.MaxCount, string suffix = "") => __builder =>
+    {
+        <NumberField Label="@label" Value="value" Max="max" Suffix="@suffix"
+                     ValueChanged="v => Change(() => set(v))" />
+    };
+
+    private RenderFragment GridSettings(string title, ManualGrid grid) => __builder =>
+    {
+        <h4>@title</h4>
+        @Number("Columnas por página", grid.Columns, v => grid.Columns = v, 20)
+        @Number("Filas por página", grid.Rows, v => grid.Rows = v, 20)
+    };
+
+    private RenderFragment RoleSettings(bool isSurvivor) => __builder =>
+    {
+        ManualRoleConfig c = Config(isSurvivor);
+        int perPage = config.PerksPerPage;
+        int fullPages = c.PerkCount / perPage;
+        int lastPage = c.PerkCount % perPage;
+
+        <section class="panel">
+            <div class="panel-header"><h3>@(isSurvivor ? "SOBREVIVIENTE" : "ASESINO")</h3></div>
+
+            <h4>Qué randomizar</h4>
+            <div class="toggles">
+                @Toggle("Personaje", c.UseCharacter, v => c.UseCharacter = v)
+                @Toggle("Skin", c.UseSkin, v => c.UseSkin = v)
+                @Toggle("Perks", c.UsePerks, v => c.UsePerks = v)
+                @if (isSurvivor)
+                {
+                    @Toggle("Item", c.UseItem, v => c.UseItem = v)
+                }
+                @Toggle("Addons", c.UseAddons, v => c.UseAddons = v)
+                @Toggle("Ofrenda", c.UseOffering, v => c.UseOffering = v)
+            </div>
+
+            <h4>Cantidades</h4>
+            @Number("Personajes", c.CharacterCount, v => c.CharacterCount = v)
+            @Number("Páginas completas de perks", fullPages, v => c.PerkCount = v * perPage + lastPage)
+            @Number("Perks en la última página incompleta", lastPage, v => c.PerkCount = fullPages * perPage + v)
+            <p class="total">Total de perks: @c.PerkCount</p>
+            @if (isSurvivor)
+            {
+                @Number("Items", c.ItemCount, v => c.ItemCount = v)
+            }
+            else
+            {
+                @Number("Addons por asesino", c.AddonCount, v => c.AddonCount = v)
+            }
+            @Number("Ofrendas", c.OfferingCount, v => c.OfferingCount = v)
+
+            <h4>Slots vacíos</h4>
+            @Number("Probabilidad de perk vacía", c.PerkEmptyChance, v => c.PerkEmptyChance = v, 100, "%")
+            @Number("Máximo de perks vacías", c.MaxEmptyPerks, v => c.MaxEmptyPerks = v, ManualRoleConfig.PerkSlots)
+            @if (isSurvivor)
+            {
+                @Number("Probabilidad de item vacío", c.ItemEmptyChance, v => c.ItemEmptyChance = v, 100, "%")
+            }
+            @Number("Probabilidad de addon vacío", c.AddonEmptyChance, v => c.AddonEmptyChance = v, 100, "%")
+            @Number("Máximo de addons vacíos", c.MaxEmptyAddons, v => c.MaxEmptyAddons = v, ManualRoleConfig.AddonSlots)
+            @Number("Probabilidad de ofrenda vacía", c.OfferingEmptyChance, v => c.OfferingEmptyChance = v, 100, "%")
+        </section>
+    };
+
+    private RenderFragment SettingsView() => __builder =>
+    {
+        @if (message != "")
+        {
+            <p class="message" role="status">@message</p>
+        }
+
+        <section class="panel">
+            <div class="panel-header"><h3>IMPORTAR DE MI RANDOMIZADOR</h3></div>
+            <p class="help">Es opcional y solo lee: tu configuración principal no se modifica. Antes de aplicar vas a ver los cambios.</p>
+            <div class="actions">
+                <button class="action" disabled="@importing" @onclick="() => PrepareImport(true)">IMPORTAR TODO</button>
+                <button class="action" disabled="@importing" @onclick="() => PrepareImport(false)">SOLO PROBABILIDADES</button>
+            </div>
+
+            @if (importing)
+            {
+                <p>Leyendo configuración...</p>
+            }
+
+            @if (pendingImport != null)
+            {
+                <div class="import-preview">
+                    @if (pendingImport.Changes.Count == 0)
+                    {
+                        <p>No hay cambios: ya tenés esos valores.</p>
+                    }
+                    else
+                    {
+                        <ul>
+                            @foreach (string change in pendingImport.Changes)
+                            {
+                                <li>@change</li>
+                            }
+                        </ul>
+                    }
+                    @foreach (string note in pendingImport.Notes)
+                    {
+                        <p class="note">⚠ @note</p>
+                    }
+                    <div class="actions">
+                        @if (pendingImport.Changes.Count > 0)
+                        {
+                            <button class="action primary" @onclick="ApplyImport">APLICAR</button>
+                        }
+                        <button class="action" @onclick="() => pendingImport = null">CANCELAR</button>
+                    </div>
+                </div>
+            }
+        </section>
+
+        <p class="help">Los cambios se guardan solos en este navegador, separados de tu randomizador principal.</p>
+
+        <div class="settings-grid">
+            @RoleSettings(true)
+            @RoleSettings(false)
+        </div>
+
+        <section class="panel">
+            <div class="panel-header"><h3>GRILLAS DEL JUEGO</h3></div>
+            <p class="help">Cambialas solo si un update modifica cómo se muestran los menús.</p>
+            <h4>Personajes y perks</h4>
+            @Number("Personajes por fila", config.CharactersPerRow, v => config.CharactersPerRow = v, 20)
+            @Number("Columnas de perks por página", config.PerkColumns, v => config.PerkColumns = v, 20)
+            @Number("Filas de perks por página", config.PerkRows, v => config.PerkRows = v, 20)
+            @GridSettings("Addons de asesino", config.KillerAddonGrid)
+            @GridSettings("Addons de sobreviviente", config.SurvivorAddonGrid)
+            @GridSettings("Ofrendas", config.OfferingGrid)
+            @Toggle("Mostrar textos de ayuda al sortear", config.ShowHelp, v => config.ShowHelp = v)
+        </section>
+
+        <section class="panel">
+            <div class="panel-header"><h3>GUARDAR O CARGAR ARCHIVO</h3></div>
+            <div class="actions">
+                <a class="action" download="dbd-a-prueba-de-updates.json" href="@DownloadHref">DESCARGAR</a>
+                <label class="action">
+                    CARGAR ARCHIVO
+                    <InputFile OnChange="LoadFile" accept=".json" hidden />
+                </label>
+                @if (confirmReset)
+                {
+                    <button class="action primary" @onclick="Reset">CONFIRMAR: BORRAR TODO</button>
+                    <button class="action" @onclick="() => confirmReset = false">CANCELAR</button>
+                }
+                else
+                {
+                    <button class="action" @onclick="() => confirmReset = true">RESTABLECER</button>
+                }
+            </div>
+        </section>
+    };
+}

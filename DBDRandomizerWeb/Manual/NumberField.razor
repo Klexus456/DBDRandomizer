@@ -1,0 +1,23 @@
+<label class="number-field">
+    <span>@Label</span>
+    <span class="number-input">
+        <input type="number" inputmode="numeric" min="0" max="@Max" step="1"
+               @bind:get="Value" @bind:set="Set" />
+        @if (Suffix != "")
+        {
+            <span>@Suffix</span>
+        }
+    </span>
+</label>
+
+@code
+{
+    [Parameter] public string Label { get; set; } = "";
+    [Parameter] public int Value { get; set; }
+    [Parameter] public EventCallback<int> ValueChanged { get; set; }
+    [Parameter] public int Max { get; set; } = ManualRoleConfig.MaxCount;
+    [Parameter] public string Suffix { get; set; } = "";
+
+    private Task Set(int value) =>
+        ValueChanged.InvokeAsync(Math.Clamp(value, 0, Max));
+}

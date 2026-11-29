@@ -1,0 +1,28 @@
+.number-field {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 8px;
+    font-size: 13px;
+    color: #bbbbbb;
+}
+
+.number-input {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+input {
+    width: 78px;
+    padding: 6px 8px;
+    background: #0c0c0c;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: #eeeeee;
+    text-align: right;
+}
+
+input:focus {
+    outline: 1px solid #9b3030;
+}

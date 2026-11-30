@@ -1,4 +1,4 @@
-.search {
+.search-row ::deep .search {
     width: 100%;
     box-sizing: border-box;
     padding: 9px 12px;
@@ -7,7 +7,7 @@
     color: #eeeeee;
 }
 
-.search:focus {
+.search-row ::deep .search:focus {
     outline: 1px solid #9b3030;
 }
 

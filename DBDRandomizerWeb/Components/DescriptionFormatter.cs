@@ -23,6 +23,9 @@ public static class DescriptionFormatter
         ["{CITATION}"] = "#e7cda2"
     };
 
+    // Cada descripción se convierte una sola vez.
+    private static readonly Dictionary<string, MarkupString> Rendered = new();
+
     public static MarkupString Render(string? description)
     {
         if (string.IsNullOrWhiteSpace(description))
@@ -30,6 +33,19 @@ public static class DescriptionFormatter
             return new MarkupString("");
         }
 
+        lock (Rendered)
+        {
+            if (!Rendered.TryGetValue(description, out MarkupString html))
+            {
+                html = Rendered[description] = Convert(description);
+            }
+
+            return html;
+        }
+    }
+
+    private static MarkupString Convert(string description)
+    {
         string result = description;
 
         foreach (var color in Colors)

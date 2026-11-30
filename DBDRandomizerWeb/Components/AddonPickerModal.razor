@@ -6,11 +6,9 @@
 
     <Toolbar>
 
-        <input type="search"
-               class="search"
-               placeholder="Buscar addon..."
-               @bind="search"
-               @bind:event="oninput" />
+        <div class="search-row">
+            <SearchBox @bind-Value="search" Type="search" CssClass="search" Placeholder="Buscar addon..." />
+        </div>
 
         @{ List<Addon> visible = Visible().ToList(); }
 
@@ -41,7 +39,7 @@
                     <input type="checkbox"
                            checked="@IsEnabled(addon)"
                            @onchange="() => Toggle(addon)" />
-                    <img src="@addon.Image" alt="@addon.Name" loading="lazy" />
+                    <img src="@addon.Image" alt="@addon.Name" loading="lazy" decoding="async" />
                     <div class="info">
                         <strong>@addon.Name</strong>
                         <span class="rarity">@addon.Rarity</span>
@@ -66,9 +64,13 @@
 
     private string search = "";
 
+    private HashSet<int> disabled = new();
+
     protected override void OnInitialized() => search = InitialSearch;
 
-    private bool IsEnabled(Addon addon) => !DisabledIds.Contains(addon.Id);
+    protected override void OnParametersSet() => disabled = DisabledIds.ToHashSet();
+
+    private bool IsEnabled(Addon addon) => !disabled.Contains(addon.Id);
 
     private IEnumerable<Addon> Visible() =>
         Addons.Where(a => SkinDisplay.Matches(a.Name, search));
@@ -78,17 +80,17 @@
 
     private async Task SetEnabled(IEnumerable<Addon> addons, bool enabled)
     {
-        foreach (Addon addon in addons.ToList())
+        List<int> ids = addons.Select(x => x.Id).ToList();
+        HashSet<int> changed = ids.ToHashSet();
+
+        DisabledIds.RemoveAll(changed.Contains);
+
+        if (!enabled)
         {
-            if (enabled)
-            {
-                DisabledIds.RemoveAll(id => id == addon.Id);
-            }
-            else if (!DisabledIds.Contains(addon.Id))
-            {
-                DisabledIds.Add(addon.Id);
-            }
+            DisabledIds.AddRange(ids);
         }
+
+        disabled = DisabledIds.ToHashSet();
 
         await OnChanged.InvokeAsync();
     }

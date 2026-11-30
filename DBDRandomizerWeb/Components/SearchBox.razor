@@ -1,0 +1,46 @@
+@* Buscador que avisa recién cuando se deja de escribir un instante.
+   Mientras se escribe solo se vuelve a dibujar este componente, no la página. *@
+@implements IDisposable
+
+<input type="@Type"
+       class="@CssClass"
+       placeholder="@Placeholder"
+       aria-label="@Placeholder"
+       @bind="text"
+       @bind:event="oninput"
+       @bind:after="NotifyAfterPause" />
+
+@code
+{
+    private const int PauseMilliseconds = 180;
+
+    [Parameter] public string Value { get; set; } = "";
+    [Parameter] public EventCallback<string> ValueChanged { get; set; }
+    [Parameter] public string Placeholder { get; set; } = "";
+    [Parameter] public string Type { get; set; } = "text";
+    [Parameter] public string? CssClass { get; set; }
+
+    private string text = "";
+    private CancellationTokenSource? pending;
+
+    protected override void OnInitialized() => text = Value;
+
+    private async Task NotifyAfterPause()
+    {
+        pending?.Cancel();
+        CancellationTokenSource current = pending = new();
+
+        try
+        {
+            await Task.Delay(PauseMilliseconds, current.Token);
+        }
+        catch (TaskCanceledException)
+        {
+            return;
+        }
+
+        await ValueChanged.InvokeAsync(text);
+    }
+
+    public void Dispose() => pending?.Cancel();
+}

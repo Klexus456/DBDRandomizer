@@ -70,10 +70,29 @@ public static class SkinDisplay
         return string.Join(' ', words);
     }
 
+    // Normalizar es lento en el navegador y los nombres se repiten en cada
+    // dibujo, así que cada resultado se calcula una sola vez.
+    private static readonly Dictionary<string, string> Normalized = new();
+
     // Para buscar sin importar mayúsculas ni tildes.
-    public static string Normalize(string text) =>
+    public static string Normalize(string text)
+    {
+        text ??= "";
+
+        lock (Normalized)
+        {
+            if (!Normalized.TryGetValue(text, out string? result))
+            {
+                result = Normalized[text] = RemoveAccents(text);
+            }
+
+            return result;
+        }
+    }
+
+    private static string RemoveAccents(string text) =>
         string.Concat(
-            (text ?? "")
+            text
                 .Trim()
                 .Replace('’', '\'')
                 .Normalize(NormalizationForm.FormD)

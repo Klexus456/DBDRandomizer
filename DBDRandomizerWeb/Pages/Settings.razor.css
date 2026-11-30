@@ -196,9 +196,9 @@
     margin-bottom: 15px;
 }
 
-.item-search input,
-.skin-search input,
-.perk-search input {
+.item-search ::deep input,
+.skin-search ::deep input,
+.perk-search ::deep input {
     width: 100%;
 
     height: 40px;
@@ -226,21 +226,21 @@
         box-shadow 0.15s ease;
 }
 
-.item-search input::placeholder,
-.skin-search input::placeholder,
-.perk-search input::placeholder {
+.item-search ::deep input::placeholder,
+.skin-search ::deep input::placeholder,
+.perk-search ::deep input::placeholder {
     color: #666666;
 }
 
-.item-search input:hover,
-.skin-search input:hover,
-.perk-search input:hover {
+.item-search ::deep input:hover,
+.skin-search ::deep input:hover,
+.perk-search ::deep input:hover {
     border-color: #4d4d4d;
 }
 
-.item-search input:focus,
-.skin-search input:focus,
-.perk-search input:focus {
+.item-search ::deep input:focus,
+.skin-search ::deep input:focus,
+.perk-search ::deep input:focus {
     background-color: #151515;
 
     border-color: #777777;
@@ -1615,9 +1615,9 @@ body {
    SEARCH - GENERAL
    ========================================================= */
 
-.item-search input,
-.skin-search input,
-.perk-search input {
+.item-search ::deep input,
+.skin-search ::deep input,
+.perk-search ::deep input {
     background-color: #121212;
 
     color: #dddddd;
@@ -1632,15 +1632,15 @@ body {
         box-shadow 0.15s ease;
 }
 
-.item-search input:hover,
-.skin-search input:hover,
-.perk-search input:hover {
+.item-search ::deep input:hover,
+.skin-search ::deep input:hover,
+.perk-search ::deep input:hover {
     border-color: rgba(196, 61, 61, 0.40);
 }
 
-.item-search input:focus,
-.skin-search input:focus,
-.perk-search input:focus {
+.item-search ::deep input:focus,
+.skin-search ::deep input:focus,
+.perk-search ::deep input:focus {
     background-color: #151515;
 
     border-color: rgba(196, 61, 61, 0.65);

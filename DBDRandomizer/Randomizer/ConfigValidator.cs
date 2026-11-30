@@ -15,6 +15,17 @@ public class ConfigValidator
     private readonly List<SkinPiece> _killerSkins;
     private readonly List<Offering> _offerings;
 
+    // Copias en HashSet para consultar rápido (se arman en Validate).
+    private HashSet<int> _offSurvivors = new();
+    private HashSet<int> _offKillers = new();
+    private HashSet<int> _offSurvivorSkins = new();
+    private HashSet<int> _offKillerSkins = new();
+    private HashSet<int> _offSurvivorPerks = new();
+    private HashSet<int> _offKillerPerks = new();
+    private HashSet<int> _offItems = new();
+    private HashSet<int> _offAddons = new();
+    private HashSet<int> _offOfferings = new();
+
     public ConfigValidator(
         List<Survivor> survivors,
         List<SkinPiece> survivorSkins,
@@ -46,6 +57,16 @@ public class ConfigValidator
     public List<string> Validate()
     {
         List<string> errors = new();
+
+        _offSurvivors = _config.DisabledSurvivors.ToHashSet();
+        _offKillers = _config.DisabledKillers.ToHashSet();
+        _offSurvivorSkins = _config.DisabledSurvivorSkins.ToHashSet();
+        _offKillerSkins = _config.DisabledKillerSkins.ToHashSet();
+        _offSurvivorPerks = _config.DisabledSurvivorPerks.ToHashSet();
+        _offKillerPerks = _config.DisabledKillerPerks.ToHashSet();
+        _offItems = _config.DisabledItems.ToHashSet();
+        _offAddons = _config.DisabledAddons.ToHashSet();
+        _offOfferings = _config.DisabledOfferings.ToHashSet();
 
         ValidateSurvivors(errors);
         ValidateKillers(errors);
@@ -254,7 +275,7 @@ public class ConfigValidator
     {
         int availableSurvivors = _survivors
             .Count(survivor =>
-                !_config.DisabledSurvivors.Contains(survivor.Id));
+                !_offSurvivors.Contains(survivor.Id));
 
         if (availableSurvivors < 2)
         {
@@ -273,7 +294,7 @@ public class ConfigValidator
     {
         int availableKillers = _killers
             .Count(killer =>
-                !_config.DisabledKillers.Contains(killer.Id));
+                !_offKillers.Contains(killer.Id));
 
         if (availableKillers < 2)
         {
@@ -293,7 +314,7 @@ public class ConfigValidator
     {
         int availablePerks = _survivorPerks
             .Count(perk =>
-                !_config.DisabledSurvivorPerks.Contains(perk.Id));
+                !_offSurvivorPerks.Contains(perk.Id));
 
         if (availablePerks < 4)
         {
@@ -313,7 +334,7 @@ public class ConfigValidator
     {
         int availablePerks = _killerPerks
             .Count(perk =>
-                !_config.DisabledKillerPerks.Contains(perk.Id));
+                !_offKillerPerks.Contains(perk.Id));
 
         if (availablePerks < 4)
         {
@@ -333,7 +354,7 @@ public class ConfigValidator
     {
         List<Item> availableItems = _items
             .Where(item =>
-                !_config.DisabledItems.Contains(item.Id))
+                !_offItems.Contains(item.Id))
             .ToList();
 
         if (availableItems.Count < 2)
@@ -359,7 +380,7 @@ public class ConfigValidator
                 .Count(addon =>
                     addon.AddonGroupId == addonGroupId &&
                     !addon.CharacterId.HasValue &&
-                    !_config.DisabledAddons.Contains(addon.Id));
+                    !_offAddons.Contains(addon.Id));
 
             if (availableAddons < 3)
             {
@@ -381,7 +402,7 @@ public class ConfigValidator
     {
         List<Killer> availableKillers = _killers
             .Where(killer =>
-                !_config.DisabledKillers.Contains(killer.Id))
+                !_offKillers.Contains(killer.Id))
             .ToList();
 
         foreach (Killer killer in availableKillers)
@@ -389,7 +410,7 @@ public class ConfigValidator
             int availableAddons = _addons
                 .Count(addon =>
                     addon.CharacterId == killer.Id &&
-                    !_config.DisabledAddons.Contains(addon.Id));
+                    !_offAddons.Contains(addon.Id));
 
             if (availableAddons < 3)
             {
@@ -406,7 +427,7 @@ public class ConfigValidator
     {
         int availableSurvivorOfferings = _offerings
             .Count(offering =>
-                !_config.DisabledOfferings.Contains(offering.Id) &&
+                !_offOfferings.Contains(offering.Id) &&
                 (
                     offering.Role == "Survivor" ||
                     offering.Role == "Both"
@@ -423,7 +444,7 @@ public class ConfigValidator
 
         int availableKillerOfferings = _offerings
             .Count(offering =>
-                !_config.DisabledOfferings.Contains(offering.Id) &&
+                !_offOfferings.Contains(offering.Id) &&
                 (
                     offering.Role == "Killer" ||
                     offering.Role == "Both"
@@ -446,7 +467,7 @@ public class ConfigValidator
     {
         List<Survivor> availableSurvivors = _survivors
             .Where(survivor =>
-                !_config.DisabledSurvivors.Contains(survivor.Id))
+                !_offSurvivors.Contains(survivor.Id))
             .ToList();
 
         foreach (Survivor survivor in availableSurvivors)
@@ -454,7 +475,7 @@ public class ConfigValidator
             List<SkinPiece> availableSkins = _survivorSkins
                 .Where(skin =>
                     skin.CharacterId == survivor.Id &&
-                    !_config.DisabledSurvivorSkins.Contains(skin.Id))
+                    !_offSurvivorSkins.Contains(skin.Id))
                 .ToList();
 
             if (availableSkins.Count == 0)
@@ -511,7 +532,7 @@ public class ConfigValidator
         }
         List<Killer> availableKillers = _killers
             .Where(killer =>
-                !_config.DisabledKillers.Contains(killer.Id))
+                !_offKillers.Contains(killer.Id))
             .ToList();
 
         foreach (Killer killer in availableKillers)
@@ -519,7 +540,7 @@ public class ConfigValidator
             List<SkinPiece> availableSkins = _killerSkins
                 .Where(skin =>
                     skin.CharacterId == killer.Id &&
-                    !_config.DisabledKillerSkins.Contains(skin.Id))
+                    !_offKillerSkins.Contains(skin.Id))
                 .ToList();
 
             List<int> inseparableOutfits = availableSkins
@@ -558,13 +579,13 @@ public class ConfigValidator
     {
         foreach (Killer killer in _killers)
         {
-            if (_config.DisabledKillers.Contains(killer.Id))
+            if (_offKillers.Contains(killer.Id))
                 continue;
 
             List<SkinPiece> availableSkins = _killerSkins
                 .Where(skin =>
                     skin.CharacterId == killer.Id &&
-                    !_config.DisabledKillerSkins.Contains(skin.Id))
+                    !_offKillerSkins.Contains(skin.Id))
                 .ToList();
 
             IEnumerable<IGrouping<int, SkinPiece>> outfits =

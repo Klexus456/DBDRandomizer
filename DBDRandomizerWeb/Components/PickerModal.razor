@@ -1,0 +1,60 @@
+@* Ventana emergente compartida por los selectores de skins y addons. *@
+
+<div class="picker-overlay" @onclick="OnClose">
+
+    <div class="picker-box"
+         role="dialog"
+         aria-modal="true"
+         aria-label="@Title"
+         tabindex="-1"
+         @ref="box"
+         @onclick:stopPropagation="true"
+         @onkeydown="HandleKey">
+
+        <header class="picker-header">
+            <div>
+                <h2>@Title</h2>
+                <p>@Subtitle</p>
+            </div>
+            <button type="button" class="picker-close" title="Cerrar" @onclick="OnClose">✕</button>
+        </header>
+
+        <div class="picker-toolbar">
+            @Toolbar
+        </div>
+
+        <div class="picker-body">
+            @ChildContent
+        </div>
+
+        <footer class="picker-footer">
+            <span>Los cambios quedan aplicados al tocar GUARDAR CAMBIOS.</span>
+            <button type="button" class="picker-done" @onclick="OnClose">LISTO</button>
+        </footer>
+
+    </div>
+
+</div>
+
+@code
+{
+    [Parameter] public string Title { get; set; } = "";
+    [Parameter] public string Subtitle { get; set; } = "";
+    [Parameter] public RenderFragment? Toolbar { get; set; }
+    [Parameter] public RenderFragment? ChildContent { get; set; }
+    [Parameter] public EventCallback OnClose { get; set; }
+
+    private ElementReference box;
+
+    // El foco en la ventana permite cerrarla con Escape.
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            await box.FocusAsync();
+        }
+    }
+
+    private Task HandleKey(KeyboardEventArgs e) =>
+        e.Key == "Escape" ? OnClose.InvokeAsync() : Task.CompletedTask;
+}

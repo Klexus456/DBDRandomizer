@@ -2162,3 +2162,169 @@ body {
         padding: 24px 20px 22px;
     }
 }
+
+
+/* =========================================================
+   TARJETAS QUE ABREN LA VENTANA DE SKINS / ADDONS
+   ========================================================= */
+
+.picker-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 10px;
+}
+
+.picker-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 8px;
+    background: #1a1a1a;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-bottom: 3px solid #9b3030;
+    color: #eeeeee;
+    cursor: pointer;
+}
+
+.picker-card:hover {
+    background: #242424;
+    border-color: #c43d3d;
+}
+
+.picker-card.partial { border-bottom-color: #d7a95b; }
+
+.picker-card.off {
+    border-bottom-color: #555555;
+    opacity: 0.55;
+}
+
+.picker-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.picker-card-name {
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.picker-card-count {
+    color: #999999;
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   BARRA FIJA PARA GUARDAR
+   ========================================================= */
+
+.settings-save-bar {
+    position: fixed;
+    left: 250px; /* ancho del menú lateral */
+    right: 0;
+    bottom: 0;
+    z-index: 900;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    min-height: 72px;
+    box-sizing: border-box;
+    padding: 12px 20px;
+    background: rgba(10, 10, 10, 0.97);
+    border-top: 1px solid #333333;
+    box-shadow: 0 -8px 25px rgba(0, 0, 0, 0.55);
+}
+
+.settings-save-bar span {
+    color: #888888;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.settings-save-bar.pending {
+    border-top-color: #d7a95b;
+}
+
+.settings-save-bar.pending span {
+    color: #d7a95b;
+}
+
+/* Espacio para que la barra no tape el final de la página. */
+.settings-container {
+    padding-bottom: 110px;
+}
+
+
+/* =========================================================
+   RESPALDO Y RESTABLECER
+   ========================================================= */
+
+.settings-backup {
+    margin-top: 30px;
+    padding: 20px;
+    background: #151515;
+    border: 1px solid rgba(155, 48, 48, 0.30);
+}
+
+.settings-backup h2 {
+    margin: 0 0 8px;
+    color: #eeeeee;
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.settings-backup p {
+    color: #999999;
+    font-size: 12px;
+}
+
+.settings-backup .settings-actions {
+    flex-wrap: wrap;
+}
+
+.settings-backup .settings-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    text-align: center;
+    text-decoration: none;
+}
+
+.settings-backup .settings-backup-message {
+    margin: 14px 0 0;
+    color: #d7a95b;
+}
+
+.modal-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+@media (max-width: 800px) {
+    .settings-save-bar {
+        left: 70px;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .settings-container {
+        padding-bottom: 130px;
+    }
+}
+
+/* El título tiene que entrar en pantallas angostas. */
+@media (max-width: 500px) {
+    .settings-header h1 {
+        font-size: 22px;
+        letter-spacing: 2px;
+        overflow-wrap: anywhere;
+    }
+}

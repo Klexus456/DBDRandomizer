@@ -3,7 +3,19 @@
 @using DBDRandomizer.Models
 @using DBDRandomizer.Data
 @using DBDRandomizerWeb.Services
+@using DBDRandomizerWeb.Components
+@using System.Text.Json
+@using System.Text.Json.Serialization
+@using Microsoft.AspNetCore.Components.Routing
 @using DBDRandomizer.Randomizer
+
+@{
+    hasUnsavedChanges = savedSnapshot != null && Snapshot(config) != savedSnapshot;
+}
+
+@* Avisa antes de cambiar de sección, cerrar o recargar la pestaña. *@
+<NavigationLock ConfirmExternalNavigation="hasUnsavedChanges"
+                OnBeforeInternalNavigation="ConfirmLeave" />
 
 <div class="settings-header">
 
@@ -418,7 +430,7 @@ else
                     <h2>Skins de Sobreviviente</h2>
 
                     <p>
-                        Configura qué skins pueden utilizarse. (wip)
+                        @survivorSkins.Count(x => !config.DisabledSurvivorSkins.Contains(x.Id)) de @survivorSkins.Count piezas habilitadas
                     </p>
                 </div>
 
@@ -454,150 +466,29 @@ else
                 </div>
 
 
-                <div class="skin-list">
+                <div class="picker-cards">
 
                     @foreach (Survivor survivor in FilteredSurvivorsForSkins)
                     {
-                        <details class="skin-character">
+                        List<SkinPiece> owned = survivorSkins.Where(x => x.CharacterId == survivor.Id).ToList();
 
-                            <summary>
-                                <strong>@survivor.Name</strong>
-                            </summary>
+                        @if (owned.Count > 0)
+                        {
+                            int enabled = owned.Count(x => !config.DisabledSurvivorSkins.Contains(x.Id));
 
-                            <div class="skin-character-content">
+                            <button type="button"
+                                    class="picker-card @(enabled == 0 ? "off" : enabled < owned.Count ? "partial" : "")"
+                                    @key="survivor.Id"
+                                    @onclick="() => OpenPicker(PickerKind.SurvivorSkins, survivor.Id, survivor.Name, survivorSkinSearch)">
 
-                                @{
-                                    IEnumerable<IGrouping<int, SkinPiece>> outfits =
-                                        GetVisibleOutfits(survivor.Id);
+                                <img src="@survivor.Image" alt="" loading="lazy" />
 
-                                    IEnumerable<IGrouping<int, SkinPiece>> separableOutfits =
-                                        outfits.Where(outfit =>
-                                            outfit.All(skin => skin.IsSeparable));
+                                <span class="picker-card-name">@survivor.Name</span>
 
-                                    IEnumerable<IGrouping<int, SkinPiece>> inseparableOutfits =
-                                        outfits.Where(outfit =>
-                                            outfit.All(skin => !skin.IsSeparable));
-                                }
+                                <span class="picker-card-count">@enabled de @owned.Count piezas</span>
 
-
-                                @if (separableOutfits.Any())
-                                {
-                                    <div class="skin-category">
-
-                                        <h4>Piezas separables</h4>
-
-                                        @foreach (var outfitGroup in separableOutfits)
-                                        {
-                                            <div class="skin-outfit">
-
-                                                <h5>
-                                                    @GetOutfitName(outfitGroup)
-                                                </h5>
-
-                                                @foreach (
-                                                    SkinPart part in GetAvailableParts(outfitGroup)
-                                                )
-                                                {
-                                                    <div class="skin-part">
-
-                                                        <strong>@part</strong>
-
-                                                        @foreach (
-                                                            SkinPiece skin in GetSkinsForPart(
-                                                                outfitGroup,
-                                                                part
-                                                            )
-                                                        )
-                                                        {
-                                                            <label class="skin-visual-item">
-
-                                                                <input
-                                                                    type="checkbox"
-                                                                    checked="@IsSkinEnabled(skin.Id)"
-                                                                    @onchange="() => ToggleSkin(skin.Id)" />
-
-                                                                <img
-                                                                    class="settings-skin-image"
-                                                                    src="@skin.Image"
-                                                                    alt="@skin.Name" />
-
-                                                                <div class="settings-visual-item-info">
-
-                                                                    <span class="settings-visual-item-name">
-                                                                        @skin.Name
-                                                                    </span>
-
-                                                                    <span class="settings-visual-item-subtitle">
-                                                                        @skin.Part
-                                                                    </span>
-
-                                                                </div>
-
-                                                            </label>
-                                                        }
-
-                                                    </div>
-                                                }
-
-                                            </div>
-                                        }
-
-                                    </div>
-                                }
-
-
-                                @if (inseparableOutfits.Any())
-                                {
-                                    <div class="skin-category">
-
-                                        <h4>Outfits completos</h4>
-
-                                        @foreach (var outfitGroup in inseparableOutfits)
-                                        {
-                                            <div class="skin-outfit">
-
-                                                <label class="skin-visual-item">
-
-                                                    <input
-                                                        type="checkbox"
-                                                        checked="@IsOutfitEnabled(outfitGroup)"
-                                                        @onchange="() => ToggleOutfit(outfitGroup)" />
-
-                                                    @{
-                                                        SkinPiece? previewSkin = outfitGroup.FirstOrDefault();
-                                                    }
-
-                                                    @if (previewSkin != null)
-                                                    {
-                                                        <img
-                                                            class="settings-skin-image"
-                                                            src="@previewSkin.Image"
-                                                            alt="@GetOutfitName(outfitGroup)" />
-                                                    }
-
-                                                    <div class="settings-visual-item-info">
-
-                                                        <span class="settings-visual-item-name">
-                                                            @GetOutfitName(outfitGroup)
-                                                        </span>
-
-                                                        <span class="settings-visual-item-subtitle">
-                                                            Outfit completo
-                                                        </span>
-
-                                                    </div>
-
-                                                </label>
-
-                                            </div>
-                                        }
-
-                                    </div>
-                                }
-
-                            </div>
-
-                        </details>
+                            </button>
+                        }
                     }
 
                 </div>
@@ -614,7 +505,7 @@ else
                     <h2>Skins de Asesino</h2>
 
                     <p>
-                        Configura qué skins pueden utilizarse. (wip)
+                        @killerSkins.Count(x => !config.DisabledKillerSkins.Contains(x.Id)) de @killerSkins.Count piezas habilitadas
                     </p>
                 </div>
 
@@ -650,149 +541,29 @@ else
                 </div>
 
 
-                <div class="skin-list">
+                <div class="picker-cards">
 
                     @foreach (Killer killer in FilteredKillersForSkins)
                     {
-                        <details class="skin-character">
+                        List<SkinPiece> owned = killerSkins.Where(x => x.CharacterId == killer.Id).ToList();
 
-                            <summary>
-                                <strong>@killer.Name</strong>
-                            </summary>
+                        @if (owned.Count > 0)
+                        {
+                            int enabled = owned.Count(x => !config.DisabledKillerSkins.Contains(x.Id));
 
-                            <div class="skin-character-content">
+                            <button type="button"
+                                    class="picker-card @(enabled == 0 ? "off" : enabled < owned.Count ? "partial" : "")"
+                                    @key="killer.Id"
+                                    @onclick="() => OpenPicker(PickerKind.KillerSkins, killer.Id, killer.Name, killerSkinSearch)">
 
-                                @{
-                                    IEnumerable<IGrouping<int, SkinPiece>> outfits =
-                                        GetVisibleKillerOutfits(killer.Id);
+                                <img src="@killer.Image" alt="" loading="lazy" />
 
-                                    IEnumerable<IGrouping<int, SkinPiece>> separableOutfits =
-                                        outfits.Where(outfit =>
-                                            outfit.All(skin => skin.IsSeparable));
+                                <span class="picker-card-name">@killer.Name</span>
 
-                                    IEnumerable<IGrouping<int, SkinPiece>> inseparableOutfits =
-                                        outfits.Where(outfit =>
-                                            outfit.All(skin => !skin.IsSeparable));
-                                }
+                                <span class="picker-card-count">@enabled de @owned.Count piezas</span>
 
-
-                                @if (separableOutfits.Any())
-                                {
-                                    <div class="skin-category">
-
-                                        <h4>Piezas separables</h4>
-
-                                        @foreach (var outfitGroup in separableOutfits)
-                                        {
-                                            <div class="skin-outfit">
-
-                                                <h5>
-                                                    @GetOutfitName(outfitGroup)
-                                                </h5>
-
-                                                @foreach (
-                                                    SkinPart part in GetAvailableParts(outfitGroup)
-                                                )
-                                                {
-                                                    <div class="skin-part">
-
-                                                        <strong>@part</strong>
-
-                                                        @foreach (
-                                                            SkinPiece skin in GetSkinsForPart(
-                                                                outfitGroup,
-                                                                part
-                                                            )
-                                                        )
-                                                        {
-                                                            <label class="skin-visual-item">
-
-                                                                <input
-                                                                    type="checkbox"
-                                                                    checked="@IsKillerSkinEnabled(skin.Id)"
-                                                                    @onchange="() => ToggleKillerSkin(skin.Id)" />
-                                                                <img
-                                                                    class="settings-skin-image"
-                                                                    src="@skin.Image"
-                                                                    alt="@skin.Name" />
-
-                                                                <div class="settings-visual-item-info">
-
-                                                                    <span class="settings-visual-item-name">
-                                                                        @skin.Name
-                                                                    </span>
-
-                                                                    <span class="settings-visual-item-subtitle">
-                                                                        @skin.Part
-                                                                    </span>
-
-                                                                </div>
-
-                                                            </label>
-                                                        }
-
-                                                    </div>
-                                                }
-
-                                            </div>
-                                        }
-
-                                    </div>
-                                }
-
-
-                                @if (inseparableOutfits.Any())
-                                {
-                                    <div class="skin-category">
-
-                                        <h4>Outfits completos</h4>
-
-                                        @foreach (var outfitGroup in inseparableOutfits)
-                                        {
-                                            <div class="skin-outfit">
-
-                                                <label class="skin-visual-item">
-
-                                                    <input
-                                                        type="checkbox"
-                                                        checked="@IsKillerOutfitEnabled(outfitGroup)"
-                                                        @onchange="() => ToggleKillerOutfit(outfitGroup)" />
-
-                                                    @{
-                                                        SkinPiece? previewSkin = outfitGroup.FirstOrDefault();
-                                                    }
-
-                                                    @if (previewSkin != null)
-                                                    {
-                                                        <img
-                                                            class="settings-skin-image"
-                                                            src="@previewSkin.Image"
-                                                            alt="@GetOutfitName(outfitGroup)" />
-                                                    }
-
-                                                    <div class="settings-visual-item-info">
-
-                                                        <span class="settings-visual-item-name">
-                                                            @GetOutfitName(outfitGroup)
-                                                        </span>
-
-                                                        <span class="settings-visual-item-subtitle">
-                                                            Outfit completo
-                                                        </span>
-
-                                                    </div>
-
-                                                </label>
-
-                                            </div>
-                                        }
-
-                                    </div>
-                                }
-
-                            </div>
-
-                        </details>
+                            </button>
+                        }
                     }
 
                 </div>
@@ -1083,73 +854,28 @@ else
 
                 </div>
 
-                <div class="skin-list">
+                <div class="picker-cards">
 
                     @foreach (Item item in FilteredItemsForSurvivorAddons)
                     {
-                        IEnumerable<Addon> itemAddons =
-                            GetVisibleSurvivorAddons(item.Id);
+                        List<Addon> owned = GetSurvivorAddons(item).ToList();
 
-                        @if (itemAddons.Any())
+                        @if (owned.Count > 0)
                         {
-                            <details class="skin-character">
+                            int enabled = owned.Count(x => !config.DisabledAddons.Contains(x.Id));
 
-                                <summary>
+                            <button type="button"
+                                    class="picker-card @(enabled == 0 ? "off" : enabled < owned.Count ? "partial" : "")"
+                                    @key="item.Id"
+                                    @onclick="() => OpenPicker(PickerKind.SurvivorAddons, item.Id, item.Name, survivorAddonSearch)">
 
-                                    <strong>@item.Name</strong>
+                                <img src="@item.Image" alt="" loading="lazy" />
 
-                                </summary>
+                                <span class="picker-card-name">@item.Name</span>
 
-                                <div class="skin-character-content">
+                                <span class="picker-card-count">@enabled de @owned.Count addons</span>
 
-                                    @foreach (Addon addon in itemAddons)
-                                    {
-                                        <label class="settings-visual-item">
-
-                                            <input
-                                                type="checkbox"
-                                                checked="@IsAddonEnabled(addon.Id)"
-                                                @onchange="() => ToggleAddon(addon.Id)" />
-
-                                            <img
-                                                class="settings-item-image"
-                                                src="@addon.Image"
-                                                alt="@addon.Name" />
-
-                                            <div class="settings-visual-item-info">
-
-                                                <span class="settings-visual-item-name">
-                                                    @addon.Name
-                                                </span>
-
-                                                <span class="settings-visual-item-subtitle">
-                                                    @addon.Rarity
-                                                </span>
-
-                                            </div>
-
-                                            <div class="settings-tooltip">
-
-                                                <strong>
-                                                    @addon.Name
-                                                </strong>
-
-                                                <span class="settings-tooltip-character">
-                                                    @addon.Rarity
-                                                </span>
-
-                                                <p>
-                                                    @RenderDescription(addon.Description)
-                                                </p>
-
-                                            </div>
-
-                                        </label>
-                                    }
-
-                                </div>
-
-                            </details>
+                            </button>
                         }
                     }
 
@@ -1211,73 +937,28 @@ else
 
                 </div>
 
-                <div class="skin-list">
+                <div class="picker-cards">
 
                     @foreach (Killer killer in FilteredKillersForAddons)
                     {
-                        IEnumerable<Addon> killerAddons =
-                            GetVisibleKillerAddons(killer.Id);
+                        List<Addon> owned = GetKillerAddons(killer.Id).ToList();
 
-                        @if (killerAddons.Any())
+                        @if (owned.Count > 0)
                         {
-                            <details class="skin-character">
+                            int enabled = owned.Count(x => !config.DisabledAddons.Contains(x.Id));
 
-                                <summary>
+                            <button type="button"
+                                    class="picker-card @(enabled == 0 ? "off" : enabled < owned.Count ? "partial" : "")"
+                                    @key="killer.Id"
+                                    @onclick="() => OpenPicker(PickerKind.KillerAddons, killer.Id, killer.Name, killerAddonSearch)">
 
-                                    <strong>@killer.Name</strong>
+                                <img src="@killer.Image" alt="" loading="lazy" />
 
-                                </summary>
+                                <span class="picker-card-name">@killer.Name</span>
 
-                                <div class="skin-character-content">
+                                <span class="picker-card-count">@enabled de @owned.Count addons</span>
 
-                                    @foreach (Addon addon in killerAddons)
-                                    {
-                                        <label class="settings-visual-item">
-
-                                            <input
-                                                type="checkbox"
-                                                checked="@IsAddonEnabled(addon.Id)"
-                                                @onchange="() => ToggleAddon(addon.Id)" />
-
-                                            <img
-                                                class="settings-item-image"
-                                                src="@addon.Image"
-                                                alt="@addon.Name" />
-
-                                            <div class="settings-visual-item-info">
-
-                                                <span class="settings-visual-item-name">
-                                                    @addon.Name
-                                                </span>
-
-                                                <span class="settings-visual-item-subtitle">
-                                                    @addon.Rarity
-                                                </span>
-
-                                            </div>
-
-                                            <div class="settings-tooltip">
-
-                                                <strong>
-                                                    @addon.Name
-                                                </strong>
-
-                                                <span class="settings-tooltip-character">
-                                                    @addon.Rarity
-                                                </span>
-
-                                                <p>
-                                                    @RenderDescription(addon.Description)
-                                                </p>
-
-                                            </div>
-
-                                        </label>
-                                    }
-
-                                </div>
-
-                            </details>
+                            </button>
                         }
                     }
 
@@ -1495,7 +1176,54 @@ else
 
         </details>
 
-        <div class="settings-save-container">
+        <!-- ========================= -->
+        <!-- RESPALDO Y RESTABLECER -->
+        <!-- ========================= -->
+        <section class="settings-backup">
+
+            <h2>Respaldo y restablecer</h2>
+
+            <p>
+                La configuración se guarda de manera local en tu dispositivo, puedes exportarla para no perderla.
+                Lo que importes o restablezcas se aplica al tocar GUARDAR CAMBIOS.
+            </p>
+
+            <div class="settings-actions">
+
+                <a class="settings-button"
+                   href="@ExportHref"
+                   download="dbd-randomizer-config.json">
+                    EXPORTAR
+                </a>
+
+                <label class="settings-button">
+                    IMPORTAR
+                    <InputFile @key="importInputKey" OnChange="ImportConfig" accept=".json" hidden />
+                </label>
+
+                <button type="button"
+                        class="settings-button"
+                        @onclick="() => showResetModal = true">
+                    RESTABLECER CONFIGURACIÓN
+                </button>
+
+            </div>
+
+            @if (backupMessage != "")
+            {
+                <p class="settings-backup-message" role="status">@backupMessage</p>
+            }
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- BARRA FIJA PARA GUARDAR -->
+        <!-- ========================= -->
+        <div class="settings-save-bar @(hasUnsavedChanges ? "pending" : "")">
+
+            <span role="status">
+                @(hasUnsavedChanges ? "● Hay cambios sin guardar" : "No hay cambios pendientes")
+            </span>
 
             <button
                 class="settings-save-button"
@@ -1506,6 +1234,54 @@ else
             </button>
 
         </div>
+
+        @if (showResetModal)
+        {
+            <div class="modal-overlay" @onclick="() => showResetModal = false">
+
+                <div class="modal-box modal-error" @onclick:stopPropagation="true">
+
+                    <h3>¿RESTABLECER CONFIGURACIÓN?</h3>
+
+                    <p>
+                        Se va a habilitar todo. El modo de skins y las
+                        probabilidades de slots vacíos no cambian.
+                    </p>
+
+                    <p>
+                        Cuando una perk tiene versión licenciada y versión general,
+                        queda habilitada solo una, porque son excluyentes.
+                    </p>
+
+                    <div class="modal-buttons">
+                        <button class="modal-action-button" @onclick="ResetConfig">RESTABLECER</button>
+                        <button class="modal-action-button" @onclick="() => showResetModal = false">CANCELAR</button>
+                    </div>
+
+                </div>
+
+            </div>
+        }
+
+        @if (pendingNavigation != null)
+        {
+            <div class="modal-overlay">
+
+                <div class="modal-box modal-error" role="alertdialog" aria-modal="true">
+
+                    <h3>CAMBIOS SIN GUARDAR</h3>
+
+                    <p>Si salís ahora, vas a perder los cambios que no guardaste.</p>
+
+                    <div class="modal-buttons">
+                        <button class="modal-action-button" @onclick="StayOnPage">SEGUIR EDITANDO</button>
+                        <button class="modal-action-button" @onclick="LeaveWithoutSaving">SALIR SIN GUARDAR</button>
+                    </div>
+
+                </div>
+
+            </div>
+        }
 
         @if (showResultModal)
         {
@@ -1567,6 +1343,35 @@ else
     </div>
 }
 
+
+<!-- ========================= -->
+<!-- VENTANA DE SKINS / ADDONS -->
+<!-- ========================= -->
+@if (picker != null)
+{
+    @if (picker.Kind == PickerKind.SurvivorSkins || picker.Kind == PickerKind.KillerSkins)
+    {
+        bool isSurvivor = picker.Kind == PickerKind.SurvivorSkins;
+
+        <SkinPickerModal @key="picker"
+                         Title="@picker.Title"
+                         Skins="@((isSurvivor ? survivorSkins : killerSkins).Where(x => x.CharacterId == picker.Id).ToList())"
+                         DisabledIds="@(isSurvivor ? config.DisabledSurvivorSkins : config.DisabledKillerSkins)"
+                         InitialSearch="@picker.Search"
+                         OnChanged="() => { }"
+                         OnClose="ClosePicker" />
+    }
+    else
+    {
+        <AddonPickerModal @key="picker"
+                          Title="@picker.Title"
+                          Addons="@PickerAddons(picker)"
+                          DisabledIds="config.DisabledAddons"
+                          InitialSearch="@picker.Search"
+                          OnChanged="() => { }"
+                          OnClose="ClosePicker" />
+    }
+}
 
 @code
 {
@@ -1665,7 +1470,35 @@ else
         // Solo en memoria: se persiste al guardar.
         ConfigMigrator.NormalizeLinkedPerks(config, survivorPerks, killerPerks);
 
+        savedSnapshot = Snapshot(config);
     }
+
+    // =========================================================
+    // VENTANA EMERGENTE DE SKINS Y ADDONS
+    // =========================================================
+
+    private enum PickerKind { SurvivorSkins, KillerSkins, SurvivorAddons, KillerAddons }
+
+    private record Picker(PickerKind Kind, int Id, string Title, string Search);
+
+    private Picker? picker;
+
+    // Si lo buscado afuera no es el nombre del personaje o item (era una skin
+    // o un addon), la ventana se abre con esa misma búsqueda.
+    private void OpenPicker(PickerKind kind, int id, string name, string outerSearch)
+    {
+        string search = SkinDisplay.Matches(name, outerSearch) ? "" : outerSearch;
+
+        picker = new Picker(kind, id, name, search);
+    }
+
+    private void ClosePicker() => picker = null;
+
+    private List<Addon> PickerAddons(Picker open) =>
+        (open.Kind == PickerKind.SurvivorAddons
+            ? GetSurvivorAddons(items.First(i => i.Id == open.Id))
+            : GetKillerAddons(open.Id))
+        .ToList();
 
     private static string NormalizeSearch(string text)
     {
@@ -1857,10 +1690,12 @@ else
             return survivors.Where(survivor =>
                 NormalizeSearch(survivor.Name).Contains(search)
                 ||
-                survivorSkins.Any(skin =>
-                    skin.CharacterId == survivor.Id &&
-                    NormalizeSearch(skin.Name).Contains(search)
-                )
+                survivorSkins
+                    .Where(skin => skin.CharacterId == survivor.Id)
+                    .GroupBy(skin => skin.OutfitId)
+                    .Any(outfit =>
+                        SkinDisplay.Matches(SkinDisplay.OutfitName(outfit), search) ||
+                        outfit.Any(skin => SkinDisplay.Matches(skin.Name, search)))
             );
         }
     }
@@ -1879,204 +1714,14 @@ else
             return killers.Where(killer =>
                 NormalizeSearch(killer.Name).Contains(search)
                 ||
-                killerSkins.Any(skin =>
-                    skin.CharacterId == killer.Id &&
-                    NormalizeSearch(skin.Name).Contains(search)
-                )
+                killerSkins
+                    .Where(skin => skin.CharacterId == killer.Id)
+                    .GroupBy(skin => skin.OutfitId)
+                    .Any(outfit =>
+                        SkinDisplay.Matches(SkinDisplay.OutfitName(outfit), search) ||
+                        outfit.Any(skin => SkinDisplay.Matches(skin.Name, search)))
             );
         }
-    }
-
-    private IEnumerable<IGrouping<int, SkinPiece>> GetVisibleKillerOutfits(int killerId)
-    {
-        IEnumerable<SkinPiece> skins = killerSkins
-            .Where(skin => skin.CharacterId == killerId);
-
-        string search = NormalizeSearch(killerSkinSearch);
-
-        if (string.IsNullOrWhiteSpace(search))
-        {
-            return skins
-                .GroupBy(skin => skin.OutfitId)
-                .OrderBy(group => group.Key);
-        }
-
-        bool characterMatches = NormalizeSearch(
-            killers.First(k => k.Id == killerId).Name
-        ).Contains(search);
-
-        if (!characterMatches)
-        {
-            List<int> matchingOutfitIds = skins
-                .Where(skin =>
-                    NormalizeSearch(skin.Name).Contains(search)
-                )
-                .Select(skin => skin.OutfitId)
-                .Distinct()
-                .ToList();
-
-            skins = skins.Where(skin =>
-                matchingOutfitIds.Contains(skin.OutfitId)
-            );
-        }
-
-        return skins
-            .GroupBy(skin => skin.OutfitId)
-            .OrderBy(group => group.Key);
-    }
-
-    private bool IsKillerSkinEnabled(int id)
-    {
-        return !config.DisabledKillerSkins.Contains(id);
-    }
-
-    private void ToggleKillerSkin(int id)
-    {
-        if (config.DisabledKillerSkins.Contains(id))
-        {
-            config.DisabledKillerSkins.Remove(id);
-        }
-        else
-        {
-            config.DisabledKillerSkins.Add(id);
-        }
-    }
-
-    private bool IsKillerOutfitEnabled(
-        IGrouping<int, SkinPiece> outfit)
-    {
-        return outfit.All(skin =>
-            !config.DisabledKillerSkins.Contains(skin.Id));
-    }
-
-    private void ToggleKillerOutfit(
-        IGrouping<int, SkinPiece> outfit)
-    {
-        bool enabled = IsKillerOutfitEnabled(outfit);
-
-        foreach (SkinPiece skin in outfit)
-        {
-            if (enabled)
-            {
-                if (!config.DisabledKillerSkins.Contains(skin.Id))
-                {
-                    config.DisabledKillerSkins.Add(skin.Id);
-                }
-            }
-            else
-            {
-                config.DisabledKillerSkins.Remove(skin.Id);
-            }
-        }
-    }
-
-    private IEnumerable<IGrouping<int, SkinPiece>> GetVisibleOutfits(
-        int survivorId)
-    {
-        IEnumerable<SkinPiece> skins = survivorSkins
-            .Where(skin => skin.CharacterId == survivorId);
-
-        string search = NormalizeSearch(survivorSkinSearch);
-
-        if (string.IsNullOrWhiteSpace(search))
-        {
-            return skins
-                .GroupBy(skin => skin.OutfitId)
-                .OrderBy(group => group.Key);
-        }
-
-        bool characterMatches = NormalizeSearch(
-            survivors.First(s => s.Id == survivorId).Name
-        ).Contains(search);
-
-        if (!characterMatches)
-        {
-            List<int> matchingOutfitIds = skins
-                .Where(skin =>
-                    NormalizeSearch(skin.Name).Contains(search)
-                )
-                .Select(skin => skin.OutfitId)
-                .Distinct()
-                .ToList();
-
-            skins = skins.Where(skin =>
-                matchingOutfitIds.Contains(skin.OutfitId)
-            );
-        }
-
-        return skins
-            .GroupBy(skin => skin.OutfitId)
-            .OrderBy(group => group.Key);
-    }
-
-    private IEnumerable<SkinPart> GetAvailableParts(IGrouping<int, SkinPiece> outfit)
-    {
-        return outfit
-            .Select(skin => skin.Part)
-            .Distinct()
-            .OrderBy(part => part);
-    }
-
-    private IEnumerable<SkinPiece> GetSkinsForPart(IGrouping<int, SkinPiece> outfit, SkinPart part)
-    {
-        return outfit.Where(skin =>
-            skin.Part == part);
-    }
-
-    private bool IsSkinEnabled(int id)
-    {
-        return !config.DisabledSurvivorSkins.Contains(id);
-    }
-
-
-    private void ToggleSkin(int id)
-    {
-        if (config.DisabledSurvivorSkins.Contains(id))
-        {
-            config.DisabledSurvivorSkins.Remove(id);
-        }
-        else
-        {
-            config.DisabledSurvivorSkins.Add(id);
-        }
-    }
-
-    private bool IsOutfitEnabled(
-        IGrouping<int, SkinPiece> outfit)
-    {
-        return outfit.All(skin =>
-            !config.DisabledSurvivorSkins.Contains(skin.Id));
-    }
-
-    private void ToggleOutfit(
-        IGrouping<int, SkinPiece> outfit)
-    {
-        bool enabled = IsOutfitEnabled(outfit);
-
-        foreach (SkinPiece skin in outfit)
-        {
-            if (enabled)
-            {
-                if (!config.DisabledSurvivorSkins.Contains(skin.Id))
-                {
-                    config.DisabledSurvivorSkins.Add(skin.Id);
-                }
-            }
-            else
-            {
-                config.DisabledSurvivorSkins.Remove(skin.Id);
-            }
-        }
-    }
-
-//s
-    private string GetOutfitName(
-        IGrouping<int, SkinPiece> outfit)
-    {
-        return outfit
-            .Select(skin => skin.Name)
-            .FirstOrDefault()
-            ?? $"Outfit {outfit.Key}";
     }
 
     private void EnableAllSurvivorSkins()
@@ -2291,22 +1936,12 @@ else
     // ITEMS - BÚSQUEDA
     // =========================================================
 
-    private IEnumerable<Item> FilteredItems
-    {
-        get
-        {
-            string search = NormalizeSearch(itemSearch);
-
-            if (string.IsNullOrWhiteSpace(search))
-            {
-                return items;
-            }
-
-            return items.Where(item =>
-                NormalizeSearch(item.Name).Contains(search)
-            );
-        }
-    }
+    // Por rareza (de Common a UltraRare) y, dentro de cada una, de la A a la Z.
+    private IEnumerable<Item> FilteredItems =>
+        items
+            .Where(item => SkinDisplay.Matches(item.Name, itemSearch))
+            .OrderBy(item => item.Rarity)
+            .ThenBy(item => SkinDisplay.Normalize(item.Name), StringComparer.Ordinal);
 
     private IEnumerable<Addon> SurvivorAddons =>
     addons.Where(addon =>
@@ -2325,6 +1960,8 @@ else
             string search = NormalizeSearch(survivorAddonSearch);
 
             IEnumerable<Item> availableItems = items
+                .OrderBy(item => item.Rarity)
+                .ThenBy(item => SkinDisplay.Normalize(item.Name), StringComparer.Ordinal)
                 .Where(item =>
                     item.AddonGroupId.HasValue &&
                     SurvivorAddons.Any(addon =>
@@ -2348,40 +1985,12 @@ else
         }
     }
 
-    private IEnumerable<Addon> GetVisibleSurvivorAddons(int itemId)
-    {
-        Item item = items.First(i => i.Id == itemId);
-
-        if (!item.AddonGroupId.HasValue)
-        {
-            return Enumerable.Empty<Addon>();
-        }
-
-        // Orden por rareza: de Common a UltraRare. OrderBy es estable, así que
-        // dentro de cada rareza se mantiene el orden original de los datos.
-        IEnumerable<Addon> result = SurvivorAddons
+    // Orden por rareza: de Common a UltraRare. OrderBy es estable, así que
+    // dentro de cada rareza se mantiene el orden original de los datos.
+    private IEnumerable<Addon> GetSurvivorAddons(Item item) =>
+        SurvivorAddons
             .Where(addon => addon.AddonGroupId == item.AddonGroupId)
             .OrderBy(addon => addon.Rarity);
-
-        string search = NormalizeSearch(survivorAddonSearch);
-
-        if (string.IsNullOrWhiteSpace(search))
-        {
-            return result;
-        }
-
-        bool itemMatches =
-            NormalizeSearch(item.Name).Contains(search);
-
-        if (itemMatches)
-        {
-            return result;
-        }
-
-        return result.Where(addon =>
-            NormalizeSearch(addon.Name).Contains(search)
-        );
-    }
 
     private IEnumerable<Killer> FilteredKillersForAddons
     {
@@ -2412,51 +2021,10 @@ else
         }
     }
 
-    private IEnumerable<Addon> GetVisibleKillerAddons(int killerId)
-    {
-        // Orden por rareza: de Common a UltraRare (orden estable).
-        IEnumerable<Addon> result = KillerAddons
+    private IEnumerable<Addon> GetKillerAddons(int killerId) =>
+        KillerAddons
             .Where(addon => addon.CharacterId == killerId)
             .OrderBy(addon => addon.Rarity);
-
-        string search = NormalizeSearch(killerAddonSearch);
-
-        if (string.IsNullOrWhiteSpace(search))
-        {
-            return result;
-        }
-
-        Killer killer = killers.First(k => k.Id == killerId);
-
-        bool killerMatches =
-            NormalizeSearch(killer.Name).Contains(search);
-
-        if (killerMatches)
-        {
-            return result;
-        }
-
-        return result.Where(addon =>
-            NormalizeSearch(addon.Name).Contains(search)
-        );
-    }
-
-    private bool IsAddonEnabled(int id)
-    {
-        return !config.DisabledAddons.Contains(id);
-    }
-
-    private void ToggleAddon(int id)
-    {
-        if (config.DisabledAddons.Contains(id))
-        {
-            config.DisabledAddons.Remove(id);
-        }
-        else
-        {
-            config.DisabledAddons.Add(id);
-        }
-    }
 
     private void EnableAllSurvivorAddons()
     {
@@ -2545,22 +2113,12 @@ else
     // OFFERINGS - BÚSQUEDA
     // =========================================================
 
-    private IEnumerable<Offering> FilteredOfferings
-    {
-        get
-        {
-            string search = NormalizeSearch(offeringSearch);
-
-            if (string.IsNullOrWhiteSpace(search))
-            {
-                return offerings;
-            }
-
-            return offerings.Where(offering =>
-                NormalizeSearch(offering.Name).Contains(search)
-            );
-        }
-    }
+    // Por rareza (de Common a UltraRare) y, dentro de cada una, de la A a la Z.
+    private IEnumerable<Offering> FilteredOfferings =>
+        offerings
+            .Where(offering => SkinDisplay.Matches(offering.Name, offeringSearch))
+            .OrderBy(offering => offering.Rarity)
+            .ThenBy(offering => SkinDisplay.Normalize(offering.Name), StringComparer.Ordinal);
 
     // =========================================================
     // SURVIVORS - BÚSQUEDA
@@ -2624,7 +2182,170 @@ else
 
         await LocalStorage.SaveConfig(config);
 
+        savedSnapshot = Snapshot(config);
+        backupMessage = "";
+
         configSavedSuccessfully = true;
+    }
+
+    // =========================================================
+    // CAMBIOS SIN GUARDAR
+    // =========================================================
+
+    [Inject]
+    private NavigationManager Navigation { get; set; } = default!;
+
+    private string? savedSnapshot;
+    private bool hasUnsavedChanges;
+    private string? pendingNavigation;
+    private bool leaving;
+
+    // Texto que representa la configuración. Las listas se ordenan para que
+    // deshabilitar y volver a habilitar algo no cuente como un cambio.
+    private static string Snapshot(RandomizerConfig c)
+    {
+        static string Ids(List<int> ids) =>
+            string.Join(',', ids.Distinct().OrderBy(id => id));
+
+        return string.Join('|',
+            Ids(c.DisabledSurvivors), Ids(c.DisabledKillers),
+            Ids(c.DisabledSurvivorSkins), Ids(c.DisabledKillerSkins),
+            Ids(c.DisabledSurvivorPerks), Ids(c.DisabledKillerPerks),
+            Ids(c.DisabledItems), Ids(c.DisabledAddons), Ids(c.DisabledOfferings),
+            c.SurvivorSkinMode, c.KillerSkinMode,
+            c.PerkEmptyChance, c.ItemEmptyChance,
+            c.AddonEmptyChance, c.OfferingEmptyChance);
+    }
+
+    private void ConfirmLeave(LocationChangingContext context)
+    {
+        // Se vuelve a comparar por si hubo un cambio justo antes de salir.
+        if (leaving || savedSnapshot == null || Snapshot(config) == savedSnapshot ||
+            context.TargetLocation == Navigation.Uri)
+        {
+            return;
+        }
+
+        context.PreventNavigation();
+        pendingNavigation = context.TargetLocation;
+        picker = null;
+        showResetModal = false;
+        showResultModal = false;
+        StateHasChanged();
+    }
+
+    private void StayOnPage() => pendingNavigation = null;
+
+    private void LeaveWithoutSaving()
+    {
+        string target = pendingNavigation!;
+        pendingNavigation = null;
+        leaving = true;
+        Navigation.NavigateTo(target);
+    }
+
+    // =========================================================
+    // EXPORTAR, IMPORTAR Y RESTABLECER
+    // =========================================================
+
+    private static readonly JsonSerializerOptions BackupOptions = new()
+    {
+        PropertyNameCaseInsensitive = true,
+        WriteIndented = true,
+        Converters = { new JsonStringEnumConverter() }
+    };
+
+    private string backupMessage = "";
+    private bool showResetModal;
+    private int importInputKey;
+
+    // Exporta lo que se ve en pantalla (aunque todavía no esté guardado).
+    private string ExportHref =>
+        "data:application/json;charset=utf-8," +
+        Uri.EscapeDataString(JsonSerializer.Serialize(config, BackupOptions));
+
+    private async Task ImportConfig(InputFileChangeEventArgs e)
+    {
+        try
+        {
+            using StreamReader reader =
+                new(e.File.OpenReadStream(maxAllowedSize: 2_000_000));
+
+            RandomizerConfig imported = ParseBackup(await reader.ReadToEndAsync());
+
+            // Los mismos ajustes que se hacen al cargar lo guardado.
+            ConfigMigrator.Migrate(imported, survivorPerks, killerPerks);
+            ConfigMigrator.PruneUnknownIds(
+                imported, survivors, killers, survivorSkins, killerSkins,
+                survivorPerks, killerPerks, items, addons, offerings);
+            ConfigMigrator.NormalizeLinkedPerks(imported, survivorPerks, killerPerks);
+
+            config = imported;
+
+            backupMessage = Snapshot(config) == savedSnapshot
+                ? "El archivo importado es igual a tu configuración guardada."
+                : "Configuración importada. Revisala y tocá GUARDAR CAMBIOS.";
+        }
+        catch (Exception ex) when (ex is JsonException or IOException)
+        {
+            backupMessage =
+                "No se pudo importar: el archivo no es una configuración válida de este randomizador.";
+        }
+
+        // Permite volver a elegir el mismo archivo.
+        importInputKey++;
+    }
+
+    private static RandomizerConfig ParseBackup(string json)
+    {
+        using JsonDocument document = JsonDocument.Parse(json);
+
+        string[] required = { "DisabledSurvivors", "DisabledKillers", "DisabledItems" };
+
+        if (document.RootElement.ValueKind != JsonValueKind.Object ||
+            !required.All(name => document.RootElement.EnumerateObject().Any(p =>
+                p.Name.Equals(name, StringComparison.OrdinalIgnoreCase) &&
+                p.Value.ValueKind == JsonValueKind.Array)))
+        {
+            throw new JsonException();
+        }
+
+        RandomizerConfig result =
+            JsonSerializer.Deserialize<RandomizerConfig>(json, BackupOptions)!;
+
+        // Una lista escrita como null en el archivo queda vacía.
+        result.DisabledSurvivors ??= new();
+        result.DisabledKillers ??= new();
+        result.DisabledSurvivorSkins ??= new();
+        result.DisabledKillerSkins ??= new();
+        result.DisabledSurvivorPerks ??= new();
+        result.DisabledKillerPerks ??= new();
+        result.DisabledItems ??= new();
+        result.DisabledAddons ??= new();
+        result.DisabledOfferings ??= new();
+
+        return result;
+    }
+
+    private void ResetConfig()
+    {
+        config.DisabledSurvivors.Clear();
+        config.DisabledKillers.Clear();
+        config.DisabledSurvivorSkins.Clear();
+        config.DisabledKillerSkins.Clear();
+        config.DisabledSurvivorPerks.Clear();
+        config.DisabledKillerPerks.Clear();
+        config.DisabledItems.Clear();
+        config.DisabledAddons.Clear();
+        config.DisabledOfferings.Clear();
+
+        ConfigMigrator.NormalizeLinkedPerks(config, survivorPerks, killerPerks);
+
+        showResetModal = false;
+
+        backupMessage = Snapshot(config) == savedSnapshot
+            ? "La configuración ya estaba restablecida."
+            : "Configuración restablecida. Tocá GUARDAR CAMBIOS para conservarla.";
     }
 
     private void CloseResultModal()

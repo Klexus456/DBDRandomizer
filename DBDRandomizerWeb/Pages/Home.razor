@@ -77,7 +77,7 @@
                     else
                     {
                         <div class="skin-container">
-                            @foreach (SkinPiece skin in survivorResult.SurvivorSkin)
+                            @foreach (SkinPiece skin in SkinDisplay.InOrder(survivorResult.SurvivorSkin))
                             {
                                 <div class="result-card">
 
@@ -318,7 +318,7 @@
                     {
                         <div class="skin-container">
 
-                            @foreach (SkinPiece skin in killerResult.KillerSkin)
+                            @foreach (SkinPiece skin in SkinDisplay.InOrder(killerResult.KillerSkin))
                             {
                                 <div class="result-card">
 

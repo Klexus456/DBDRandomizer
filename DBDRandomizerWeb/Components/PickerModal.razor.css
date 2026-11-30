@@ -1,0 +1,114 @@
+.picker-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    box-sizing: border-box;
+    background: rgba(0, 0, 0, 0.78);
+}
+
+.picker-box {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1150px;
+    height: 100%;
+    max-height: 880px;
+    background: #121212;
+    border: 1px solid rgba(155, 48, 48, 0.55);
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.8);
+    outline: none;
+}
+
+.picker-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px 20px 12px;
+    border-bottom: 1px solid rgba(155, 48, 48, 0.35);
+}
+
+.picker-header h2 {
+    margin: 0;
+    color: #f1f1f1;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.picker-header p {
+    margin: 6px 0 0;
+    color: #999999;
+    font-size: 12px;
+}
+
+.picker-close,
+.picker-done {
+    border: 1px solid rgba(155, 48, 48, 0.45);
+    background: #1d1d1d;
+    color: #eeeeee;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.picker-close {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+}
+
+.picker-done {
+    padding: 9px 24px;
+    letter-spacing: 2px;
+}
+
+.picker-close:hover,
+.picker-done:hover {
+    background: #6d2222;
+}
+
+.picker-toolbar {
+    padding: 12px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.picker-body {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 16px 20px;
+}
+
+.picker-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    color: #888888;
+    font-size: 11px;
+}
+
+@media (max-width: 800px) {
+    .picker-overlay { padding: 0; }
+    .picker-box { max-height: none; }
+    .picker-header,
+    .picker-toolbar,
+    .picker-body,
+    .picker-footer { padding-left: 12px; padding-right: 12px; }
+    .picker-header h2 { font-size: 15px; letter-spacing: 1px; }
+}
+
+/* En pantallas bajas (celular) toda la ventana se desplaza,
+   para que los filtros no tapen la lista. */
+@media (max-width: 500px), (max-height: 560px) {
+    .picker-box { overflow-y: auto; }
+    .picker-body { flex: none; overflow: visible; }
+}

@@ -1,0 +1,220 @@
+@using DBDRandomizer.Models
+
+<PickerModal Title="@Title"
+             Subtitle="@($"{EnabledCount} de {Skins.Count} piezas habilitadas")"
+             OnClose="OnClose">
+
+    <Toolbar>
+
+        <input type="search"
+               class="search"
+               placeholder="Buscar outfit o pieza..."
+               @bind="search"
+               @bind:event="oninput" />
+
+        <div class="filters">
+            <span>Parte</span>
+            <button type="button" class="chip @(partFilter == null ? "on" : "")" @onclick="() => partFilter = null">Todas</button>
+            @foreach (SkinPart part in Parts)
+            {
+                SkinPart value = part;
+                <button type="button" class="chip @(partFilter == value ? "on" : "")" @onclick="() => partFilter = value">@value</button>
+            }
+        </div>
+
+        <div class="filters">
+            <span>Tipo</span>
+            <button type="button" class="chip @(typeFilter == OutfitType.All ? "on" : "")" @onclick="() => typeFilter = OutfitType.All">Todos</button>
+            <button type="button" class="chip @(typeFilter == OutfitType.Separable ? "on" : "")" @onclick="() => typeFilter = OutfitType.Separable">Separables</button>
+            <button type="button" class="chip @(typeFilter == OutfitType.Inseparable ? "on" : "")" @onclick="() => typeFilter = OutfitType.Inseparable">No separables</button>
+        </div>
+
+        @{ List<SkinPiece> visible = VisiblePieces().ToList(); }
+
+        <div class="filters">
+            <button type="button" class="action" disabled="@(visible.Count == 0)" @onclick="() => SetEnabled(visible, true)">
+                @(IsFiltered ? $"HABILITAR VISIBLES ({visible.Count})" : "HABILITAR TODAS")
+            </button>
+            <button type="button" class="action" disabled="@(visible.Count == 0)" @onclick="() => SetEnabled(visible, false)">
+                @(IsFiltered ? $"DESHABILITAR VISIBLES ({visible.Count})" : "DESHABILITAR TODAS")
+            </button>
+        </div>
+
+    </Toolbar>
+
+    <ChildContent>
+
+        @{ List<OutfitView> views = VisibleOutfits().ToList(); }
+
+        @if (views.Count == 0)
+        {
+            <p class="no-results">No hay skins que coincidan con estos filtros.</p>
+        }
+
+        @* Primero las skins por defecto del personaje y después el resto. *@
+        @foreach (var section in views.GroupBy(v => v.IsBase))
+        {
+            <h3 class="section-title">@(section.Key ? "BASE Y PRESTIGE" : "RESTO DE SKINS")</h3>
+
+            <div class="outfit-grid">
+                @foreach (OutfitView view in section.Where(v => v.All.Count > 1))
+                {
+                    @OutfitCard(view)
+                }
+            </div>
+
+            List<OutfitView> singles = section.Where(v => v.All.Count == 1).ToList();
+
+            @if (singles.Count > 0)
+            {
+                <h4 class="singles-title">PIEZAS SUELTAS</h4>
+
+                <div class="singles-grid">
+                    @foreach (OutfitView view in singles)
+                    {
+                        SkinPiece piece = view.All[0];
+
+                        <label class="piece single @(IsEnabled(piece) ? "" : "disabled")" @key="piece.Id">
+                            <input type="checkbox"
+                                   checked="@IsEnabled(piece)"
+                                   @onchange="() => Toggle(piece)" />
+                            <img src="@piece.Image" alt="@piece.Name" loading="lazy" />
+                            <span class="part">@piece.Part</span>
+                            <span class="piece-name">@piece.Name</span>
+                        </label>
+                    }
+                </div>
+            }
+        }
+
+    </ChildContent>
+
+</PickerModal>
+
+@code
+{
+    private enum OutfitType { All, Separable, Inseparable }
+
+    // All: el outfit entero. Shown: las piezas que pasan los filtros.
+    private record OutfitView(int Id, string Name, bool IsBase, List<SkinPiece> All, List<SkinPiece> Shown);
+
+    [Parameter] public string Title { get; set; } = "";
+    [Parameter] public IReadOnlyList<SkinPiece> Skins { get; set; } = Array.Empty<SkinPiece>();
+    [Parameter] public List<int> DisabledIds { get; set; } = new();
+    [Parameter] public string InitialSearch { get; set; } = "";
+    [Parameter] public EventCallback OnChanged { get; set; }
+    [Parameter] public EventCallback OnClose { get; set; }
+
+    private string search = "";
+    private SkinPart? partFilter;
+    private OutfitType typeFilter = OutfitType.All;
+
+    protected override void OnInitialized() => search = InitialSearch;
+
+    private IEnumerable<SkinPart> Parts => Skins.Select(s => s.Part).Distinct().OrderBy(p => p);
+
+    private bool IsFiltered =>
+        search.Trim() != "" || partFilter != null || typeFilter != OutfitType.All;
+
+    private bool IsEnabled(SkinPiece piece) => !DisabledIds.Contains(piece.Id);
+
+    private int EnabledCount => Skins.Count(IsEnabled);
+
+    private RenderFragment OutfitCard(OutfitView view) => __builder =>
+    {
+        bool locked = !view.All[0].IsSeparable;
+        int enabled = view.All.Count(IsEnabled);
+
+        <article class="outfit @(locked ? "locked" : "") @(enabled == 0 ? "off" : "")" @key="view.Id">
+
+            <label class="outfit-header">
+                <input type="checkbox"
+                       checked="@(enabled == view.All.Count)"
+                       @onchange="e => SetEnabled(view.All, (bool)e.Value!)" />
+                <span class="outfit-name">@view.Name</span>
+                @if (locked)
+                {
+                    <span class="badge">NO SEPARABLE</span>
+                }
+                else if (enabled > 0 && enabled < view.All.Count)
+                {
+                    <span class="badge partial">@enabled de @view.All.Count</span>
+                }
+            </label>
+
+            <div class="pieces">
+                @foreach (SkinPiece piece in view.Shown)
+                {
+                    @* En un outfit no separable las piezas no se eligen sueltas. *@
+                    <label class="piece @(IsEnabled(piece) ? "" : "disabled") @(locked ? "fixed" : "")" @key="piece.Id">
+                        @if (!locked)
+                        {
+                            <input type="checkbox"
+                                   checked="@IsEnabled(piece)"
+                                   @onchange="() => Toggle(piece)" />
+                        }
+                        <img src="@piece.Image" alt="@piece.Name" loading="lazy" />
+                        <span class="part">@piece.Part</span>
+                        <span class="piece-name">@piece.Name</span>
+                    </label>
+                }
+            </div>
+
+        </article>
+    };
+
+    // Base y Prestige primero; dentro de cada bloque, de la A a la Z.
+    private IEnumerable<OutfitView> VisibleOutfits() =>
+        FilterOutfits()
+            .OrderByDescending(v => v.IsBase)
+            .ThenBy(v => SkinDisplay.Normalize(v.Name), StringComparer.Ordinal)
+            .ThenBy(v => v.Id);
+
+    private IEnumerable<OutfitView> FilterOutfits()
+    {
+        foreach (var group in Skins.GroupBy(s => s.OutfitId))
+        {
+            List<SkinPiece> all = SkinDisplay.InOrder(group).ToList();
+            bool locked = !all[0].IsSeparable;
+
+            if (typeFilter == OutfitType.Separable && locked) continue;
+            if (typeFilter == OutfitType.Inseparable && !locked) continue;
+            if (partFilter != null && !all.Any(s => s.Part == partFilter)) continue;
+
+            string name = SkinDisplay.OutfitName(all);
+
+            if (!SkinDisplay.Matches(name, search) &&
+                !all.Any(s => SkinDisplay.Matches(s.Name, search))) continue;
+
+            // Un outfit no separable siempre se muestra completo.
+            List<SkinPiece> shown = locked || partFilter == null
+                ? all
+                : all.Where(s => s.Part == partFilter).ToList();
+
+            yield return new OutfitView(group.Key, name, SkinDisplay.IsBaseAndPrestige(all), all, shown);
+        }
+    }
+
+    private IEnumerable<SkinPiece> VisiblePieces() => VisibleOutfits().SelectMany(v => v.Shown);
+
+    private Task Toggle(SkinPiece piece) =>
+        SetEnabled(new[] { piece }, !IsEnabled(piece));
+
+    private async Task SetEnabled(IEnumerable<SkinPiece> pieces, bool enabled)
+    {
+        foreach (SkinPiece piece in pieces.ToList())
+        {
+            if (enabled)
+            {
+                DisabledIds.RemoveAll(id => id == piece.Id);
+            }
+            else if (!DisabledIds.Contains(piece.Id))
+            {
+                DisabledIds.Add(piece.Id);
+            }
+        }
+
+        // Actualiza los contadores de la página que abrió la ventana.
+        await OnChanged.InvokeAsync();
+    }
+}

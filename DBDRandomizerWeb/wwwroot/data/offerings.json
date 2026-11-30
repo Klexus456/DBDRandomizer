@@ -139,7 +139,7 @@
     "Id": 19,
     "Name": "Saquito de Amaranto Crispleaf",
     "Description": "Otorga un \u003Cspan style=\u0022color: #e8c252;\u0022\u003E\u002B50% \u003C/span\u003E de Puntos de Sangre adicionales en la categor\u00EDa de Puntuaci\u00F3n de \u003Cspan style=\u0022color: #e8c252;\u0022\u003ESupervivencia\u003C/span\u003E.",
-    "Rarity": "Rare",
+    "Rarity": "Common",
     "Image": "images/offerings/Crispleaf Amaranth Sachet.webp",
     "Role": "Survivor"
   },
@@ -154,10 +154,10 @@
   {
     "Id": 21,
     "Name": "Moneda Cortada",
-    "Description": "Reduce el n\u00FAmero de Cofres que aparecen en el Reino.",
-    "Rarity": "Uncommon",
+    "Description": "Reduce el n\u00FAmero de Cofres que aparecen en {YELLOW}2{RESET}.",
+    "Rarity": "VeryRare",
     "Image": "images/offerings/Cut Coin.webp",
-    "Role": "Killer"
+    "Role": "Survivor"
   },
   {
     "Id": 22,
@@ -323,7 +323,7 @@
     "Id": 44,
     "Name": "Memento Mori de Marfil",
     "Description": "Permite matar a \u003Cspan style=\u0022color: #e8c252;\u0022\u003E1 Sobreviviente\u003C/span\u003E que haya alcanzado \u003Cspan style=\u0022color: #ff8800;\u0022\u003E2 \u003C/span\u003E Etapas de Gancho durante la Partida.",
-    "Rarity": "VeryRare",
+    "Rarity": "Rare",
     "Image": "images/offerings/Ivory Mori.webp",
     "Role": "Killer"
   },
@@ -371,7 +371,7 @@
     "Id": 50,
     "Name": "Roble Petrificado",
     "Description": "Aumenta la distancia m\u00EDnima entre los lugares de aparici\u00F3n de los Ganchos en \u003Cspan style=\u0022color: #e8c252;\u0022\u003E1 metro\u003C/span\u003E.",
-    "Rarity": "Rare",
+    "Rarity": "VeryRare",
     "Image": "images/offerings/Petrified Oak.webp",
     "Role": "Survivor"
   },
@@ -475,7 +475,7 @@
     "Id": 63,
     "Name": "Sudario de Separaci\u00F3n",
     "Description": "Hace que los Sobrevivientes aparezcan separados al comienzo de la Partida.",
-    "Rarity": "VeryRare",
+    "Rarity": "Uncommon",
     "Image": "images/offerings/Shroud of Separation.webp",
     "Role": "Survivor"
   },
@@ -507,7 +507,7 @@
     "Id": 68,
     "Name": "Saquito de Guillermo Dulce",
     "Description": "Otorga un \u003Cspan style=\u0022color: #e8c252;\u0022\u003E\u002B25% \u003C/span\u003E de Puntos de Sangre adicionales en la categor\u00EDa de Puntuaci\u00F3n de \u003Cspan style=\u0022color: #e8c252;\u0022\u003EValent\u00EDa\u003C/span\u003E.",
-    "Rarity": "Uncommon",
+    "Rarity": "Common",
     "Image": "images/offerings/Sweet William Sachet.webp",
     "Role": "Survivor"
   },

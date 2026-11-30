@@ -325,7 +325,7 @@
   },
   {
     "Id": 37,
-    "Name": "Boogeyman's Robes",
+    "Name": "Boogeyman\u0027s Robes",
     "CharacterId": 5,
     "OutfitId": 22,
     "Part": "Torso",
@@ -442,7 +442,7 @@
   },
   {
     "Id": 50,
-    "Name": "Ruler's Scepter",
+    "Name": "Ruler\u0027s Scepter",
     "CharacterId": 7,
     "OutfitId": 26,
     "Part": "Weapon",
@@ -541,7 +541,7 @@
   },
   {
     "Id": 61,
-    "Name": "Queen's Shroud",
+    "Name": "Queen\u0027s Shroud",
     "CharacterId": 8,
     "OutfitId": 30,
     "Part": "Torso",
@@ -624,7 +624,7 @@
     "Id": 70,
     "Name": "Bloody Freddy",
     "CharacterId": 10,
-    "OutfitId": 34,
+    "OutfitId": 33,
     "Part": "Head",
     "Image": "images/cosmetics/killers/nightmare/base and prestige/Bloody Freddy.webp",
     "IsSeparable": true
@@ -633,7 +633,7 @@
     "Id": 71,
     "Name": "Bloody Gardener",
     "CharacterId": 10,
-    "OutfitId": 35,
+    "OutfitId": 33,
     "Part": "Torso",
     "Image": "images/cosmetics/killers/nightmare/base and prestige/Bloody Gardener.webp",
     "IsSeparable": true
@@ -651,7 +651,7 @@
     "Id": 73,
     "Name": "Freddy Krueger",
     "CharacterId": 10,
-    "OutfitId": 37,
+    "OutfitId": 36,
     "Part": "Head",
     "Image": "images/cosmetics/killers/nightmare/base and prestige/Freddy Krueger.webp",
     "IsSeparable": true
@@ -660,7 +660,7 @@
     "Id": 74,
     "Name": "Preschool Gardener",
     "CharacterId": 10,
-    "OutfitId": 38,
+    "OutfitId": 36,
     "Part": "Torso",
     "Image": "images/cosmetics/killers/nightmare/base and prestige/Preschool Gardener.webp",
     "IsSeparable": true
@@ -991,7 +991,7 @@
   },
   {
     "Id": 111,
-    "Name": "Butcher's Apron",
+    "Name": "Butcher\u0027s Apron",
     "CharacterId": 20,
     "OutfitId": 51,
     "Part": "Torso",
@@ -1036,7 +1036,7 @@
   },
   {
     "Id": 116,
-    "Name": "Gory Butcher's Apron",
+    "Name": "Gory Butcher\u0027s Apron",
     "CharacterId": 20,
     "OutfitId": 52,
     "Part": "Torso",
@@ -1153,7 +1153,7 @@
   },
   {
     "Id": 129,
-    "Name": "Azarov's Axe",
+    "Name": "Azarov\u0027s Axe",
     "CharacterId": 2,
     "OutfitId": 57,
     "Part": "Weapon",
@@ -1180,7 +1180,7 @@
   },
   {
     "Id": 132,
-    "Name": "Bloody Azarov's Axe",
+    "Name": "Bloody Azarov\u0027s Axe",
     "CharacterId": 2,
     "OutfitId": 58,
     "Part": "Weapon",
@@ -1243,7 +1243,7 @@
   },
   {
     "Id": 139,
-    "Name": "Farmhand's Undershirt",
+    "Name": "Farmhand\u0027s Undershirt",
     "CharacterId": 3,
     "OutfitId": 60,
     "Part": "Head",
@@ -1450,7 +1450,7 @@
   },
   {
     "Id": 162,
-    "Name": "Trapper's Mask",
+    "Name": "Trapper\u0027s Mask",
     "CharacterId": 1,
     "OutfitId": 74,
     "Part": "Head",
@@ -1684,7 +1684,7 @@
   },
   {
     "Id": 188,
-    "Name": "Grappler's One-Piece",
+    "Name": "Grappler\u0027s One-Piece",
     "CharacterId": 1,
     "OutfitId": 87,
     "Part": "Torso",
@@ -2071,7 +2071,7 @@
   },
   {
     "Id": 231,
-    "Name": "Butcher's Bane",
+    "Name": "Butcher\u0027s Bane",
     "CharacterId": 1,
     "OutfitId": 112,
     "Part": "Torso",
@@ -2305,7 +2305,7 @@
   },
   {
     "Id": 257,
-    "Name": "Miner's Helmet",
+    "Name": "Miner\u0027s Helmet",
     "CharacterId": 1,
     "OutfitId": 121,
     "Part": "Head",
@@ -2431,7 +2431,7 @@
   },
   {
     "Id": 271,
-    "Name": "Neptune's Failure",
+    "Name": "Neptune\u0027s Failure",
     "CharacterId": 1,
     "OutfitId": 126,
     "Part": "Torso",
@@ -2440,7 +2440,7 @@
   },
   {
     "Id": 272,
-    "Name": "Ocean's Razor",
+    "Name": "Ocean\u0027s Razor",
     "CharacterId": 1,
     "OutfitId": 126,
     "Part": "Weapon",
@@ -2449,7 +2449,7 @@
   },
   {
     "Id": 273,
-    "Name": "Sailor's Fate",
+    "Name": "Sailor\u0027s Fate",
     "CharacterId": 1,
     "OutfitId": 126,
     "Part": "Head",
@@ -2593,7 +2593,7 @@
   },
   {
     "Id": 289,
-    "Name": "Wraith's Mask",
+    "Name": "Wraith\u0027s Mask",
     "CharacterId": 2,
     "OutfitId": 137,
     "Part": "Head",
@@ -2728,7 +2728,7 @@
   },
   {
     "Id": 304,
-    "Name": "Noble's Cloak",
+    "Name": "Noble\u0027s Cloak",
     "CharacterId": 2,
     "OutfitId": 143,
     "Part": "Torso",
@@ -2800,7 +2800,7 @@
   },
   {
     "Id": 312,
-    "Name": "Fool's Cap",
+    "Name": "Fool\u0027s Cap",
     "CharacterId": 2,
     "OutfitId": 146,
     "Part": "Head",
@@ -2998,7 +2998,7 @@
   },
   {
     "Id": 334,
-    "Name": "Azarov's Axe (5th Anniversary)",
+    "Name": "Azarov\u0027s Axe (5th Anniversary)",
     "CharacterId": 2,
     "OutfitId": 154,
     "Part": "Weapon",
@@ -3106,7 +3106,7 @@
   },
   {
     "Id": 346,
-    "Name": "Reaper's Cloak (Cruel)",
+    "Name": "Reaper\u0027s Cloak (Cruel)",
     "CharacterId": 2,
     "OutfitId": 165,
     "Part": "Head",
@@ -3124,7 +3124,7 @@
   },
   {
     "Id": 348,
-    "Name": "Shredder's Cloak (Grim)",
+    "Name": "Shredder\u0027s Cloak (Grim)",
     "CharacterId": 2,
     "OutfitId": 166,
     "Part": "Head",
@@ -3133,11 +3133,11 @@
   },
   {
     "Id": 349,
-    "Name": "Gentleman’s Attire",
+    "Name": "Gentleman\u2019s Attire",
     "CharacterId": 2,
     "OutfitId": 167,
     "Part": "Torso",
-    "Image": "images/cosmetics/killers/wraith/store/discourteous revenge/Gentleman’s Attire.webp",
+    "Image": "images/cosmetics/killers/wraith/store/discourteous revenge/Gentleman\u2019s Attire.webp",
     "IsSeparable": true
   },
   {
@@ -3304,11 +3304,11 @@
   },
   {
     "Id": 368,
-    "Name": "Fortune’s Fate",
+    "Name": "Fortune\u2019s Fate",
     "CharacterId": 2,
     "OutfitId": 173,
     "Part": "Weapon",
-    "Image": "images/cosmetics/killers/wraith/store/the golden ox/Fortune’s Fate.webp",
+    "Image": "images/cosmetics/killers/wraith/store/the golden ox/Fortune\u2019s Fate.webp",
     "IsSeparable": true
   },
   {
@@ -3412,11 +3412,11 @@
   },
   {
     "Id": 380,
-    "Name": "Rancher's Vest & Hat",
+    "Name": "Rancher\u0027s Vest \u0026 Hat",
     "CharacterId": 3,
     "OutfitId": 178,
     "Part": "Head",
-    "Image": "images/cosmetics/killers/hillbilly/dlc/Rancher_s Vest & Hat.webp",
+    "Image": "images/cosmetics/killers/hillbilly/dlc/Rancher_s Vest \u0026 Hat.webp",
     "IsSeparable": true
   },
   {
@@ -3610,7 +3610,7 @@
   },
   {
     "Id": 402,
-    "Name": "Frontman's Costume",
+    "Name": "Frontman\u0027s Costume",
     "CharacterId": 3,
     "OutfitId": 192,
     "Part": "Torso",
@@ -3637,7 +3637,7 @@
   },
   {
     "Id": 405,
-    "Name": "Frontman's Costume (Deep Rift 1)",
+    "Name": "Frontman\u0027s Costume (Deep Rift 1)",
     "CharacterId": 3,
     "OutfitId": 193,
     "Part": "Torso",
@@ -3664,7 +3664,7 @@
   },
   {
     "Id": 408,
-    "Name": "Frontliner's Costume (Deep Rift)",
+    "Name": "Frontliner\u0027s Costume (Deep Rift)",
     "CharacterId": 3,
     "OutfitId": 194,
     "Part": "Torso",
@@ -3718,7 +3718,7 @@
   },
   {
     "Id": 414,
-    "Name": "Butcher's Harvest",
+    "Name": "Butcher\u0027s Harvest",
     "CharacterId": 3,
     "OutfitId": 196,
     "Part": "Weapon",
@@ -3889,7 +3889,7 @@
   },
   {
     "Id": 433,
-    "Name": "Hillbilly's Mask",
+    "Name": "Hillbilly\u0027s Mask",
     "CharacterId": 3,
     "OutfitId": 204,
     "Part": "Head",
@@ -3970,7 +3970,7 @@
   },
   {
     "Id": 442,
-    "Name": "Vicious Miner's Shovel",
+    "Name": "Vicious Miner\u0027s Shovel",
     "CharacterId": 3,
     "OutfitId": 212,
     "Part": "Weapon",
@@ -3997,7 +3997,7 @@
   },
   {
     "Id": 445,
-    "Name": "Buck's Hunting Cap",
+    "Name": "Buck\u0027s Hunting Cap",
     "CharacterId": 3,
     "OutfitId": 214,
     "Part": "Head",
@@ -4033,7 +4033,7 @@
   },
   {
     "Id": 449,
-    "Name": "Grill 'Em Good Cow Leg",
+    "Name": "Grill \u0027Em Good Cow Leg",
     "CharacterId": 3,
     "OutfitId": 215,
     "Part": "Weapon",
@@ -4078,7 +4078,7 @@
   },
   {
     "Id": 454,
-    "Name": "Bloodied Miner's Pickaxe",
+    "Name": "Bloodied Miner\u0027s Pickaxe",
     "CharacterId": 3,
     "OutfitId": 217,
     "Part": "Weapon",
@@ -4195,7 +4195,7 @@
   },
   {
     "Id": 467,
-    "Name": "Nature's Protection",
+    "Name": "Nature\u0027s Protection",
     "CharacterId": 3,
     "OutfitId": 221,
     "Part": "Weapon",
@@ -4249,7 +4249,7 @@
   },
   {
     "Id": 473,
-    "Name": "Fate's Cruelty",
+    "Name": "Fate\u0027s Cruelty",
     "CharacterId": 4,
     "OutfitId": 224,
     "Part": "Weapon",
@@ -4276,7 +4276,7 @@
   },
   {
     "Id": 476,
-    "Name": "Fate's Cruelty (Deep Rift 1)",
+    "Name": "Fate\u0027s Cruelty (Deep Rift 1)",
     "CharacterId": 4,
     "OutfitId": 225,
     "Part": "Weapon",
@@ -4303,7 +4303,7 @@
   },
   {
     "Id": 479,
-    "Name": "Fate's Cruelty (Deep Rift 2)",
+    "Name": "Fate\u0027s Cruelty (Deep Rift 2)",
     "CharacterId": 4,
     "OutfitId": 226,
     "Part": "Weapon",
@@ -4528,7 +4528,7 @@
   },
   {
     "Id": 504,
-    "Name": "Mourner's Wedding Gown",
+    "Name": "Mourner\u0027s Wedding Gown",
     "CharacterId": 4,
     "OutfitId": 234,
     "Part": "Torso",
@@ -4645,7 +4645,7 @@
   },
   {
     "Id": 517,
-    "Name": "A Widow's Gown (Stifled)",
+    "Name": "A Widow\u0027s Gown (Stifled)",
     "CharacterId": 4,
     "OutfitId": 239,
     "Part": "Torso",
@@ -5311,7 +5311,7 @@
   },
   {
     "Id": 591,
-    "Name": "Brute's Xiphos",
+    "Name": "Brute\u0027s Xiphos",
     "CharacterId": 18,
     "OutfitId": 264,
     "Part": "Weapon",
@@ -5473,7 +5473,7 @@
   },
   {
     "Id": 609,
-    "Name": "Executioner's Apron",
+    "Name": "Executioner\u0027s Apron",
     "CharacterId": 20,
     "OutfitId": 270,
     "Part": "Torso",
@@ -5536,7 +5536,7 @@
   },
   {
     "Id": 616,
-    "Name": "Ferryman's Tunic",
+    "Name": "Ferryman\u0027s Tunic",
     "CharacterId": 21,
     "OutfitId": 272,
     "Part": "Torso",
@@ -5581,11 +5581,11 @@
   },
   {
     "Id": 621,
-    "Name": "Scientist’s Scowl",
+    "Name": "Scientist\u2019s Scowl",
     "CharacterId": 21,
     "OutfitId": 274,
     "Part": "Head",
-    "Image": "images/cosmetics/killers/blight/store/william birkin/Scientist’s Scowl.webp",
+    "Image": "images/cosmetics/killers/blight/store/william birkin/Scientist\u2019s Scowl.webp",
     "IsSeparable": false
   },
   {
@@ -5603,7 +5603,7 @@
     "CharacterId": 22,
     "OutfitId": 275,
     "Part": "Head",
-    "Image": "images/cosmetics/killers/twins/store/blood & guts/Intestinal Crown.webp",
+    "Image": "images/cosmetics/killers/twins/store/blood \u0026 guts/Intestinal Crown.webp",
     "IsSeparable": false
   },
   {
@@ -5612,16 +5612,16 @@
     "CharacterId": 22,
     "OutfitId": 275,
     "Part": "Weapon",
-    "Image": "images/cosmetics/killers/twins/store/blood & guts/Pig Gutter.webp",
+    "Image": "images/cosmetics/killers/twins/store/blood \u0026 guts/Pig Gutter.webp",
     "IsSeparable": false
   },
   {
     "Id": 625,
-    "Name": "Swine’s Mercy",
+    "Name": "Swine\u2019s Mercy",
     "CharacterId": 22,
     "OutfitId": 275,
     "Part": "Torso",
-    "Image": "images/cosmetics/killers/twins/store/blood & guts/Swine’s Mercy.webp",
+    "Image": "images/cosmetics/killers/twins/store/blood \u0026 guts/Swine\u2019s Mercy.webp",
     "IsSeparable": false
   },
   {
@@ -5788,11 +5788,11 @@
   },
   {
     "Id": 644,
-    "Name": "Dented Hook & Chain",
+    "Name": "Dented Hook \u0026 Chain",
     "CharacterId": 25,
     "OutfitId": 282,
     "Part": "Weapon",
-    "Image": "images/cosmetics/killers/cenobite/store/chatterer/Dented Hook & Chain.webp",
+    "Image": "images/cosmetics/killers/cenobite/store/chatterer/Dented Hook \u0026 Chain.webp",
     "IsSeparable": false
   },
   {
@@ -6040,7 +6040,7 @@
   },
   {
     "Id": 672,
-    "Name": "Deceiver's Tongue",
+    "Name": "Deceiver\u0027s Tongue",
     "CharacterId": 28,
     "OutfitId": 291,
     "Part": "Torso",
@@ -6130,11 +6130,11 @@
   },
   {
     "Id": 682,
-    "Name": "Leader’s Uniform",
+    "Name": "Leader\u2019s Uniform",
     "CharacterId": 29,
     "OutfitId": 294,
     "Part": "Torso",
-    "Image": "images/cosmetics/killers/mastermind/store/albert wesker (s.t.a.r.s.)/Leader’s Uniform.webp",
+    "Image": "images/cosmetics/killers/mastermind/store/albert wesker (s.t.a.r.s.)/Leader\u2019s Uniform.webp",
     "IsSeparable": false
   },
   {
@@ -6670,7 +6670,7 @@
   },
   {
     "Id": 742,
-    "Name": "Vecna's Mask",
+    "Name": "Vecna\u0027s Mask",
     "CharacterId": 36,
     "OutfitId": 314,
     "Part": "Head",
@@ -6922,11 +6922,11 @@
   },
   {
     "Id": 770,
-    "Name": "Bowtie & Boutonniere",
+    "Name": "Bowtie \u0026 Boutonniere",
     "CharacterId": 40,
     "OutfitId": 324,
     "Part": "Torso",
-    "Image": "images/cosmetics/killers/animatronic/shop/clown springtrap/Bowtie & Boutonniere.webp",
+    "Image": "images/cosmetics/killers/animatronic/shop/clown springtrap/Bowtie \u0026 Boutonniere.webp",
     "IsSeparable": false
   },
   {
@@ -7021,7 +7021,7 @@
   },
   {
     "Id": 781,
-    "Name": "Killer's Sneer",
+    "Name": "Killer\u0027s Sneer",
     "CharacterId": 40,
     "OutfitId": 327,
     "Part": "Head",
@@ -7057,7 +7057,7 @@
   },
   {
     "Id": 785,
-    "Name": "Dimension Walker'",
+    "Name": "Dimension Walker\u0027",
     "CharacterId": 42,
     "OutfitId": 329,
     "Part": "Torso",
@@ -7273,7 +7273,7 @@
   },
   {
     "Id": 809,
-    "Name": "Doctor's Coat",
+    "Name": "Doctor\u0027s Coat",
     "CharacterId": 7,
     "OutfitId": 337,
     "Part": "Torso",
@@ -7300,7 +7300,7 @@
   },
   {
     "Id": 812,
-    "Name": "Bloody Doctor's Coat",
+    "Name": "Bloody Doctor\u0027s Coat",
     "CharacterId": 7,
     "OutfitId": 338,
     "Part": "Torso",
@@ -7372,7 +7372,7 @@
   },
   {
     "Id": 820,
-    "Name": "Bloody Pillager's Sarafan",
+    "Name": "Bloody Pillager\u0027s Sarafan",
     "CharacterId": 8,
     "OutfitId": 340,
     "Part": "Torso",
@@ -7399,7 +7399,7 @@
   },
   {
     "Id": 823,
-    "Name": "Pillager's Sarafan",
+    "Name": "Pillager\u0027s Sarafan",
     "CharacterId": 8,
     "OutfitId": 341,
     "Part": "Torso",
@@ -7588,11 +7588,11 @@
   },
   {
     "Id": 844,
-    "Name": "Thorn’s Kiss",
+    "Name": "Thorn\u2019s Kiss",
     "CharacterId": 11,
     "OutfitId": 348,
     "Part": "Weapon",
-    "Image": "images/cosmetics/killers/pig/rift/amanda_s rebirth/Thorn’s Kiss.webp",
+    "Image": "images/cosmetics/killers/pig/rift/amanda_s rebirth/Thorn\u2019s Kiss.webp",
     "IsSeparable": true
   },
   {
@@ -8083,7 +8083,7 @@
   },
   {
     "Id": 899,
-    "Name": "Nurse's Mask",
+    "Name": "Nurse\u0027s Mask",
     "CharacterId": 4,
     "OutfitId": 375,
     "Part": "Head",
@@ -8209,7 +8209,7 @@
   },
   {
     "Id": 913,
-    "Name": "Hag's Mask",
+    "Name": "Hag\u0027s Mask",
     "CharacterId": 6,
     "OutfitId": 389,
     "Part": "Head",
@@ -8263,7 +8263,7 @@
   },
   {
     "Id": 919,
-    "Name": "Grandmother's Gown",
+    "Name": "Grandmother\u0027s Gown",
     "CharacterId": 6,
     "OutfitId": 394,
     "Part": "Torso",
@@ -8866,7 +8866,7 @@
   },
   {
     "Id": 986,
-    "Name": "Doctor's Mask",
+    "Name": "Doctor\u0027s Mask",
     "CharacterId": 7,
     "OutfitId": 419,
     "Part": "Head",
@@ -8983,7 +8983,7 @@
   },
   {
     "Id": 999,
-    "Name": "Innovator's Gift",
+    "Name": "Innovator\u0027s Gift",
     "CharacterId": 7,
     "OutfitId": 427,
     "Part": "Weapon",
@@ -9262,7 +9262,7 @@
   },
   {
     "Id": 1030,
-    "Name": "Mind's Eye",
+    "Name": "Mind\u0027s Eye",
     "CharacterId": 7,
     "OutfitId": 440,
     "Part": "Head",
@@ -9676,7 +9676,7 @@
   },
   {
     "Id": 1076,
-    "Name": "Winter's Respite",
+    "Name": "Winter\u0027s Respite",
     "CharacterId": 8,
     "OutfitId": 462,
     "Part": "Torso",
@@ -9694,7 +9694,7 @@
   },
   {
     "Id": 1078,
-    "Name": "Captive's Helm",
+    "Name": "Captive\u0027s Helm",
     "CharacterId": 8,
     "OutfitId": 463,
     "Part": "Head",
@@ -9721,7 +9721,7 @@
   },
   {
     "Id": 1081,
-    "Name": "Captive's Helm (Deep Rift)",
+    "Name": "Captive\u0027s Helm (Deep Rift)",
     "CharacterId": 8,
     "OutfitId": 464,
     "Part": "Head",
@@ -9766,7 +9766,7 @@
   },
   {
     "Id": 1086,
-    "Name": "Teacher's Mask",
+    "Name": "Teacher\u0027s Mask",
     "CharacterId": 8,
     "OutfitId": 465,
     "Part": "Head",
@@ -9793,7 +9793,7 @@
   },
   {
     "Id": 1089,
-    "Name": "Teacher's Mask (Deep Rift 1)",
+    "Name": "Teacher\u0027s Mask (Deep Rift 1)",
     "CharacterId": 8,
     "OutfitId": 466,
     "Part": "Head",
@@ -9820,7 +9820,7 @@
   },
   {
     "Id": 1092,
-    "Name": "Teacher's Mask (Deep Rift 2)",
+    "Name": "Teacher\u0027s Mask (Deep Rift 2)",
     "CharacterId": 8,
     "OutfitId": 467,
     "Part": "Head",
@@ -10261,7 +10261,7 @@
   },
   {
     "Id": 1141,
-    "Name": "Thick Hunter's Coat",
+    "Name": "Thick Hunter\u0027s Coat",
     "CharacterId": 8,
     "OutfitId": 489,
     "Part": "Torso",
@@ -10288,7 +10288,7 @@
   },
   {
     "Id": 1144,
-    "Name": "Winter's Hearth",
+    "Name": "Winter\u0027s Hearth",
     "CharacterId": 8,
     "OutfitId": 490,
     "Part": "Torso",
@@ -10378,11 +10378,11 @@
   },
   {
     "Id": 1154,
-    "Name": "Homemaker’s Apron",
+    "Name": "Homemaker\u2019s Apron",
     "CharacterId": 9,
     "OutfitId": 494,
     "Part": "Torso",
-    "Image": "images/cosmetics/killers/cannibal/store/old lady/Homemaker’s Apron.webp",
+    "Image": "images/cosmetics/killers/cannibal/store/old lady/Homemaker\u2019s Apron.webp",
     "IsSeparable": true
   },
   {
@@ -10486,7 +10486,7 @@
   },
   {
     "Id": 1166,
-    "Name": "Pig's Mask",
+    "Name": "Pig\u0027s Mask",
     "CharacterId": 11,
     "OutfitId": 498,
     "Part": "Head",
@@ -10504,7 +10504,7 @@
   },
   {
     "Id": 1168,
-    "Name": "Biker's Gear",
+    "Name": "Biker\u0027s Gear",
     "CharacterId": 11,
     "OutfitId": 499,
     "Part": "Torso",
@@ -10567,7 +10567,7 @@
   },
   {
     "Id": 1175,
-    "Name": "Clown's Mask",
+    "Name": "Clown\u0027s Mask",
     "CharacterId": 12,
     "OutfitId": 502,
     "Part": "Head",
@@ -10648,7 +10648,7 @@
   },
   {
     "Id": 1184,
-    "Name": "Knock'em Dead",
+    "Name": "Knock\u0027em Dead",
     "CharacterId": 12,
     "OutfitId": 508,
     "Part": "Torso",
@@ -10864,7 +10864,7 @@
   },
   {
     "Id": 1208,
-    "Name": "Singer's Knife",
+    "Name": "Singer\u0027s Knife",
     "CharacterId": 12,
     "OutfitId": 516,
     "Part": "Weapon",
@@ -10945,7 +10945,7 @@
   },
   {
     "Id": 1217,
-    "Name": "Ringmaster's Suit (Amusing)",
+    "Name": "Ringmaster\u0027s Suit (Amusing)",
     "CharacterId": 12,
     "OutfitId": 522,
     "Part": "Torso",
@@ -10954,7 +10954,7 @@
   },
   {
     "Id": 1218,
-    "Name": "Ringmaster's Suit (Cheerful)",
+    "Name": "Ringmaster\u0027s Suit (Cheerful)",
     "CharacterId": 12,
     "OutfitId": 523,
     "Part": "Torso",
@@ -10963,7 +10963,7 @@
   },
   {
     "Id": 1219,
-    "Name": "Ringmaster's Suit (Comical)",
+    "Name": "Ringmaster\u0027s Suit (Comical)",
     "CharacterId": 12,
     "OutfitId": 524,
     "Part": "Torso",
@@ -10972,7 +10972,7 @@
   },
   {
     "Id": 1220,
-    "Name": "Ringmaster's Suit (Jolly)",
+    "Name": "Ringmaster\u0027s Suit (Jolly)",
     "CharacterId": 12,
     "OutfitId": 525,
     "Part": "Torso",
@@ -10981,7 +10981,7 @@
   },
   {
     "Id": 1221,
-    "Name": "Ringmaster's Suit (Witty)",
+    "Name": "Ringmaster\u0027s Suit (Witty)",
     "CharacterId": 12,
     "OutfitId": 526,
     "Part": "Torso",
@@ -10999,7 +10999,7 @@
   },
   {
     "Id": 1223,
-    "Name": "Party's Edge",
+    "Name": "Party\u0027s Edge",
     "CharacterId": 12,
     "OutfitId": 528,
     "Part": "Weapon",
@@ -11323,7 +11323,7 @@
   },
   {
     "Id": 1259,
-    "Name": "Spirit's Mask",
+    "Name": "Spirit\u0027s Mask",
     "CharacterId": 13,
     "OutfitId": 542,
     "Part": "Head",
@@ -11386,11 +11386,11 @@
   },
   {
     "Id": 1266,
-    "Name": "Thunder & Lightning",
+    "Name": "Thunder \u0026 Lightning",
     "CharacterId": 13,
     "OutfitId": 547,
     "Part": "Head",
-    "Image": "images/cosmetics/killers/spirit/rift/Thunder & Lightning.webp",
+    "Image": "images/cosmetics/killers/spirit/rift/Thunder \u0026 Lightning.webp",
     "IsSeparable": true
   },
   {
@@ -11809,11 +11809,11 @@
   },
   {
     "Id": 1313,
-    "Name": "Twilight’s End",
+    "Name": "Twilight\u2019s End",
     "CharacterId": 13,
     "OutfitId": 564,
     "Part": "Weapon",
-    "Image": "images/cosmetics/killers/spirit/store/furious nyx/Twilight’s End.webp",
+    "Image": "images/cosmetics/killers/spirit/store/furious nyx/Twilight\u2019s End.webp",
     "IsSeparable": true
   },
   {
@@ -12079,11 +12079,11 @@
   },
   {
     "Id": 1343,
-    "Name": "Vengeful Ōdachi",
+    "Name": "Vengeful \u014Cdachi",
     "CharacterId": 13,
     "OutfitId": 574,
     "Part": "Weapon",
-    "Image": "images/cosmetics/killers/spirit/store/the reckoning/Vengeful Ōdachi.webp",
+    "Image": "images/cosmetics/killers/spirit/store/the reckoning/Vengeful \u014Cdachi.webp",
     "IsSeparable": true
   },
   {
@@ -12205,7 +12205,7 @@
   },
   {
     "Id": 1357,
-    "Name": "Legion's Mask",
+    "Name": "Legion\u0027s Mask",
     "CharacterId": 14,
     "OutfitId": 584,
     "Part": "Head",
@@ -12358,7 +12358,7 @@
   },
   {
     "Id": 1374,
-    "Name": "Privateer's Bounty",
+    "Name": "Privateer\u0027s Bounty",
     "CharacterId": 14,
     "OutfitId": 592,
     "Part": "Torso",
@@ -12466,7 +12466,7 @@
   },
   {
     "Id": 1386,
-    "Name": "Season's Killing",
+    "Name": "Season\u0027s Killing",
     "CharacterId": 14,
     "OutfitId": 599,
     "Part": "Torso",
@@ -13051,7 +13051,7 @@
   },
   {
     "Id": 1451,
-    "Name": "Plague's Mask",
+    "Name": "Plague\u0027s Mask",
     "CharacterId": 15,
     "OutfitId": 624,
     "Part": "Head",
@@ -13096,7 +13096,7 @@
   },
   {
     "Id": 1456,
-    "Name": "Usurper's Censer",
+    "Name": "Usurper\u0027s Censer",
     "CharacterId": 15,
     "OutfitId": 626,
     "Part": "Weapon",
@@ -13123,7 +13123,7 @@
   },
   {
     "Id": 1459,
-    "Name": "Usurper's Censer (Deep Rift)",
+    "Name": "Usurper\u0027s Censer (Deep Rift)",
     "CharacterId": 15,
     "OutfitId": 627,
     "Part": "Weapon",
@@ -13267,7 +13267,7 @@
   },
   {
     "Id": 1475,
-    "Name": "Elder's Wisdom",
+    "Name": "Elder\u0027s Wisdom",
     "CharacterId": 15,
     "OutfitId": 632,
     "Part": "Head",
@@ -13375,7 +13375,7 @@
   },
   {
     "Id": 1487,
-    "Name": "Sinner's End",
+    "Name": "Sinner\u0027s End",
     "CharacterId": 15,
     "OutfitId": 636,
     "Part": "Torso",
@@ -13807,7 +13807,7 @@
   },
   {
     "Id": 1535,
-    "Name": "Survivalist's Blade",
+    "Name": "Survivalist\u0027s Blade",
     "CharacterId": 16,
     "OutfitId": 652,
     "Part": "Weapon",
@@ -13834,7 +13834,7 @@
   },
   {
     "Id": 1538,
-    "Name": "Survivalist's Blade (Deep Rift)",
+    "Name": "Survivalist\u0027s Blade (Deep Rift)",
     "CharacterId": 16,
     "OutfitId": 653,
     "Part": "Weapon",
@@ -14113,7 +14113,7 @@
   },
   {
     "Id": 1569,
-    "Name": "Ghost Face's Mask",
+    "Name": "Ghost Face\u0027s Mask",
     "CharacterId": 16,
     "OutfitId": 670,
     "Part": "Head",
@@ -14662,11 +14662,11 @@
   },
   {
     "Id": 1630,
-    "Name": "Wolfen Fur & Heavy Skulls",
+    "Name": "Wolfen Fur \u0026 Heavy Skulls",
     "CharacterId": 18,
     "OutfitId": 690,
     "Part": "Torso",
-    "Image": "images/cosmetics/killers/oni/store/ice-cold legacy/Wolfen Fur & Heavy Skulls.webp",
+    "Image": "images/cosmetics/killers/oni/store/ice-cold legacy/Wolfen Fur \u0026 Heavy Skulls.webp",
     "IsSeparable": true
   },
   {
@@ -15103,7 +15103,7 @@
   },
   {
     "Id": 1680,
-    "Name": "Oni's Mask",
+    "Name": "Oni\u0027s Mask",
     "CharacterId": 18,
     "OutfitId": 709,
     "Part": "Head",
@@ -15175,7 +15175,7 @@
   },
   {
     "Id": 1688,
-    "Name": "Deathslinger's Mask",
+    "Name": "Deathslinger\u0027s Mask",
     "CharacterId": 19,
     "OutfitId": 717,
     "Part": "Head",
@@ -15274,7 +15274,7 @@
   },
   {
     "Id": 1699,
-    "Name": "Rail's End",
+    "Name": "Rail\u0027s End",
     "CharacterId": 19,
     "OutfitId": 722,
     "Part": "Weapon",
@@ -15454,11 +15454,11 @@
   },
   {
     "Id": 1719,
-    "Name": "Bolt & Ooze",
+    "Name": "Bolt \u0026 Ooze",
     "CharacterId": 19,
     "OutfitId": 732,
     "Part": "Weapon",
-    "Image": "images/cosmetics/killers/deathslinger/store/blighted bounty hunter/Bolt & Ooze.webp",
+    "Image": "images/cosmetics/killers/deathslinger/store/blighted bounty hunter/Bolt \u0026 Ooze.webp",
     "IsSeparable": true
   },
   {
@@ -15544,7 +15544,7 @@
   },
   {
     "Id": 1729,
-    "Name": "Rail's Razor",
+    "Name": "Rail\u0027s Razor",
     "CharacterId": 19,
     "OutfitId": 735,
     "Part": "Weapon",
@@ -15607,16 +15607,16 @@
   },
   {
     "Id": 1736,
-    "Name": "Stolen Hat & Pipe",
+    "Name": "Stolen Hat \u0026 Pipe",
     "CharacterId": 19,
     "OutfitId": 737,
     "Part": "Head",
-    "Image": "images/cosmetics/killers/deathslinger/store/fishy target/Stolen Hat & Pipe.webp",
+    "Image": "images/cosmetics/killers/deathslinger/store/fishy target/Stolen Hat \u0026 Pipe.webp",
     "IsSeparable": true
   },
   {
     "Id": 1737,
-    "Name": "Devil's Grin",
+    "Name": "Devil\u0027s Grin",
     "CharacterId": 19,
     "OutfitId": 738,
     "Part": "Head",
@@ -15634,7 +15634,7 @@
   },
   {
     "Id": 1739,
-    "Name": "Sinner's Scars",
+    "Name": "Sinner\u0027s Scars",
     "CharacterId": 19,
     "OutfitId": 738,
     "Part": "Torso",
@@ -15769,7 +15769,7 @@
   },
   {
     "Id": 1754,
-    "Name": "Rail's Edge",
+    "Name": "Rail\u0027s Edge",
     "CharacterId": 19,
     "OutfitId": 743,
     "Part": "Weapon",
@@ -15841,7 +15841,7 @@
   },
   {
     "Id": 1762,
-    "Name": "Blight's Mask",
+    "Name": "Blight\u0027s Mask",
     "CharacterId": 21,
     "OutfitId": 747,
     "Part": "Head",
@@ -15976,7 +15976,7 @@
   },
   {
     "Id": 1777,
-    "Name": "Ambition's Grip",
+    "Name": "Ambition\u0027s Grip",
     "CharacterId": 21,
     "OutfitId": 754,
     "Part": "Weapon",
@@ -16003,7 +16003,7 @@
   },
   {
     "Id": 1780,
-    "Name": "Ambition's Grip (Deep Rift 1)",
+    "Name": "Ambition\u0027s Grip (Deep Rift 1)",
     "CharacterId": 21,
     "OutfitId": 755,
     "Part": "Weapon",
@@ -16030,7 +16030,7 @@
   },
   {
     "Id": 1783,
-    "Name": "Ambition's Grip (Deep Rift 2)",
+    "Name": "Ambition\u0027s Grip (Deep Rift 2)",
     "CharacterId": 21,
     "OutfitId": 756,
     "Part": "Weapon",
@@ -16354,7 +16354,7 @@
   },
   {
     "Id": 1819,
-    "Name": "Gentleman's Cudgel",
+    "Name": "Gentleman\u0027s Cudgel",
     "CharacterId": 21,
     "OutfitId": 770,
     "Part": "Weapon",
@@ -16696,11 +16696,11 @@
   },
   {
     "Id": 1857,
-    "Name": "Victor’s Sentinel (Yellow & White)",
+    "Name": "Victor\u2019s Sentinel (Yellow \u0026 White)",
     "CharacterId": 22,
     "OutfitId": 786,
     "Part": "Torso",
-    "Image": "images/cosmetics/killers/twins/store/from the gutters/Victor’s Sentinel (Yellow & White).webp",
+    "Image": "images/cosmetics/killers/twins/store/from the gutters/Victor\u2019s Sentinel (Yellow \u0026 White).webp",
     "IsSeparable": true
   },
   {
@@ -16723,11 +16723,11 @@
   },
   {
     "Id": 1860,
-    "Name": "Victor’s Sentinel (Green & White)",
+    "Name": "Victor\u2019s Sentinel (Green \u0026 White)",
     "CharacterId": 22,
     "OutfitId": 787,
     "Part": "Torso",
-    "Image": "images/cosmetics/killers/twins/store/from the ruins/Victor’s Sentinel (Green & White).webp",
+    "Image": "images/cosmetics/killers/twins/store/from the ruins/Victor\u2019s Sentinel (Green \u0026 White).webp",
     "IsSeparable": true
   },
   {
@@ -16750,11 +16750,11 @@
   },
   {
     "Id": 1863,
-    "Name": "Victor’s Sentinel (Brown & Red)",
+    "Name": "Victor\u2019s Sentinel (Brown \u0026 Red)",
     "CharacterId": 22,
     "OutfitId": 788,
     "Part": "Torso",
-    "Image": "images/cosmetics/killers/twins/store/from the wastes/Victor’s Sentinel (Brown & Red).webp",
+    "Image": "images/cosmetics/killers/twins/store/from the wastes/Victor\u2019s Sentinel (Brown \u0026 Red).webp",
     "IsSeparable": true
   },
   {
@@ -16813,7 +16813,7 @@
   },
   {
     "Id": 1870,
-    "Name": "Fisherman's Apron",
+    "Name": "Fisherman\u0027s Apron",
     "CharacterId": 22,
     "OutfitId": 791,
     "Part": "Torso",
@@ -16912,7 +16912,7 @@
   },
   {
     "Id": 1881,
-    "Name": "Serpent's Kiss",
+    "Name": "Serpent\u0027s Kiss",
     "CharacterId": 23,
     "OutfitId": 794,
     "Part": "Weapon",
@@ -17137,11 +17137,11 @@
   },
   {
     "Id": 1906,
-    "Name": "Cloak & Dagger",
+    "Name": "Cloak \u0026 Dagger",
     "CharacterId": 23,
     "OutfitId": 803,
     "Part": "Torso",
-    "Image": "images/cosmetics/killers/trickster/rift/supergroup star/Cloak & Dagger.webp",
+    "Image": "images/cosmetics/killers/trickster/rift/supergroup star/Cloak \u0026 Dagger.webp",
     "IsSeparable": true
   },
   {
@@ -17713,11 +17713,11 @@
   },
   {
     "Id": 1970,
-    "Name": "Hook & Chain",
+    "Name": "Hook \u0026 Chain",
     "CharacterId": 25,
     "OutfitId": 824,
     "Part": "Weapon",
-    "Image": "images/cosmetics/killers/cenobite/base and prestige/Hook & Chain.webp",
+    "Image": "images/cosmetics/killers/cenobite/base and prestige/Hook \u0026 Chain.webp",
     "IsSeparable": true
   },
   {
@@ -17731,11 +17731,11 @@
   },
   {
     "Id": 1972,
-    "Name": "Bloodied Hook & Chain",
+    "Name": "Bloodied Hook \u0026 Chain",
     "CharacterId": 25,
     "OutfitId": 825,
     "Part": "Weapon",
-    "Image": "images/cosmetics/killers/cenobite/base and prestige/Bloodied Hook & Chain.webp",
+    "Image": "images/cosmetics/killers/cenobite/base and prestige/Bloodied Hook \u0026 Chain.webp",
     "IsSeparable": true
   },
   {
@@ -18217,7 +18217,7 @@
   },
   {
     "Id": 2026,
-    "Name": "Chef's Knife",
+    "Name": "Chef\u0027s Knife",
     "CharacterId": 34,
     "OutfitId": 843,
     "Part": "Weapon",
@@ -18253,7 +18253,7 @@
   },
   {
     "Id": 2030,
-    "Name": "Filthy Chef's Knife",
+    "Name": "Filthy Chef\u0027s Knife",
     "CharacterId": 34,
     "OutfitId": 844,
     "Part": "Weapon",
@@ -18361,7 +18361,7 @@
   },
   {
     "Id": 2042,
-    "Name": "Trickster's Mask",
+    "Name": "Trickster\u0027s Mask",
     "CharacterId": 23,
     "OutfitId": 851,
     "Part": "Weapon",
@@ -18388,16 +18388,16 @@
   },
   {
     "Id": 2045,
-    "Name": "Grappling Hook & Chain",
+    "Name": "Grappling Hook \u0026 Chain",
     "CharacterId": 25,
     "OutfitId": 853,
     "Part": "Weapon",
-    "Image": "images/cosmetics/killers/cenobite/store/the hell priest/Grappling Hook & Chain.webp",
+    "Image": "images/cosmetics/killers/cenobite/store/the hell priest/Grappling Hook \u0026 Chain.webp",
     "IsSeparable": true
   },
   {
     "Id": 2046,
-    "Name": "Artist's Mask",
+    "Name": "Artist\u0027s Mask",
     "CharacterId": 26,
     "OutfitId": 854,
     "Part": "Head",
@@ -18946,7 +18946,7 @@
   },
   {
     "Id": 2107,
-    "Name": "Haunter's Scythe",
+    "Name": "Haunter\u0027s Scythe",
     "CharacterId": 28,
     "OutfitId": 886,
     "Part": "Weapon",
@@ -18973,7 +18973,7 @@
   },
   {
     "Id": 2110,
-    "Name": "Dredge's Mask",
+    "Name": "Dredge\u0027s Mask",
     "CharacterId": 28,
     "OutfitId": 887,
     "Part": "Torso",
@@ -19216,7 +19216,7 @@
   },
   {
     "Id": 2137,
-    "Name": "Cervid's Claw",
+    "Name": "Cervid\u0027s Claw",
     "CharacterId": 28,
     "OutfitId": 896,
     "Part": "Weapon",
@@ -19432,7 +19432,7 @@
   },
   {
     "Id": 2161,
-    "Name": "Knight's Mask",
+    "Name": "Knight\u0027s Mask",
     "CharacterId": 30,
     "OutfitId": 906,
     "Part": "Head",
@@ -19630,7 +19630,7 @@
   },
   {
     "Id": 2183,
-    "Name": "Chivalry's Demise",
+    "Name": "Chivalry\u0027s Demise",
     "CharacterId": 30,
     "OutfitId": 914,
     "Part": "Head",
@@ -19711,7 +19711,7 @@
   },
   {
     "Id": 2192,
-    "Name": "Death's Doorman",
+    "Name": "Death\u0027s Doorman",
     "CharacterId": 30,
     "OutfitId": 917,
     "Part": "Head",
@@ -19720,7 +19720,7 @@
   },
   {
     "Id": 2193,
-    "Name": "Duellist's Curse",
+    "Name": "Duellist\u0027s Curse",
     "CharacterId": 30,
     "OutfitId": 917,
     "Part": "Torso",
@@ -20035,7 +20035,7 @@
   },
   {
     "Id": 2228,
-    "Name": "Skull Merchant's Mask",
+    "Name": "Skull Merchant\u0027s Mask",
     "CharacterId": 31,
     "OutfitId": 933,
     "Part": "Head",
@@ -20395,7 +20395,7 @@
   },
   {
     "Id": 2268,
-    "Name": "Executioner's Veil",
+    "Name": "Executioner\u0027s Veil",
     "CharacterId": 31,
     "OutfitId": 947,
     "Part": "Head",
@@ -20404,7 +20404,7 @@
   },
   {
     "Id": 2269,
-    "Name": "Judge's Robes",
+    "Name": "Judge\u0027s Robes",
     "CharacterId": 31,
     "OutfitId": 947,
     "Part": "Torso",
@@ -20413,7 +20413,7 @@
   },
   {
     "Id": 2270,
-    "Name": "Jury's Verdict",
+    "Name": "Jury\u0027s Verdict",
     "CharacterId": 31,
     "OutfitId": 947,
     "Part": "Weapon",
@@ -20521,7 +20521,7 @@
   },
   {
     "Id": 2282,
-    "Name": "Singularity's Mask",
+    "Name": "Singularity\u0027s Mask",
     "CharacterId": 32,
     "OutfitId": 955,
     "Part": "Head",
@@ -20944,7 +20944,7 @@
   },
   {
     "Id": 2329,
-    "Name": "Unknown's Mask",
+    "Name": "Unknown\u0027s Mask",
     "CharacterId": 35,
     "OutfitId": 976,
     "Part": "Head",
@@ -20980,7 +20980,7 @@
   },
   {
     "Id": 2333,
-    "Name": "Detective's Trench",
+    "Name": "Detective\u0027s Trench",
     "CharacterId": 35,
     "OutfitId": 978,
     "Part": "Torso",
@@ -21007,7 +21007,7 @@
   },
   {
     "Id": 2336,
-    "Name": "Noro's Mask",
+    "Name": "Noro\u0027s Mask",
     "CharacterId": 35,
     "OutfitId": 979,
     "Part": "Head",
@@ -21034,7 +21034,7 @@
   },
   {
     "Id": 2339,
-    "Name": "Martian's Disguise",
+    "Name": "Martian\u0027s Disguise",
     "CharacterId": 35,
     "OutfitId": 980,
     "Part": "Torso",
@@ -21079,7 +21079,7 @@
   },
   {
     "Id": 2344,
-    "Name": "FED's Disguise",
+    "Name": "FED\u0027s Disguise",
     "CharacterId": 35,
     "OutfitId": 982,
     "Part": "Torso",
@@ -21187,7 +21187,7 @@
   },
   {
     "Id": 2356,
-    "Name": "Nana's Claw",
+    "Name": "Nana\u0027s Claw",
     "CharacterId": 35,
     "OutfitId": 986,
     "Part": "Weapon",
@@ -21205,7 +21205,7 @@
   },
   {
     "Id": 2358,
-    "Name": "Kidnapper's Smirk",
+    "Name": "Kidnapper\u0027s Smirk",
     "CharacterId": 35,
     "OutfitId": 987,
     "Part": "Head",
@@ -21214,7 +21214,7 @@
   },
   {
     "Id": 2359,
-    "Name": "Stalker's Disguise",
+    "Name": "Stalker\u0027s Disguise",
     "CharacterId": 35,
     "OutfitId": 987,
     "Part": "Torso",
@@ -21421,7 +21421,7 @@
   },
   {
     "Id": 2382,
-    "Name": "Captain's Longcoat",
+    "Name": "Captain\u0027s Longcoat",
     "CharacterId": 38,
     "OutfitId": 995,
     "Part": "Torso",
@@ -21925,7 +21925,7 @@
   },
   {
     "Id": 2438,
-    "Name": "Houndmaster's Mask",
+    "Name": "Houndmaster\u0027s Mask",
     "CharacterId": 38,
     "OutfitId": 1016,
     "Part": "Head",
@@ -22051,7 +22051,7 @@
   },
   {
     "Id": 2452,
-    "Name": "Queen's Ribbons",
+    "Name": "Queen\u0027s Ribbons",
     "CharacterId": 38,
     "OutfitId": 1021,
     "Part": "Head",
@@ -22141,7 +22141,7 @@
   },
   {
     "Id": 2462,
-    "Name": "Monster's Hide",
+    "Name": "Monster\u0027s Hide",
     "CharacterId": 38,
     "OutfitId": 1024,
     "Part": "Torso",
@@ -22240,7 +22240,7 @@
   },
   {
     "Id": 2473,
-    "Name": "Hornet's Stinger",
+    "Name": "Hornet\u0027s Stinger",
     "CharacterId": 41,
     "OutfitId": 1030,
     "Part": "Weapon",
@@ -22348,7 +22348,7 @@
   },
   {
     "Id": 2485,
-    "Name": "Carnivore's Daab",
+    "Name": "Carnivore\u0027s Daab",
     "CharacterId": 41,
     "OutfitId": 1034,
     "Part": "Weapon",
@@ -22384,7 +22384,7 @@
   },
   {
     "Id": 2489,
-    "Name": "Devourer's Daab",
+    "Name": "Devourer\u0027s Daab",
     "CharacterId": 41,
     "OutfitId": 1035,
     "Part": "Weapon",
@@ -22618,7 +22618,7 @@
   },
   {
     "Id": 2515,
-    "Name": "Punishment's Halo",
+    "Name": "Punishment\u0027s Halo",
     "CharacterId": 44,
     "OutfitId": 1046,
     "Part": "Head",
@@ -22645,7 +22645,7 @@
   },
   {
     "Id": 2518,
-    "Name": "Conviction's Halo",
+    "Name": "Conviction\u0027s Halo",
     "CharacterId": 44,
     "OutfitId": 1047,
     "Part": "Head",
@@ -22663,7 +22663,7 @@
   },
   {
     "Id": 2520,
-    "Name": "Heretic's End",
+    "Name": "Heretic\u0027s End",
     "CharacterId": 44,
     "OutfitId": 1048,
     "Part": "Weapon",
@@ -22699,7 +22699,7 @@
   },
   {
     "Id": 2524,
-    "Name": "Unbeliever's End",
+    "Name": "Unbeliever\u0027s End",
     "CharacterId": 44,
     "OutfitId": 1049,
     "Part": "Weapon",
@@ -22726,7 +22726,7 @@
   },
   {
     "Id": 2527,
-    "Name": "Apostate's End",
+    "Name": "Apostate\u0027s End",
     "CharacterId": 44,
     "OutfitId": 1050,
     "Part": "Weapon",
@@ -22807,7 +22807,7 @@
   },
   {
     "Id": 2536,
-    "Name": "Santa's Outfit",
+    "Name": "Santa\u0027s Outfit",
     "CharacterId": 45,
     "OutfitId": 1056,
     "Part": "Torso",

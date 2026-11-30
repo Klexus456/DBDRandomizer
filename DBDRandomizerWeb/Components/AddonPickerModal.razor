@@ -1,0 +1,95 @@
+@using DBDRandomizer.Models
+
+<PickerModal Title="@Title"
+             Subtitle="@($"{Addons.Count(IsEnabled)} de {Addons.Count} addons habilitados")"
+             OnClose="OnClose">
+
+    <Toolbar>
+
+        <input type="search"
+               class="search"
+               placeholder="Buscar addon..."
+               @bind="search"
+               @bind:event="oninput" />
+
+        @{ List<Addon> visible = Visible().ToList(); }
+
+        <div class="actions">
+            <button type="button" class="action" disabled="@(visible.Count == 0)" @onclick="() => SetEnabled(visible, true)">
+                @(search.Trim() != "" ? $"HABILITAR VISIBLES ({visible.Count})" : "HABILITAR TODOS")
+            </button>
+            <button type="button" class="action" disabled="@(visible.Count == 0)" @onclick="() => SetEnabled(visible, false)">
+                @(search.Trim() != "" ? $"DESHABILITAR VISIBLES ({visible.Count})" : "DESHABILITAR TODOS")
+            </button>
+        </div>
+
+    </Toolbar>
+
+    <ChildContent>
+
+        @{ List<Addon> shown = Visible().ToList(); }
+
+        @if (shown.Count == 0)
+        {
+            <p class="no-results">No hay addons que coincidan con la búsqueda.</p>
+        }
+
+        <div class="addon-grid">
+            @foreach (Addon addon in shown)
+            {
+                <label class="addon @(IsEnabled(addon) ? "" : "disabled")" @key="addon.Id">
+                    <input type="checkbox"
+                           checked="@IsEnabled(addon)"
+                           @onchange="() => Toggle(addon)" />
+                    <img src="@addon.Image" alt="@addon.Name" loading="lazy" />
+                    <div class="info">
+                        <strong>@addon.Name</strong>
+                        <span class="rarity">@addon.Rarity</span>
+                        <p>@DescriptionFormatter.Render(addon.Description)</p>
+                    </div>
+                </label>
+            }
+        </div>
+
+    </ChildContent>
+
+</PickerModal>
+
+@code
+{
+    [Parameter] public string Title { get; set; } = "";
+    [Parameter] public IReadOnlyList<Addon> Addons { get; set; } = Array.Empty<Addon>();
+    [Parameter] public List<int> DisabledIds { get; set; } = new();
+    [Parameter] public string InitialSearch { get; set; } = "";
+    [Parameter] public EventCallback OnChanged { get; set; }
+    [Parameter] public EventCallback OnClose { get; set; }
+
+    private string search = "";
+
+    protected override void OnInitialized() => search = InitialSearch;
+
+    private bool IsEnabled(Addon addon) => !DisabledIds.Contains(addon.Id);
+
+    private IEnumerable<Addon> Visible() =>
+        Addons.Where(a => SkinDisplay.Matches(a.Name, search));
+
+    private Task Toggle(Addon addon) =>
+        SetEnabled(new[] { addon }, !IsEnabled(addon));
+
+    private async Task SetEnabled(IEnumerable<Addon> addons, bool enabled)
+    {
+        foreach (Addon addon in addons.ToList())
+        {
+            if (enabled)
+            {
+                DisabledIds.RemoveAll(id => id == addon.Id);
+            }
+            else if (!DisabledIds.Contains(addon.Id))
+            {
+                DisabledIds.Add(addon.Id);
+            }
+        }
+
+        await OnChanged.InvokeAsync();
+    }
+}

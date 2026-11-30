@@ -631,7 +631,7 @@
   },
   {
     "Id": 71,
-    "Name": "Show's Star",
+    "Name": "Show\u0027s Star",
     "CharacterId": 1,
     "OutfitId": 25,
     "Part": "Legs",
@@ -667,11 +667,11 @@
   },
   {
     "Id": 75,
-    "Name": "Avenger’s Pants",
+    "Name": "Avenger\u2019s Pants",
     "CharacterId": 1,
     "OutfitId": 27,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/dwight fairfield/store/eren’s uniform/Avenger’s Pants.webp",
+    "Image": "images/cosmetics/survivors/dwight fairfield/store/eren\u2019s uniform/Avenger\u2019s Pants.webp",
     "IsSeparable": false
   },
   {
@@ -680,7 +680,7 @@
     "CharacterId": 1,
     "OutfitId": 27,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/dwight fairfield/store/eren’s uniform/Scout Pullover.webp",
+    "Image": "images/cosmetics/survivors/dwight fairfield/store/eren\u2019s uniform/Scout Pullover.webp",
     "IsSeparable": false
   },
   {
@@ -689,7 +689,7 @@
     "CharacterId": 1,
     "OutfitId": 27,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/dwight fairfield/store/eren’s uniform/Vengeful Son.webp",
+    "Image": "images/cosmetics/survivors/dwight fairfield/store/eren\u2019s uniform/Vengeful Son.webp",
     "IsSeparable": false
   },
   {
@@ -784,20 +784,20 @@
   },
   {
     "Id": 88,
-    "Name": "Ripped Jeans & High-Top Sneakers",
+    "Name": "Ripped Jeans \u0026 High-Top Sneakers",
     "CharacterId": 1,
     "OutfitId": 31,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/dwight fairfield/store/lost on public transit/Ripped Jeans & High-Top Sneakers.webp",
+    "Image": "images/cosmetics/survivors/dwight fairfield/store/lost on public transit/Ripped Jeans \u0026 High-Top Sneakers.webp",
     "IsSeparable": true
   },
   {
     "Id": 89,
-    "Name": "Woolen Vest & Retro Shirt",
+    "Name": "Woolen Vest \u0026 Retro Shirt",
     "CharacterId": 1,
     "OutfitId": 31,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/dwight fairfield/store/lost on public transit/Woolen Vest & Retro Shirt.webp",
+    "Image": "images/cosmetics/survivors/dwight fairfield/store/lost on public transit/Woolen Vest \u0026 Retro Shirt.webp",
     "IsSeparable": true
   },
   {
@@ -883,11 +883,11 @@
   },
   {
     "Id": 99,
-    "Name": "Cycling Cap & Helmet",
+    "Name": "Cycling Cap \u0026 Helmet",
     "CharacterId": 1,
     "OutfitId": 35,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/dwight fairfield/store/pizza delivery boy/Cycling Cap & Helmet.webp",
+    "Image": "images/cosmetics/survivors/dwight fairfield/store/pizza delivery boy/Cycling Cap \u0026 Helmet.webp",
     "IsSeparable": true
   },
   {
@@ -1135,7 +1135,7 @@
   },
   {
     "Id": 127,
-    "Name": "Phil's Petrol Uniform",
+    "Name": "Phil\u0027s Petrol Uniform",
     "CharacterId": 1,
     "OutfitId": 44,
     "Part": "Torso",
@@ -1184,7 +1184,7 @@
     "CharacterId": 1,
     "OutfitId": 46,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/dwight fairfield/store/vigo’s apprentice/Blue-Gray Waistcoat.webp",
+    "Image": "images/cosmetics/survivors/dwight fairfield/store/vigo\u2019s apprentice/Blue-Gray Waistcoat.webp",
     "IsSeparable": true
   },
   {
@@ -1193,7 +1193,7 @@
     "CharacterId": 1,
     "OutfitId": 46,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/dwight fairfield/store/vigo’s apprentice/Blued Steel Spectacles.webp",
+    "Image": "images/cosmetics/survivors/dwight fairfield/store/vigo\u2019s apprentice/Blued Steel Spectacles.webp",
     "IsSeparable": true
   },
   {
@@ -1202,7 +1202,7 @@
     "CharacterId": 1,
     "OutfitId": 46,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/dwight fairfield/store/vigo’s apprentice/Dusty Nut-Brown Trousers.webp",
+    "Image": "images/cosmetics/survivors/dwight fairfield/store/vigo\u2019s apprentice/Dusty Nut-Brown Trousers.webp",
     "IsSeparable": true
   },
   {
@@ -1693,7 +1693,7 @@
   },
   {
     "Id": 189,
-    "Name": "Pentekath's Suit Head",
+    "Name": "Pentekath\u0027s Suit Head",
     "CharacterId": 2,
     "OutfitId": 65,
     "Part": "Head",
@@ -1702,7 +1702,7 @@
   },
   {
     "Id": 190,
-    "Name": "Pentekath's Suit Legs",
+    "Name": "Pentekath\u0027s Suit Legs",
     "CharacterId": 2,
     "OutfitId": 65,
     "Part": "Legs",
@@ -1711,7 +1711,7 @@
   },
   {
     "Id": 191,
-    "Name": "Pentekath's Suit Torso",
+    "Name": "Pentekath\u0027s Suit Torso",
     "CharacterId": 2,
     "OutfitId": 65,
     "Part": "Torso",
@@ -1751,7 +1751,7 @@
     "CharacterId": 2,
     "OutfitId": 67,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/meg thomas/store/annie’s uniform/Apathetic Impostor.webp",
+    "Image": "images/cosmetics/survivors/meg thomas/store/annie\u2019s uniform/Apathetic Impostor.webp",
     "IsSeparable": false
   },
   {
@@ -1760,16 +1760,16 @@
     "CharacterId": 2,
     "OutfitId": 67,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/meg thomas/store/annie’s uniform/Casual Hoodie.webp",
+    "Image": "images/cosmetics/survivors/meg thomas/store/annie\u2019s uniform/Casual Hoodie.webp",
     "IsSeparable": false
   },
   {
     "Id": 197,
-    "Name": "Mole’s Pants",
+    "Name": "Mole\u2019s Pants",
     "CharacterId": 2,
     "OutfitId": 67,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/meg thomas/store/annie’s uniform/Mole’s Pants.webp",
+    "Image": "images/cosmetics/survivors/meg thomas/store/annie\u2019s uniform/Mole\u2019s Pants.webp",
     "IsSeparable": false
   },
   {
@@ -1783,11 +1783,11 @@
   },
   {
     "Id": 199,
-    "Name": "Sleek & Frosty",
+    "Name": "Sleek \u0026 Frosty",
     "CharacterId": 2,
     "OutfitId": 68,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/meg thomas/store/arctic fox/Sleek & Frosty.webp",
+    "Image": "images/cosmetics/survivors/meg thomas/store/arctic fox/Sleek \u0026 Frosty.webp",
     "IsSeparable": true
   },
   {
@@ -1846,11 +1846,11 @@
   },
   {
     "Id": 206,
-    "Name": "Vintage Bazer & Statement T-Shirt",
+    "Name": "Vintage Bazer \u0026 Statement T-Shirt",
     "CharacterId": 2,
     "OutfitId": 70,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/meg thomas/store/cat fostering/Vintage Bazer & Statement T-Shirt.webp",
+    "Image": "images/cosmetics/survivors/meg thomas/store/cat fostering/Vintage Bazer \u0026 Statement T-Shirt.webp",
     "IsSeparable": true
   },
   {
@@ -1882,11 +1882,11 @@
   },
   {
     "Id": 210,
-    "Name": "Braids & Shaved Sides",
+    "Name": "Braids \u0026 Shaved Sides",
     "CharacterId": 2,
     "OutfitId": 72,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/meg thomas/store/dare gretel/Braids & Shaved Sides.webp",
+    "Image": "images/cosmetics/survivors/meg thomas/store/dare gretel/Braids \u0026 Shaved Sides.webp",
     "IsSeparable": true
   },
   {
@@ -2611,11 +2611,11 @@
   },
   {
     "Id": 291,
-    "Name": "Curls & Glow",
+    "Name": "Curls \u0026 Glow",
     "CharacterId": 3,
     "OutfitId": 99,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/claudette morel/rift/glitz & glamour/Curls & Glow.webp",
+    "Image": "images/cosmetics/survivors/claudette morel/rift/glitz \u0026 glamour/Curls \u0026 Glow.webp",
     "IsSeparable": true
   },
   {
@@ -2624,7 +2624,7 @@
     "CharacterId": 3,
     "OutfitId": 99,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/claudette morel/rift/glitz & glamour/Gold Blouse.webp",
+    "Image": "images/cosmetics/survivors/claudette morel/rift/glitz \u0026 glamour/Gold Blouse.webp",
     "IsSeparable": true
   },
   {
@@ -2633,7 +2633,7 @@
     "CharacterId": 3,
     "OutfitId": 99,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/claudette morel/rift/glitz & glamour/Gold Sandals.webp",
+    "Image": "images/cosmetics/survivors/claudette morel/rift/glitz \u0026 glamour/Gold Sandals.webp",
     "IsSeparable": true
   },
   {
@@ -3115,11 +3115,11 @@
   },
   {
     "Id": 347,
-    "Name": "Sturdy Jeans & Waterproof Boots",
+    "Name": "Sturdy Jeans \u0026 Waterproof Boots",
     "CharacterId": 3,
     "OutfitId": 117,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/claudette morel/store/chalet getaway/Sturdy Jeans & Waterproof Boots.webp",
+    "Image": "images/cosmetics/survivors/claudette morel/store/chalet getaway/Sturdy Jeans \u0026 Waterproof Boots.webp",
     "IsSeparable": true
   },
   {
@@ -3214,7 +3214,7 @@
   },
   {
     "Id": 358,
-    "Name": "Empath's Curse",
+    "Name": "Empath\u0027s Curse",
     "CharacterId": 3,
     "OutfitId": 121,
     "Part": "Head",
@@ -3241,20 +3241,20 @@
   },
   {
     "Id": 361,
-    "Name": "Cropped Trousers & Cute Socks",
+    "Name": "Cropped Trousers \u0026 Cute Socks",
     "CharacterId": 3,
     "OutfitId": 122,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/claudette morel/store/dog-sitter/Cropped Trousers & Cute Socks.webp",
+    "Image": "images/cosmetics/survivors/claudette morel/store/dog-sitter/Cropped Trousers \u0026 Cute Socks.webp",
     "IsSeparable": true
   },
   {
     "Id": 362,
-    "Name": "Curly Afro & Faux Bangs",
+    "Name": "Curly Afro \u0026 Faux Bangs",
     "CharacterId": 3,
     "OutfitId": 122,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/claudette morel/store/dog-sitter/Curly Afro & Faux Bangs.webp",
+    "Image": "images/cosmetics/survivors/claudette morel/store/dog-sitter/Curly Afro \u0026 Faux Bangs.webp",
     "IsSeparable": true
   },
   {
@@ -3925,7 +3925,7 @@
   },
   {
     "Id": 437,
-    "Name": "Striver's Torn Jeans",
+    "Name": "Striver\u0027s Torn Jeans",
     "CharacterId": 4,
     "OutfitId": 147,
     "Part": "Legs",
@@ -4114,11 +4114,11 @@
   },
   {
     "Id": 458,
-    "Name": "Young & Green Utility Trousers",
+    "Name": "Young \u0026 Green Utility Trousers",
     "CharacterId": 4,
     "OutfitId": 154,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/jake park/store/babyface/Young & Green Utility Trousers.webp",
+    "Image": "images/cosmetics/survivors/jake park/store/babyface/Young \u0026 Green Utility Trousers.webp",
     "IsSeparable": true
   },
   {
@@ -4262,7 +4262,7 @@
     "CharacterId": 4,
     "OutfitId": 160,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/jake park/store/levi’s uniform/Clean Ascot.webp",
+    "Image": "images/cosmetics/survivors/jake park/store/levi\u2019s uniform/Clean Ascot.webp",
     "IsSeparable": false
   },
   {
@@ -4271,16 +4271,16 @@
     "CharacterId": 4,
     "OutfitId": 160,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/jake park/store/levi’s uniform/Distant Specialist.webp",
+    "Image": "images/cosmetics/survivors/jake park/store/levi\u2019s uniform/Distant Specialist.webp",
     "IsSeparable": false
   },
   {
     "Id": 476,
-    "Name": "Duelist’s Pants",
+    "Name": "Duelist\u2019s Pants",
     "CharacterId": 4,
     "OutfitId": 160,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/jake park/store/levi’s uniform/Duelist’s Pants.webp",
+    "Image": "images/cosmetics/survivors/jake park/store/levi\u2019s uniform/Duelist\u2019s Pants.webp",
     "IsSeparable": false
   },
   {
@@ -4366,7 +4366,7 @@
   },
   {
     "Id": 486,
-    "Name": "Camper's Cowboy Hat",
+    "Name": "Camper\u0027s Cowboy Hat",
     "CharacterId": 4,
     "OutfitId": 164,
     "Part": "Head",
@@ -4375,7 +4375,7 @@
   },
   {
     "Id": 487,
-    "Name": "Fisherman's Sleeveless Shirt",
+    "Name": "Fisherman\u0027s Sleeveless Shirt",
     "CharacterId": 4,
     "OutfitId": 164,
     "Part": "Torso",
@@ -4384,7 +4384,7 @@
   },
   {
     "Id": 488,
-    "Name": "Hunter's Combat Pants",
+    "Name": "Hunter\u0027s Combat Pants",
     "CharacterId": 4,
     "OutfitId": 164,
     "Part": "Legs",
@@ -4420,7 +4420,7 @@
   },
   {
     "Id": 492,
-    "Name": "Loner's Beanie",
+    "Name": "Loner\u0027s Beanie",
     "CharacterId": 4,
     "OutfitId": 166,
     "Part": "Head",
@@ -4429,7 +4429,7 @@
   },
   {
     "Id": 493,
-    "Name": "Loner's Vest Jacket",
+    "Name": "Loner\u0027s Vest Jacket",
     "CharacterId": 4,
     "OutfitId": 166,
     "Part": "Torso",
@@ -4438,7 +4438,7 @@
   },
   {
     "Id": 494,
-    "Name": "Loner's Work Slacks",
+    "Name": "Loner\u0027s Work Slacks",
     "CharacterId": 4,
     "OutfitId": 166,
     "Part": "Legs",
@@ -4501,20 +4501,20 @@
   },
   {
     "Id": 501,
-    "Name": "Spray-Painted Shorts & Pants",
+    "Name": "Spray-Painted Shorts \u0026 Pants",
     "CharacterId": 5,
     "OutfitId": 169,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/nea karlsson/store/graff-crafter/Spray-Painted Shorts & Pants.webp",
+    "Image": "images/cosmetics/survivors/nea karlsson/store/graff-crafter/Spray-Painted Shorts \u0026 Pants.webp",
     "IsSeparable": false
   },
   {
     "Id": 502,
-    "Name": "Tattered Hoodie & Spray Paint Can Holder",
+    "Name": "Tattered Hoodie \u0026 Spray Paint Can Holder",
     "CharacterId": 5,
     "OutfitId": 169,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/nea karlsson/store/graff-crafter/Tattered Hoodie & Spray Paint Can Holder.webp",
+    "Image": "images/cosmetics/survivors/nea karlsson/store/graff-crafter/Tattered Hoodie \u0026 Spray Paint Can Holder.webp",
     "IsSeparable": false
   },
   {
@@ -4546,11 +4546,11 @@
   },
   {
     "Id": 506,
-    "Name": "Provokatör Jacket",
+    "Name": "Provokat\u00F6r Jacket",
     "CharacterId": 5,
     "OutfitId": 170,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/nea karlsson/store/stockholm art fest/Provokatör Jacket.webp",
+    "Image": "images/cosmetics/survivors/nea karlsson/store/stockholm art fest/Provokat\u00F6r Jacket.webp",
     "IsSeparable": false
   },
   {
@@ -4559,16 +4559,16 @@
     "CharacterId": 7,
     "OutfitId": 171,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/ace visconti/store/kenny’s uniform/Glistening Armor.webp",
+    "Image": "images/cosmetics/survivors/ace visconti/store/kenny\u2019s uniform/Glistening Armor.webp",
     "IsSeparable": false
   },
   {
     "Id": 508,
-    "Name": "Murderer’s Slacks",
+    "Name": "Murderer\u2019s Slacks",
     "CharacterId": 7,
     "OutfitId": 171,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/ace visconti/store/kenny’s uniform/Murderer’s Slacks.webp",
+    "Image": "images/cosmetics/survivors/ace visconti/store/kenny\u2019s uniform/Murderer\u2019s Slacks.webp",
     "IsSeparable": false
   },
   {
@@ -4577,16 +4577,16 @@
     "CharacterId": 7,
     "OutfitId": 171,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/ace visconti/store/kenny’s uniform/Ruthless Professional.webp",
+    "Image": "images/cosmetics/survivors/ace visconti/store/kenny\u2019s uniform/Ruthless Professional.webp",
     "IsSeparable": false
   },
   {
     "Id": 510,
-    "Name": "Cute Top & Stuffed Animal",
+    "Name": "Cute Top \u0026 Stuffed Animal",
     "CharacterId": 9,
     "OutfitId": 172,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/feng min/store/beauty sleep pyjamas/Cute Top & Stuffed Animal.webp",
+    "Image": "images/cosmetics/survivors/feng min/store/beauty sleep pyjamas/Cute Top \u0026 Stuffed Animal.webp",
     "IsSeparable": false
   },
   {
@@ -4663,11 +4663,11 @@
   },
   {
     "Id": 519,
-    "Name": "Royal’s Boots",
+    "Name": "Royal\u2019s Boots",
     "CharacterId": 13,
     "OutfitId": 175,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/kate denson/store/historia_s uniform/Royal’s Boots.webp",
+    "Image": "images/cosmetics/survivors/kate denson/store/historia_s uniform/Royal\u2019s Boots.webp",
     "IsSeparable": false
   },
   {
@@ -4780,11 +4780,11 @@
   },
   {
     "Id": 532,
-    "Name": "Quick Grab & Go Jacket",
+    "Name": "Quick Grab \u0026 Go Jacket",
     "CharacterId": 19,
     "OutfitId": 179,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/steve harrington/store/jonathan byers/Quick Grab & Go Jacket.webp",
+    "Image": "images/cosmetics/survivors/steve harrington/store/jonathan byers/Quick Grab \u0026 Go Jacket.webp",
     "IsSeparable": false
   },
   {
@@ -4843,20 +4843,20 @@
   },
   {
     "Id": 539,
-    "Name": "Protector’s Pants",
+    "Name": "Protector\u2019s Pants",
     "CharacterId": 20,
     "OutfitId": 181,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/yui kimura/store/mikasa_s uniform/Protector’s Pants.webp",
+    "Image": "images/cosmetics/survivors/yui kimura/store/mikasa_s uniform/Protector\u2019s Pants.webp",
     "IsSeparable": false
   },
   {
     "Id": 540,
-    "Name": "Commander’s Duster",
+    "Name": "Commander\u2019s Duster",
     "CharacterId": 21,
     "OutfitId": 182,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/zarina kassir/store/hange_s uniform/Commander’s Duster.webp",
+    "Image": "images/cosmetics/survivors/zarina kassir/store/hange_s uniform/Commander\u2019s Duster.webp",
     "IsSeparable": false
   },
   {
@@ -4870,11 +4870,11 @@
   },
   {
     "Id": 542,
-    "Name": "Researcher’s Pants",
+    "Name": "Researcher\u2019s Pants",
     "CharacterId": 21,
     "OutfitId": 182,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/zarina kassir/store/hange_s uniform/Researcher’s Pants.webp",
+    "Image": "images/cosmetics/survivors/zarina kassir/store/hange_s uniform/Researcher\u2019s Pants.webp",
     "IsSeparable": false
   },
   {
@@ -4933,20 +4933,20 @@
   },
   {
     "Id": 549,
-    "Name": "Brahm’s Police Pants",
+    "Name": "Brahm\u2019s Police Pants",
     "CharacterId": 22,
     "OutfitId": 185,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/cheryl mason/store/cybil bennett/Brahm’s Police Pants.webp",
+    "Image": "images/cosmetics/survivors/cheryl mason/store/cybil bennett/Brahm\u2019s Police Pants.webp",
     "IsSeparable": false
   },
   {
     "Id": 550,
-    "Name": "Brahm’s Police Shirt",
+    "Name": "Brahm\u2019s Police Shirt",
     "CharacterId": 22,
     "OutfitId": 185,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/cheryl mason/store/cybil bennett/Brahm’s Police Shirt.webp",
+    "Image": "images/cosmetics/survivors/cheryl mason/store/cybil bennett/Brahm\u2019s Police Shirt.webp",
     "IsSeparable": false
   },
   {
@@ -4960,7 +4960,7 @@
   },
   {
     "Id": 552,
-    "Name": "Fate's Plan",
+    "Name": "Fate\u0027s Plan",
     "CharacterId": 22,
     "OutfitId": 186,
     "Part": "Legs",
@@ -5023,7 +5023,7 @@
   },
   {
     "Id": 559,
-    "Name": "Nurse's Skirt",
+    "Name": "Nurse\u0027s Skirt",
     "CharacterId": 22,
     "OutfitId": 188,
     "Part": "Legs",
@@ -5059,20 +5059,20 @@
   },
   {
     "Id": 563,
-    "Name": "Rosy Shirt & Sleeveless Blazer",
+    "Name": "Rosy Shirt \u0026 Sleeveless Blazer",
     "CharacterId": 22,
     "OutfitId": 189,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/cheryl mason/store/moving on/Rosy Shirt & Sleeveless Blazer.webp",
+    "Image": "images/cosmetics/survivors/cheryl mason/store/moving on/Rosy Shirt \u0026 Sleeveless Blazer.webp",
     "IsSeparable": false
   },
   {
     "Id": 564,
-    "Name": "Clementine Shirt & Sleeveless Blazer",
+    "Name": "Clementine Shirt \u0026 Sleeveless Blazer",
     "CharacterId": 22,
     "OutfitId": 190,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/cheryl mason/store/starting over/Clementine Shirt & Sleeveless Blazer.webp",
+    "Image": "images/cosmetics/survivors/cheryl mason/store/starting over/Clementine Shirt \u0026 Sleeveless Blazer.webp",
     "IsSeparable": false
   },
   {
@@ -5099,16 +5099,16 @@
     "CharacterId": 23,
     "OutfitId": 191,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/felix richter/store/armin’s uniform/Officer Coat.webp",
+    "Image": "images/cosmetics/survivors/felix richter/store/armin\u2019s uniform/Officer Coat.webp",
     "IsSeparable": false
   },
   {
     "Id": 568,
-    "Name": "Strategist’s Boots",
+    "Name": "Strategist\u2019s Boots",
     "CharacterId": 23,
     "OutfitId": 191,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/felix richter/store/armin’s uniform/Strategist’s Boots.webp",
+    "Image": "images/cosmetics/survivors/felix richter/store/armin\u2019s uniform/Strategist\u2019s Boots.webp",
     "IsSeparable": false
   },
   {
@@ -5117,7 +5117,7 @@
     "CharacterId": 23,
     "OutfitId": 191,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/felix richter/store/armin’s uniform/Studious Comrade.webp",
+    "Image": "images/cosmetics/survivors/felix richter/store/armin\u2019s uniform/Studious Comrade.webp",
     "IsSeparable": false
   },
   {
@@ -5185,11 +5185,11 @@
   },
   {
     "Id": 577,
-    "Name": "High Bun & Braids",
+    "Name": "High Bun \u0026 Braids",
     "CharacterId": 24,
     "OutfitId": 194,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/elodie rakoto/store/bearer of gifts/High Bun & Braids.webp",
+    "Image": "images/cosmetics/survivors/elodie rakoto/store/bearer of gifts/High Bun \u0026 Braids.webp",
     "IsSeparable": false
   },
   {
@@ -5239,11 +5239,11 @@
   },
   {
     "Id": 583,
-    "Name": "Leather Shorts & High Boots",
+    "Name": "Leather Shorts \u0026 High Boots",
     "CharacterId": 25,
     "OutfitId": 196,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/yun-jin lee/store/seoul socialite/Leather Shorts & High Boots.webp",
+    "Image": "images/cosmetics/survivors/yun-jin lee/store/seoul socialite/Leather Shorts \u0026 High Boots.webp",
     "IsSeparable": false
   },
   {
@@ -5266,7 +5266,7 @@
   },
   {
     "Id": 586,
-    "Name": "Leather Jacket 'Made in Heaven'",
+    "Name": "Leather Jacket \u0027Made in Heaven\u0027",
     "CharacterId": 26,
     "OutfitId": 197,
     "Part": "Torso",
@@ -5311,11 +5311,11 @@
   },
   {
     "Id": 591,
-    "Name": "B&E Specialist Holster",
+    "Name": "B\u0026E Specialist Holster",
     "CharacterId": 26,
     "OutfitId": 199,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/jill valentine/store/s.t.a.r.s. uniform/B&E Specialist Holster.webp",
+    "Image": "images/cosmetics/survivors/jill valentine/store/s.t.a.r.s. uniform/B\u0026E Specialist Holster.webp",
     "IsSeparable": false
   },
   {
@@ -5590,7 +5590,7 @@
   },
   {
     "Id": 622,
-    "Name": "Hunter's Instinct",
+    "Name": "Hunter\u0027s Instinct",
     "CharacterId": 35,
     "OutfitId": 209,
     "Part": "Torso",
@@ -5639,7 +5639,7 @@
     "CharacterId": 36,
     "OutfitId": 211,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/renato lyra/store/tubarão/Shared Knowledge.webp",
+    "Image": "images/cosmetics/survivors/renato lyra/store/tubar\u00E3o/Shared Knowledge.webp",
     "IsSeparable": false
   },
   {
@@ -5648,7 +5648,7 @@
     "CharacterId": 36,
     "OutfitId": 211,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/renato lyra/store/tubarão/Strong Spirit.webp",
+    "Image": "images/cosmetics/survivors/renato lyra/store/tubar\u00E3o/Strong Spirit.webp",
     "IsSeparable": false
   },
   {
@@ -5657,7 +5657,7 @@
     "CharacterId": 36,
     "OutfitId": 211,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/renato lyra/store/tubarão/Water Sport.webp",
+    "Image": "images/cosmetics/survivors/renato lyra/store/tubar\u00E3o/Water Sport.webp",
     "IsSeparable": false
   },
   {
@@ -5788,7 +5788,7 @@
   },
   {
     "Id": 644,
-    "Name": "Monster's Mother",
+    "Name": "Monster\u0027s Mother",
     "CharacterId": 39,
     "OutfitId": 216,
     "Part": "Head",
@@ -5986,7 +5986,7 @@
   },
   {
     "Id": 666,
-    "Name": "Damphir's Cape",
+    "Name": "Damphir\u0027s Cape",
     "CharacterId": 44,
     "OutfitId": 224,
     "Part": "Torso",
@@ -6013,7 +6013,7 @@
   },
   {
     "Id": 669,
-    "Name": "Knight's Robe",
+    "Name": "Knight\u0027s Robe",
     "CharacterId": 44,
     "OutfitId": 225,
     "Part": "Torso",
@@ -6031,7 +6031,7 @@
   },
   {
     "Id": 671,
-    "Name": "Nobleman's Boots",
+    "Name": "Nobleman\u0027s Boots",
     "CharacterId": 44,
     "OutfitId": 225,
     "Part": "Legs",
@@ -6112,7 +6112,7 @@
   },
   {
     "Id": 680,
-    "Name": "Reaper's Mask",
+    "Name": "Reaper\u0027s Mask",
     "CharacterId": 45,
     "OutfitId": 228,
     "Part": "Head",
@@ -6157,7 +6157,7 @@
   },
   {
     "Id": 685,
-    "Name": "Supply Runner's Boots",
+    "Name": "Supply Runner\u0027s Boots",
     "CharacterId": 47,
     "OutfitId": 230,
     "Part": "Legs",
@@ -6256,7 +6256,7 @@
   },
   {
     "Id": 696,
-    "Name": "Adventurer's Khaki's",
+    "Name": "Adventurer\u0027s Khaki\u0027s",
     "CharacterId": 50,
     "OutfitId": 234,
     "Part": "Legs",
@@ -6283,7 +6283,7 @@
   },
   {
     "Id": 699,
-    "Name": "Diver's Suit",
+    "Name": "Diver\u0027s Suit",
     "CharacterId": 51,
     "OutfitId": 235,
     "Part": "Torso",
@@ -6310,7 +6310,7 @@
   },
   {
     "Id": 702,
-    "Name": "80's Abstraction",
+    "Name": "80\u0027s Abstraction",
     "CharacterId": 51,
     "OutfitId": 236,
     "Part": "Legs",
@@ -6994,11 +6994,11 @@
   },
   {
     "Id": 778,
-    "Name": "Damask Shirt & Jacket",
+    "Name": "Damask Shirt \u0026 Jacket",
     "CharacterId": 7,
     "OutfitId": 261,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/ace visconti/base and prestige/Damask Shirt & Jacket.webp",
+    "Image": "images/cosmetics/survivors/ace visconti/base and prestige/Damask Shirt \u0026 Jacket.webp",
     "IsSeparable": true
   },
   {
@@ -7075,7 +7075,7 @@
   },
   {
     "Id": 787,
-    "Name": "Veteran's Jacket",
+    "Name": "Veteran\u0027s Jacket",
     "CharacterId": 8,
     "OutfitId": 264,
     "Part": "Torso",
@@ -7084,7 +7084,7 @@
   },
   {
     "Id": 788,
-    "Name": "Veteran's Trousers",
+    "Name": "Veteran\u0027s Trousers",
     "CharacterId": 8,
     "OutfitId": 264,
     "Part": "Legs",
@@ -7165,7 +7165,7 @@
   },
   {
     "Id": 797,
-    "Name": "The Lion's Teeth Deep Rift",
+    "Name": "The Lion\u0027s Teeth Deep Rift",
     "CharacterId": 9,
     "OutfitId": 267,
     "Part": "Torso",
@@ -7732,7 +7732,7 @@
   },
   {
     "Id": 860,
-    "Name": "Pablo's Handiwork",
+    "Name": "Pablo\u0027s Handiwork",
     "CharacterId": 17,
     "OutfitId": 289,
     "Part": "Torso",
@@ -7813,11 +7813,11 @@
   },
   {
     "Id": 869,
-    "Name": "80's Denim & Sneakers",
+    "Name": "80\u0027s Denim \u0026 Sneakers",
     "CharacterId": 19,
     "OutfitId": 292,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/steve harrington/base and prestige/80_s Denim & Sneakers.webp",
+    "Image": "images/cosmetics/survivors/steve harrington/base and prestige/80_s Denim \u0026 Sneakers.webp",
     "IsSeparable": true
   },
   {
@@ -7840,16 +7840,16 @@
   },
   {
     "Id": 872,
-    "Name": "Bloody & Hairspray",
+    "Name": "Bloody \u0026 Hairspray",
     "CharacterId": 19,
     "OutfitId": 293,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/steve harrington/base and prestige/Bloody & Hairspray.webp",
+    "Image": "images/cosmetics/survivors/steve harrington/base and prestige/Bloody \u0026 Hairspray.webp",
     "IsSeparable": true
   },
   {
     "Id": 873,
-    "Name": "Bloody 80's Denim",
+    "Name": "Bloody 80\u0027s Denim",
     "CharacterId": 19,
     "OutfitId": 293,
     "Part": "Legs",
@@ -8146,11 +8146,11 @@
   },
   {
     "Id": 906,
-    "Name": "Élodie",
+    "Name": "\u00C9lodie",
     "CharacterId": 24,
     "OutfitId": 304,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/elodie rakoto/base and prestige/Élodie.webp",
+    "Image": "images/cosmetics/survivors/elodie rakoto/base and prestige/\u00C9lodie.webp",
     "IsSeparable": true
   },
   {
@@ -8164,11 +8164,11 @@
   },
   {
     "Id": 908,
-    "Name": "Bloody Élodie",
+    "Name": "Bloody \u00C9lodie",
     "CharacterId": 24,
     "OutfitId": 305,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/elodie rakoto/base and prestige/Bloody Élodie.webp",
+    "Image": "images/cosmetics/survivors/elodie rakoto/base and prestige/Bloody \u00C9lodie.webp",
     "IsSeparable": true
   },
   {
@@ -8488,11 +8488,11 @@
   },
   {
     "Id": 944,
-    "Name": "Crimson Torn Tights & Shorts",
+    "Name": "Crimson Torn Tights \u0026 Shorts",
     "CharacterId": 28,
     "OutfitId": 317,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/mikaela reid/store/moonstone cartomancer _/Crimson Torn Tights & Shorts.webp",
+    "Image": "images/cosmetics/survivors/mikaela reid/store/moonstone cartomancer _/Crimson Torn Tights \u0026 Shorts.webp",
     "IsSeparable": true
   },
   {
@@ -9136,7 +9136,7 @@
   },
   {
     "Id": 1016,
-    "Name": "Engineer's Harness",
+    "Name": "Engineer\u0027s Harness",
     "CharacterId": 37,
     "OutfitId": 341,
     "Part": "Legs",
@@ -9289,7 +9289,7 @@
   },
   {
     "Id": 1033,
-    "Name": "Officer's Jumpsuit",
+    "Name": "Officer\u0027s Jumpsuit",
     "CharacterId": 39,
     "OutfitId": 346,
     "Part": "Torso",
@@ -9847,11 +9847,11 @@
   },
   {
     "Id": 1095,
-    "Name": "Red & Dark Pair",
+    "Name": "Red \u0026 Dark Pair",
     "CharacterId": 50,
     "OutfitId": 367,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/dustin henderson/base and prestige/Red & Dark Pair.webp",
+    "Image": "images/cosmetics/survivors/dustin henderson/base and prestige/Red \u0026 Dark Pair.webp",
     "IsSeparable": true
   },
   {
@@ -10027,7 +10027,7 @@
   },
   {
     "Id": 1115,
-    "Name": "Searcher's Vest",
+    "Name": "Searcher\u0027s Vest",
     "CharacterId": 54,
     "OutfitId": 374,
     "Part": "Torso",
@@ -10054,7 +10054,7 @@
   },
   {
     "Id": 1118,
-    "Name": "S054'Head01'P01",
+    "Name": "S054\u0027Head01\u0027P01",
     "CharacterId": 54,
     "OutfitId": 375,
     "Part": "Head",
@@ -10063,7 +10063,7 @@
   },
   {
     "Id": 1119,
-    "Name": "S054'Legs01'P01",
+    "Name": "S054\u0027Legs01\u0027P01",
     "CharacterId": 54,
     "OutfitId": 375,
     "Part": "Legs",
@@ -10072,7 +10072,7 @@
   },
   {
     "Id": 1120,
-    "Name": "S054'Torso01'P01",
+    "Name": "S054\u0027Torso01\u0027P01",
     "CharacterId": 54,
     "OutfitId": 375,
     "Part": "Torso",
@@ -10144,7 +10144,7 @@
   },
   {
     "Id": 1128,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 1,
     "OutfitId": 379,
     "Part": "Torso",
@@ -10153,7 +10153,7 @@
   },
   {
     "Id": 1129,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 1,
     "OutfitId": 380,
     "Part": "Torso",
@@ -10218,7 +10218,7 @@
     "Id": 1136,
     "Name": "Dwight",
     "CharacterId": 1,
-    "OutfitId": 387,
+    "OutfitId": 391,
     "Part": "Head",
     "Image": "images/cosmetics/survivors/dwight fairfield/base and prestige/Dwight.webp",
     "IsSeparable": true
@@ -10236,7 +10236,7 @@
     "Id": 1138,
     "Name": "Everyday Office Slacks",
     "CharacterId": 1,
-    "OutfitId": 389,
+    "OutfitId": 391,
     "Part": "Legs",
     "Image": "images/cosmetics/survivors/dwight fairfield/base and prestige/Everyday Office Slacks.webp",
     "IsSeparable": true
@@ -10261,7 +10261,7 @@
   },
   {
     "Id": 1141,
-    "Name": "Manager's Vest",
+    "Name": "Manager\u0027s Vest",
     "CharacterId": 1,
     "OutfitId": 392,
     "Part": "Torso",
@@ -10414,7 +10414,7 @@
   },
   {
     "Id": 1158,
-    "Name": "Dwight's Mask",
+    "Name": "Dwight\u0027s Mask",
     "CharacterId": 1,
     "OutfitId": 409,
     "Part": "Head",
@@ -10594,7 +10594,7 @@
   },
   {
     "Id": 1178,
-    "Name": "Mechanic's Coveralls",
+    "Name": "Mechanic\u0027s Coveralls",
     "CharacterId": 1,
     "OutfitId": 429,
     "Part": "Legs",
@@ -10657,7 +10657,7 @@
   },
   {
     "Id": 1185,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 2,
     "OutfitId": 436,
     "Part": "Torso",
@@ -10666,7 +10666,7 @@
   },
   {
     "Id": 1186,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 2,
     "OutfitId": 437,
     "Part": "Torso",
@@ -10954,7 +10954,7 @@
   },
   {
     "Id": 1218,
-    "Name": "Meg's Mask",
+    "Name": "Meg\u0027s Mask",
     "CharacterId": 2,
     "OutfitId": 469,
     "Part": "Head",
@@ -11116,11 +11116,11 @@
   },
   {
     "Id": 1236,
-    "Name": "Rolled Up Jeans & Sneakers",
+    "Name": "Rolled Up Jeans \u0026 Sneakers",
     "CharacterId": 2,
     "OutfitId": 487,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/meg thomas/special/Rolled Up Jeans & Sneakers.webp",
+    "Image": "images/cosmetics/survivors/meg thomas/special/Rolled Up Jeans \u0026 Sneakers.webp",
     "IsSeparable": true
   },
   {
@@ -11152,7 +11152,7 @@
   },
   {
     "Id": 1240,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 3,
     "OutfitId": 491,
     "Part": "Torso",
@@ -11161,7 +11161,7 @@
   },
   {
     "Id": 1241,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 3,
     "OutfitId": 492,
     "Part": "Torso",
@@ -11217,7 +11217,7 @@
     "Id": 1247,
     "Name": "Claudette",
     "CharacterId": 3,
-    "OutfitId": 498,
+    "OutfitId": 497,
     "Part": "Head",
     "Image": "images/cosmetics/survivors/claudette morel/base and prestige/Claudette.webp",
     "IsSeparable": true
@@ -11235,7 +11235,7 @@
     "Id": 1249,
     "Name": "Fitted Shirt",
     "CharacterId": 3,
-    "OutfitId": 500,
+    "OutfitId": 497,
     "Part": "Torso",
     "Image": "images/cosmetics/survivors/claudette morel/base and prestige/Fitted Shirt.webp",
     "IsSeparable": true
@@ -11404,7 +11404,7 @@
   },
   {
     "Id": 1268,
-    "Name": "Claudette's Mask",
+    "Name": "Claudette\u0027s Mask",
     "CharacterId": 3,
     "OutfitId": 519,
     "Part": "Head",
@@ -11476,7 +11476,7 @@
   },
   {
     "Id": 1276,
-    "Name": "Claudette's Weekend Shirt",
+    "Name": "Claudette\u0027s Weekend Shirt",
     "CharacterId": 3,
     "OutfitId": 527,
     "Part": "Torso",
@@ -11602,7 +11602,7 @@
   },
   {
     "Id": 1290,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 4,
     "OutfitId": 541,
     "Part": "Torso",
@@ -11611,7 +11611,7 @@
   },
   {
     "Id": 1291,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 4,
     "OutfitId": 542,
     "Part": "Torso",
@@ -11800,7 +11800,7 @@
   },
   {
     "Id": 1312,
-    "Name": "Jake's Mask",
+    "Name": "Jake\u0027s Mask",
     "CharacterId": 4,
     "OutfitId": 563,
     "Part": "Head",
@@ -11818,7 +11818,7 @@
   },
   {
     "Id": 1314,
-    "Name": "Biker's Boots",
+    "Name": "Biker\u0027s Boots",
     "CharacterId": 4,
     "OutfitId": 565,
     "Part": "Legs",
@@ -11854,7 +11854,7 @@
   },
   {
     "Id": 1318,
-    "Name": "Hell's Legion",
+    "Name": "Hell\u0027s Legion",
     "CharacterId": 4,
     "OutfitId": 569,
     "Part": "Torso",
@@ -11899,11 +11899,11 @@
   },
   {
     "Id": 1323,
-    "Name": "Scar & Goatee",
+    "Name": "Scar \u0026 Goatee",
     "CharacterId": 4,
     "OutfitId": 574,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/jake park/special/Scar & Goatee.webp",
+    "Image": "images/cosmetics/survivors/jake park/special/Scar \u0026 Goatee.webp",
     "IsSeparable": true
   },
   {
@@ -11953,7 +11953,7 @@
   },
   {
     "Id": 1329,
-    "Name": "Ayato's Mask",
+    "Name": "Ayato\u0027s Mask",
     "CharacterId": 4,
     "OutfitId": 580,
     "Part": "Head",
@@ -12002,7 +12002,7 @@
     "CharacterId": 4,
     "OutfitId": 583,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/jake park/store/sullen rōnin/Baggy Hakami Capri.webp",
+    "Image": "images/cosmetics/survivors/jake park/store/sullen r\u014Dnin/Baggy Hakami Capri.webp",
     "IsSeparable": true
   },
   {
@@ -12011,7 +12011,7 @@
     "CharacterId": 4,
     "OutfitId": 583,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/jake park/store/sullen rōnin/Messy Topknot.webp",
+    "Image": "images/cosmetics/survivors/jake park/store/sullen r\u014Dnin/Messy Topknot.webp",
     "IsSeparable": true
   },
   {
@@ -12020,7 +12020,7 @@
     "CharacterId": 4,
     "OutfitId": 583,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/jake park/store/sullen rōnin/Wool Noragi Jacket.webp",
+    "Image": "images/cosmetics/survivors/jake park/store/sullen r\u014Dnin/Wool Noragi Jacket.webp",
     "IsSeparable": true
   },
   {
@@ -12178,11 +12178,11 @@
   },
   {
     "Id": 1354,
-    "Name": "Tooth & Nail",
+    "Name": "Tooth \u0026 Nail",
     "CharacterId": 4,
     "OutfitId": 589,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/jake park/store/woodland wanderer/Tooth & Nail.webp",
+    "Image": "images/cosmetics/survivors/jake park/store/woodland wanderer/Tooth \u0026 Nail.webp",
     "IsSeparable": true
   },
   {
@@ -12214,7 +12214,7 @@
   },
   {
     "Id": 1358,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 5,
     "OutfitId": 591,
     "Part": "Torso",
@@ -12297,7 +12297,7 @@
     "Id": 1367,
     "Name": "Scuffed Skinny Jeans",
     "CharacterId": 5,
-    "OutfitId": 600,
+    "OutfitId": 598,
     "Part": "Legs",
     "Image": "images/cosmetics/survivors/nea karlsson/base and prestige/Scuffed Skinny Jeans.webp",
     "IsSeparable": true
@@ -12306,7 +12306,7 @@
     "Id": 1368,
     "Name": "Sleeveless Street Tee",
     "CharacterId": 5,
-    "OutfitId": 601,
+    "OutfitId": 598,
     "Part": "Torso",
     "Image": "images/cosmetics/survivors/nea karlsson/base and prestige/Sleeveless Street Tee.webp",
     "IsSeparable": true
@@ -12664,7 +12664,7 @@
   },
   {
     "Id": 1408,
-    "Name": "Sailor's Knit",
+    "Name": "Sailor\u0027s Knit",
     "CharacterId": 5,
     "OutfitId": 627,
     "Part": "Torso",
@@ -12934,7 +12934,7 @@
   },
   {
     "Id": 1438,
-    "Name": "Nea's Mask",
+    "Name": "Nea\u0027s Mask",
     "CharacterId": 5,
     "OutfitId": 640,
     "Part": "Head",
@@ -12952,7 +12952,7 @@
   },
   {
     "Id": 1440,
-    "Name": "Cat's Claw Shirt",
+    "Name": "Cat\u0027s Claw Shirt",
     "CharacterId": 5,
     "OutfitId": 641,
     "Part": "Torso",
@@ -13042,7 +13042,7 @@
   },
   {
     "Id": 1450,
-    "Name": "Biker's Jacket",
+    "Name": "Biker\u0027s Jacket",
     "CharacterId": 5,
     "OutfitId": 645,
     "Part": "Torso",
@@ -13312,7 +13312,7 @@
   },
   {
     "Id": 1480,
-    "Name": "Butterfly's Flight",
+    "Name": "Butterfly\u0027s Flight",
     "CharacterId": 5,
     "OutfitId": 655,
     "Part": "Torso",
@@ -13555,11 +13555,11 @@
   },
   {
     "Id": 1507,
-    "Name": "Bile Apron & Trousers",
+    "Name": "Bile Apron \u0026 Trousers",
     "CharacterId": 5,
     "OutfitId": 664,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/nea karlsson/store/vigo_s disciple/Bile Apron & Trousers.webp",
+    "Image": "images/cosmetics/survivors/nea karlsson/store/vigo_s disciple/Bile Apron \u0026 Trousers.webp",
     "IsSeparable": true
   },
   {
@@ -13636,7 +13636,7 @@
   },
   {
     "Id": 1516,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 7,
     "OutfitId": 667,
     "Part": "Torso",
@@ -13645,7 +13645,7 @@
   },
   {
     "Id": 1517,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 7,
     "OutfitId": 668,
     "Part": "Torso",
@@ -13744,7 +13744,7 @@
   },
   {
     "Id": 1528,
-    "Name": "Ace's Mask",
+    "Name": "Ace\u0027s Mask",
     "CharacterId": 7,
     "OutfitId": 679,
     "Part": "Head",
@@ -13780,11 +13780,11 @@
   },
   {
     "Id": 1532,
-    "Name": "Splashin’ the Pot",
+    "Name": "Splashin\u2019 the Pot",
     "CharacterId": 7,
     "OutfitId": 683,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/ace visconti/rift/Splashin’ the Pot.webp",
+    "Image": "images/cosmetics/survivors/ace visconti/rift/Splashin\u2019 the Pot.webp",
     "IsSeparable": true
   },
   {
@@ -13793,7 +13793,7 @@
     "CharacterId": 7,
     "OutfitId": 684,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/ace visconti/rift/disco’s dead/Dead Head.webp",
+    "Image": "images/cosmetics/survivors/ace visconti/rift/disco\u2019s dead/Dead Head.webp",
     "IsSeparable": true
   },
   {
@@ -13802,7 +13802,7 @@
     "CharacterId": 7,
     "OutfitId": 684,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/ace visconti/rift/disco’s dead/Disco Groove.webp",
+    "Image": "images/cosmetics/survivors/ace visconti/rift/disco\u2019s dead/Disco Groove.webp",
     "IsSeparable": true
   },
   {
@@ -13811,7 +13811,7 @@
     "CharacterId": 7,
     "OutfitId": 684,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/ace visconti/rift/disco’s dead/Orange Tint.webp",
+    "Image": "images/cosmetics/survivors/ace visconti/rift/disco\u2019s dead/Orange Tint.webp",
     "IsSeparable": true
   },
   {
@@ -14266,7 +14266,7 @@
   },
   {
     "Id": 1586,
-    "Name": "Officer's Crush Cap",
+    "Name": "Officer\u0027s Crush Cap",
     "CharacterId": 7,
     "OutfitId": 704,
     "Part": "Head",
@@ -14563,20 +14563,20 @@
   },
   {
     "Id": 1619,
-    "Name": "Red & Gold Tangzhuang",
+    "Name": "Red \u0026 Gold Tangzhuang",
     "CharacterId": 7,
     "OutfitId": 715,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/ace visconti/store/seasoned gambler/Red & Gold Tangzhuang.webp",
+    "Image": "images/cosmetics/survivors/ace visconti/store/seasoned gambler/Red \u0026 Gold Tangzhuang.webp",
     "IsSeparable": true
   },
   {
     "Id": 1620,
-    "Name": "Salt & Pepper Pompadour",
+    "Name": "Salt \u0026 Pepper Pompadour",
     "CharacterId": 7,
     "OutfitId": 715,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/ace visconti/store/seasoned gambler/Salt & Pepper Pompadour.webp",
+    "Image": "images/cosmetics/survivors/ace visconti/store/seasoned gambler/Salt \u0026 Pepper Pompadour.webp",
     "IsSeparable": true
   },
   {
@@ -14590,11 +14590,11 @@
   },
   {
     "Id": 1622,
-    "Name": "Huff & Bluff",
+    "Name": "Huff \u0026 Bluff",
     "CharacterId": 7,
     "OutfitId": 716,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/ace visconti/store/sexy beast/Huff & Bluff.webp",
+    "Image": "images/cosmetics/survivors/ace visconti/store/sexy beast/Huff \u0026 Bluff.webp",
     "IsSeparable": true
   },
   {
@@ -14671,11 +14671,11 @@
   },
   {
     "Id": 1631,
-    "Name": "Gold & Gravy Jacket",
+    "Name": "Gold \u0026 Gravy Jacket",
     "CharacterId": 7,
     "OutfitId": 719,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/ace visconti/store/the golden nugget/Gold & Gravy Jacket.webp",
+    "Image": "images/cosmetics/survivors/ace visconti/store/the golden nugget/Gold \u0026 Gravy Jacket.webp",
     "IsSeparable": true
   },
   {
@@ -14725,7 +14725,7 @@
   },
   {
     "Id": 1637,
-    "Name": "Ringer's Jacket",
+    "Name": "Ringer\u0027s Jacket",
     "CharacterId": 7,
     "OutfitId": 721,
     "Part": "Torso",
@@ -14833,7 +14833,7 @@
   },
   {
     "Id": 1649,
-    "Name": "Bill's Mask",
+    "Name": "Bill\u0027s Mask",
     "CharacterId": 8,
     "OutfitId": 726,
     "Part": "Head",
@@ -14887,7 +14887,7 @@
   },
   {
     "Id": 1655,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 9,
     "OutfitId": 728,
     "Part": "Torso",
@@ -14896,7 +14896,7 @@
   },
   {
     "Id": 1656,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 9,
     "OutfitId": 729,
     "Part": "Torso",
@@ -15013,11 +15013,11 @@
   },
   {
     "Id": 1669,
-    "Name": "Cartoon Bang & Ponytail",
+    "Name": "Cartoon Bang \u0026 Ponytail",
     "CharacterId": 9,
     "OutfitId": 742,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/feng min/rift/Cartoon Bang & Ponytail.webp",
+    "Image": "images/cosmetics/survivors/feng min/rift/Cartoon Bang \u0026 Ponytail.webp",
     "IsSeparable": true
   },
   {
@@ -15143,7 +15143,7 @@
     "CharacterId": 9,
     "OutfitId": 748,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/feng min/rift/gone & forgotten/Bare Smile.webp",
+    "Image": "images/cosmetics/survivors/feng min/rift/gone \u0026 forgotten/Bare Smile.webp",
     "IsSeparable": true
   },
   {
@@ -15152,7 +15152,7 @@
     "CharacterId": 9,
     "OutfitId": 748,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/feng min/rift/gone & forgotten/Corporeal Jacket.webp",
+    "Image": "images/cosmetics/survivors/feng min/rift/gone \u0026 forgotten/Corporeal Jacket.webp",
     "IsSeparable": true
   },
   {
@@ -15161,7 +15161,7 @@
     "CharacterId": 9,
     "OutfitId": 748,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/feng min/rift/gone & forgotten/High Buckle Boot.webp",
+    "Image": "images/cosmetics/survivors/feng min/rift/gone \u0026 forgotten/High Buckle Boot.webp",
     "IsSeparable": true
   },
   {
@@ -15481,7 +15481,7 @@
   },
   {
     "Id": 1721,
-    "Name": "The Lion's Teeth",
+    "Name": "The Lion\u0027s Teeth",
     "CharacterId": 9,
     "OutfitId": 760,
     "Part": "Torso",
@@ -15616,11 +15616,11 @@
   },
   {
     "Id": 1736,
-    "Name": "Caffeine Geek Top & Jacket",
+    "Name": "Caffeine Geek Top \u0026 Jacket",
     "CharacterId": 9,
     "OutfitId": 767,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/feng min/store/coffee luva/Caffeine Geek Top & Jacket.webp",
+    "Image": "images/cosmetics/survivors/feng min/store/coffee luva/Caffeine Geek Top \u0026 Jacket.webp",
     "IsSeparable": true
   },
   {
@@ -15634,11 +15634,11 @@
   },
   {
     "Id": 1738,
-    "Name": "Washed Denim Shorts & Boots",
+    "Name": "Washed Denim Shorts \u0026 Boots",
     "CharacterId": 9,
     "OutfitId": 767,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/feng min/store/coffee luva/Washed Denim Shorts & Boots.webp",
+    "Image": "images/cosmetics/survivors/feng min/store/coffee luva/Washed Denim Shorts \u0026 Boots.webp",
     "IsSeparable": true
   },
   {
@@ -15751,11 +15751,11 @@
   },
   {
     "Id": 1751,
-    "Name": "Electric Bouquet Top & Jacket",
+    "Name": "Electric Bouquet Top \u0026 Jacket",
     "CharacterId": 9,
     "OutfitId": 772,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/feng min/store/electric dreams/Electric Bouquet Top & Jacket.webp",
+    "Image": "images/cosmetics/survivors/feng min/store/electric dreams/Electric Bouquet Top \u0026 Jacket.webp",
     "IsSeparable": true
   },
   {
@@ -15769,11 +15769,11 @@
   },
   {
     "Id": 1753,
-    "Name": "Paradise Shorts & Boots",
+    "Name": "Paradise Shorts \u0026 Boots",
     "CharacterId": 9,
     "OutfitId": 772,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/feng min/store/electric dreams/Paradise Shorts & Boots.webp",
+    "Image": "images/cosmetics/survivors/feng min/store/electric dreams/Paradise Shorts \u0026 Boots.webp",
     "IsSeparable": true
   },
   {
@@ -15796,11 +15796,11 @@
   },
   {
     "Id": 1756,
-    "Name": "Trinity Bang + Pony",
+    "Name": "Trinity Bang \u002B Pony",
     "CharacterId": 9,
     "OutfitId": 773,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/feng min/store/enter the matrix/Trinity Bang + Pony.webp",
+    "Image": "images/cosmetics/survivors/feng min/store/enter the matrix/Trinity Bang \u002B Pony.webp",
     "IsSeparable": true
   },
   {
@@ -15823,11 +15823,11 @@
   },
   {
     "Id": 1759,
-    "Name": "Supernova Bang + Pony",
+    "Name": "Supernova Bang \u002B Pony",
     "CharacterId": 9,
     "OutfitId": 774,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/feng min/store/extraterrestrial/Supernova Bang + Pony.webp",
+    "Image": "images/cosmetics/survivors/feng min/store/extraterrestrial/Supernova Bang \u002B Pony.webp",
     "IsSeparable": true
   },
   {
@@ -15940,11 +15940,11 @@
   },
   {
     "Id": 1772,
-    "Name": "Raw Denim Shorts & Boots",
+    "Name": "Raw Denim Shorts \u0026 Boots",
     "CharacterId": 9,
     "OutfitId": 779,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/feng min/store/good game, easy/Raw Denim Shorts & Boots.webp",
+    "Image": "images/cosmetics/survivors/feng min/store/good game, easy/Raw Denim Shorts \u0026 Boots.webp",
     "IsSeparable": true
   },
   {
@@ -15958,11 +15958,11 @@
   },
   {
     "Id": 1774,
-    "Name": "Toxic GG Top & Jacket",
+    "Name": "Toxic GG Top \u0026 Jacket",
     "CharacterId": 9,
     "OutfitId": 779,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/feng min/store/good game, easy/Toxic GG Top & Jacket.webp",
+    "Image": "images/cosmetics/survivors/feng min/store/good game, easy/Toxic GG Top \u0026 Jacket.webp",
     "IsSeparable": true
   },
   {
@@ -16075,7 +16075,7 @@
   },
   {
     "Id": 1787,
-    "Name": "Feng's Mask",
+    "Name": "Feng\u0027s Mask",
     "CharacterId": 9,
     "OutfitId": 784,
     "Part": "Head",
@@ -16156,11 +16156,11 @@
   },
   {
     "Id": 1796,
-    "Name": "Engineer Bang + Pony",
+    "Name": "Engineer Bang \u002B Pony",
     "CharacterId": 9,
     "OutfitId": 787,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/feng min/store/outer orbit/Engineer Bang + Pony.webp",
+    "Image": "images/cosmetics/survivors/feng min/store/outer orbit/Engineer Bang \u002B Pony.webp",
     "IsSeparable": true
   },
   {
@@ -16264,11 +16264,11 @@
   },
   {
     "Id": 1808,
-    "Name": "Kitty Vest & Dress shirt",
+    "Name": "Kitty Vest \u0026 Dress shirt",
     "CharacterId": 9,
     "OutfitId": 791,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/feng min/store/seoul gamer/Kitty Vest & Dress shirt.webp",
+    "Image": "images/cosmetics/survivors/feng min/store/seoul gamer/Kitty Vest \u0026 Dress shirt.webp",
     "IsSeparable": true
   },
   {
@@ -16318,11 +16318,11 @@
   },
   {
     "Id": 1814,
-    "Name": "High Slit Qípáo Skirt",
+    "Name": "High Slit Q\u00EDp\u00E1o Skirt",
     "CharacterId": 9,
     "OutfitId": 793,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/feng min/store/spring festival/High Slit Qípáo Skirt.webp",
+    "Image": "images/cosmetics/survivors/feng min/store/spring festival/High Slit Q\u00EDp\u00E1o Skirt.webp",
     "IsSeparable": true
   },
   {
@@ -16426,7 +16426,7 @@
   },
   {
     "Id": 1826,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 10,
     "OutfitId": 797,
     "Part": "Torso",
@@ -16435,7 +16435,7 @@
   },
   {
     "Id": 1827,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 10,
     "OutfitId": 798,
     "Part": "Torso",
@@ -16597,7 +16597,7 @@
   },
   {
     "Id": 1845,
-    "Name": "David's Mask",
+    "Name": "David\u0027s Mask",
     "CharacterId": 10,
     "OutfitId": 814,
     "Part": "Head",
@@ -16844,16 +16844,16 @@
     "CharacterId": 10,
     "OutfitId": 825,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/david king/rift/patrick’s pub crawl/Forever Green.webp",
+    "Image": "images/cosmetics/survivors/david king/rift/patrick\u2019s pub crawl/Forever Green.webp",
     "IsSeparable": true
   },
   {
     "Id": 1873,
-    "Name": "Pat’s Slacks",
+    "Name": "Pat\u2019s Slacks",
     "CharacterId": 10,
     "OutfitId": 825,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/david king/rift/patrick’s pub crawl/Pat’s Slacks.webp",
+    "Image": "images/cosmetics/survivors/david king/rift/patrick\u2019s pub crawl/Pat\u2019s Slacks.webp",
     "IsSeparable": true
   },
   {
@@ -16862,7 +16862,7 @@
     "CharacterId": 10,
     "OutfitId": 825,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/david king/rift/patrick’s pub crawl/Pot of Gold.webp",
+    "Image": "images/cosmetics/survivors/david king/rift/patrick\u2019s pub crawl/Pot of Gold.webp",
     "IsSeparable": true
   },
   {
@@ -16939,7 +16939,7 @@
   },
   {
     "Id": 1883,
-    "Name": "Storm's Edge Trousers",
+    "Name": "Storm\u0027s Edge Trousers",
     "CharacterId": 10,
     "OutfitId": 828,
     "Part": "Legs",
@@ -16984,7 +16984,7 @@
   },
   {
     "Id": 1888,
-    "Name": "Tatara's Mask",
+    "Name": "Tatara\u0027s Mask",
     "CharacterId": 10,
     "OutfitId": 833,
     "Part": "Head",
@@ -17137,7 +17137,7 @@
   },
   {
     "Id": 1905,
-    "Name": "Lion's Share",
+    "Name": "Lion\u0027s Share",
     "CharacterId": 10,
     "OutfitId": 839,
     "Part": "Torso",
@@ -17209,29 +17209,29 @@
   },
   {
     "Id": 1913,
-    "Name": "Dress Pants & Loafers",
+    "Name": "Dress Pants \u0026 Loafers",
     "CharacterId": 10,
     "OutfitId": 842,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/david king/store/debt collector/Dress Pants & Loafers.webp",
+    "Image": "images/cosmetics/survivors/david king/store/debt collector/Dress Pants \u0026 Loafers.webp",
     "IsSeparable": true
   },
   {
     "Id": 1914,
-    "Name": "Dress Shirt & Suspenders",
+    "Name": "Dress Shirt \u0026 Suspenders",
     "CharacterId": 10,
     "OutfitId": 842,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/david king/store/debt collector/Dress Shirt & Suspenders.webp",
+    "Image": "images/cosmetics/survivors/david king/store/debt collector/Dress Shirt \u0026 Suspenders.webp",
     "IsSeparable": true
   },
   {
     "Id": 1915,
-    "Name": "Slicked Hair & Beard",
+    "Name": "Slicked Hair \u0026 Beard",
     "CharacterId": 10,
     "OutfitId": 842,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/david king/store/debt collector/Slicked Hair & Beard.webp",
+    "Image": "images/cosmetics/survivors/david king/store/debt collector/Slicked Hair \u0026 Beard.webp",
     "IsSeparable": true
   },
   {
@@ -17344,7 +17344,7 @@
   },
   {
     "Id": 1928,
-    "Name": "Bachelor's Jacket",
+    "Name": "Bachelor\u0027s Jacket",
     "CharacterId": 10,
     "OutfitId": 847,
     "Part": "Torso",
@@ -17614,7 +17614,7 @@
   },
   {
     "Id": 1958,
-    "Name": "Boxer's Kicks",
+    "Name": "Boxer\u0027s Kicks",
     "CharacterId": 10,
     "OutfitId": 857,
     "Part": "Torso",
@@ -17623,7 +17623,7 @@
   },
   {
     "Id": 1959,
-    "Name": "Champion's Hood",
+    "Name": "Champion\u0027s Hood",
     "CharacterId": 10,
     "OutfitId": 857,
     "Part": "Head",
@@ -17668,7 +17668,7 @@
   },
   {
     "Id": 1964,
-    "Name": "Detective David Tapp's Mask",
+    "Name": "Detective David Tapp\u0027s Mask",
     "CharacterId": 12,
     "OutfitId": 861,
     "Part": "Head",
@@ -17686,11 +17686,11 @@
   },
   {
     "Id": 1966,
-    "Name": "Butcher’s Cut",
+    "Name": "Butcher\u2019s Cut",
     "CharacterId": 12,
     "OutfitId": 863,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/david tapp/rift/grill champ/Butcher’s Cut.webp",
+    "Image": "images/cosmetics/survivors/david tapp/rift/grill champ/Butcher\u2019s Cut.webp",
     "IsSeparable": true
   },
   {
@@ -17794,7 +17794,7 @@
   },
   {
     "Id": 1978,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 13,
     "OutfitId": 867,
     "Part": "Torso",
@@ -17803,7 +17803,7 @@
   },
   {
     "Id": 1979,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 13,
     "OutfitId": 868,
     "Part": "Torso",
@@ -17911,7 +17911,7 @@
   },
   {
     "Id": 1991,
-    "Name": "Kate's Mask",
+    "Name": "Kate\u0027s Mask",
     "CharacterId": 13,
     "OutfitId": 880,
     "Part": "Head",
@@ -18289,7 +18289,7 @@
   },
   {
     "Id": 2033,
-    "Name": "Traveler's Boots",
+    "Name": "Traveler\u0027s Boots",
     "CharacterId": 13,
     "OutfitId": 896,
     "Part": "Legs",
@@ -18451,7 +18451,7 @@
   },
   {
     "Id": 2051,
-    "Name": "Musician's Ear",
+    "Name": "Musician\u0027s Ear",
     "CharacterId": 13,
     "OutfitId": 904,
     "Part": "Head",
@@ -18694,11 +18694,11 @@
   },
   {
     "Id": 2078,
-    "Name": "Sunset Hopefuls Tee & Jacket",
+    "Name": "Sunset Hopefuls Tee \u0026 Jacket",
     "CharacterId": 13,
     "OutfitId": 913,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/kate denson/store/midnight rider/Sunset Hopefuls Tee & Jacket.webp",
+    "Image": "images/cosmetics/survivors/kate denson/store/midnight rider/Sunset Hopefuls Tee \u0026 Jacket.webp",
     "IsSeparable": true
   },
   {
@@ -18874,11 +18874,11 @@
   },
   {
     "Id": 2098,
-    "Name": "Light Jacket & Rose Purse",
+    "Name": "Light Jacket \u0026 Rose Purse",
     "CharacterId": 13,
     "OutfitId": 920,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/kate denson/store/valentine date/Light Jacket & Rose Purse.webp",
+    "Image": "images/cosmetics/survivors/kate denson/store/valentine date/Light Jacket \u0026 Rose Purse.webp",
     "IsSeparable": true
   },
   {
@@ -19009,7 +19009,7 @@
   },
   {
     "Id": 2113,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 14,
     "OutfitId": 926,
     "Part": "Torso",
@@ -19018,7 +19018,7 @@
   },
   {
     "Id": 2114,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 14,
     "OutfitId": 927,
     "Part": "Torso",
@@ -19072,7 +19072,7 @@
   },
   {
     "Id": 2120,
-    "Name": "Adam's Mask",
+    "Name": "Adam\u0027s Mask",
     "CharacterId": 14,
     "OutfitId": 933,
     "Part": "Head",
@@ -19126,7 +19126,7 @@
   },
   {
     "Id": 2126,
-    "Name": "Teacher's Pet",
+    "Name": "Teacher\u0027s Pet",
     "CharacterId": 14,
     "OutfitId": 939,
     "Part": "Torso",
@@ -19171,20 +19171,20 @@
   },
   {
     "Id": 2131,
-    "Name": "Denim & Dawn",
+    "Name": "Denim \u0026 Dawn",
     "CharacterId": 14,
     "OutfitId": 941,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/adam francis/rift/denim ember/Denim & Dawn.webp",
+    "Image": "images/cosmetics/survivors/adam francis/rift/denim ember/Denim \u0026 Dawn.webp",
     "IsSeparable": true
   },
   {
     "Id": 2132,
-    "Name": "Mid-Length Locks & Fade",
+    "Name": "Mid-Length Locks \u0026 Fade",
     "CharacterId": 14,
     "OutfitId": 941,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/adam francis/rift/denim ember/Mid-Length Locks & Fade.webp",
+    "Image": "images/cosmetics/survivors/adam francis/rift/denim ember/Mid-Length Locks \u0026 Fade.webp",
     "IsSeparable": true
   },
   {
@@ -19531,7 +19531,7 @@
   },
   {
     "Id": 2171,
-    "Name": "Schoolmaster's Spells",
+    "Name": "Schoolmaster\u0027s Spells",
     "CharacterId": 14,
     "OutfitId": 956,
     "Part": "Head",
@@ -19567,11 +19567,11 @@
   },
   {
     "Id": 2175,
-    "Name": "Mid-Length Locs & Fade",
+    "Name": "Mid-Length Locs \u0026 Fade",
     "CharacterId": 14,
     "OutfitId": 957,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/adam francis/store/canadian tuxedo/Mid-Length Locs & Fade.webp",
+    "Image": "images/cosmetics/survivors/adam francis/store/canadian tuxedo/Mid-Length Locs \u0026 Fade.webp",
     "IsSeparable": true
   },
   {
@@ -19603,7 +19603,7 @@
   },
   {
     "Id": 2179,
-    "Name": "Underdog's Jersey",
+    "Name": "Underdog\u0027s Jersey",
     "CharacterId": 14,
     "OutfitId": 958,
     "Part": "Torso",
@@ -19747,11 +19747,11 @@
   },
   {
     "Id": 2195,
-    "Name": "Comet Hoodie & Jacket",
+    "Name": "Comet Hoodie \u0026 Jacket",
     "CharacterId": 14,
     "OutfitId": 964,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/adam francis/store/inspirational teacher/Comet Hoodie & Jacket.webp",
+    "Image": "images/cosmetics/survivors/adam francis/store/inspirational teacher/Comet Hoodie \u0026 Jacket.webp",
     "IsSeparable": true
   },
   {
@@ -19801,20 +19801,20 @@
   },
   {
     "Id": 2201,
-    "Name": "High Ponytail & Fade",
+    "Name": "High Ponytail \u0026 Fade",
     "CharacterId": 14,
     "OutfitId": 966,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/adam francis/store/seoul spectator/High Ponytail & Fade.webp",
+    "Image": "images/cosmetics/survivors/adam francis/store/seoul spectator/High Ponytail \u0026 Fade.webp",
     "IsSeparable": true
   },
   {
     "Id": 2202,
-    "Name": "Lively & Layered Top",
+    "Name": "Lively \u0026 Layered Top",
     "CharacterId": 14,
     "OutfitId": 966,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/adam francis/store/seoul spectator/Lively & Layered Top.webp",
+    "Image": "images/cosmetics/survivors/adam francis/store/seoul spectator/Lively \u0026 Layered Top.webp",
     "IsSeparable": true
   },
   {
@@ -19945,7 +19945,7 @@
   },
   {
     "Id": 2217,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 15,
     "OutfitId": 972,
     "Part": "Torso",
@@ -19954,7 +19954,7 @@
   },
   {
     "Id": 2218,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 15,
     "OutfitId": 973,
     "Part": "Torso",
@@ -20026,7 +20026,7 @@
   },
   {
     "Id": 2226,
-    "Name": "Death's Head",
+    "Name": "Death\u0027s Head",
     "CharacterId": 15,
     "OutfitId": 981,
     "Part": "Torso",
@@ -20044,7 +20044,7 @@
   },
   {
     "Id": 2228,
-    "Name": "Jeff's Mask",
+    "Name": "Jeff\u0027s Mask",
     "CharacterId": 15,
     "OutfitId": 983,
     "Part": "Head",
@@ -20125,7 +20125,7 @@
   },
   {
     "Id": 2237,
-    "Name": "Berserker's Vest and Spiked Gauntlets",
+    "Name": "Berserker\u0027s Vest and Spiked Gauntlets",
     "CharacterId": 15,
     "OutfitId": 988,
     "Part": "Torso",
@@ -20485,11 +20485,11 @@
   },
   {
     "Id": 2277,
-    "Name": "Restless Jörmungandr Album Shirt",
+    "Name": "Restless J\u00F6rmungandr Album Shirt",
     "CharacterId": 15,
     "OutfitId": 1006,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/jeff johansen/store/ex-roadie for infinite deathcycle/Restless Jörmungandr Album Shirt.webp",
+    "Image": "images/cosmetics/survivors/jeff johansen/store/ex-roadie for infinite deathcycle/Restless J\u00F6rmungandr Album Shirt.webp",
     "IsSeparable": true
   },
   {
@@ -20602,11 +20602,11 @@
   },
   {
     "Id": 2290,
-    "Name": "Studded Denim & Chains",
+    "Name": "Studded Denim \u0026 Chains",
     "CharacterId": 15,
     "OutfitId": 1010,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/jeff johansen/store/new year showgoer/Studded Denim & Chains.webp",
+    "Image": "images/cosmetics/survivors/jeff johansen/store/new year showgoer/Studded Denim \u0026 Chains.webp",
     "IsSeparable": true
   },
   {
@@ -20782,11 +20782,11 @@
   },
   {
     "Id": 2310,
-    "Name": "Tactical Vest & Spiked Gauntlets",
+    "Name": "Tactical Vest \u0026 Spiked Gauntlets",
     "CharacterId": 15,
     "OutfitId": 1017,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/jeff johansen/store/unhinged rider/Tactical Vest & Spiked Gauntlets.webp",
+    "Image": "images/cosmetics/survivors/jeff johansen/store/unhinged rider/Tactical Vest \u0026 Spiked Gauntlets.webp",
     "IsSeparable": true
   },
   {
@@ -20818,7 +20818,7 @@
   },
   {
     "Id": 2314,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 16,
     "OutfitId": 1019,
     "Part": "Torso",
@@ -20827,7 +20827,7 @@
   },
   {
     "Id": 2315,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 16,
     "OutfitId": 1020,
     "Part": "Torso",
@@ -20908,7 +20908,7 @@
   },
   {
     "Id": 2324,
-    "Name": "Jane's Mask",
+    "Name": "Jane\u0027s Mask",
     "CharacterId": 16,
     "OutfitId": 1029,
     "Part": "Head",
@@ -21241,11 +21241,11 @@
   },
   {
     "Id": 2361,
-    "Name": "Bangs & Shades",
+    "Name": "Bangs \u0026 Shades",
     "CharacterId": 16,
     "OutfitId": 1044,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/jane romero/store/fashion icon/Bangs & Shades.webp",
+    "Image": "images/cosmetics/survivors/jane romero/store/fashion icon/Bangs \u0026 Shades.webp",
     "IsSeparable": true
   },
   {
@@ -21511,7 +21511,7 @@
   },
   {
     "Id": 2391,
-    "Name": "Refined Lounger's Crop Top",
+    "Name": "Refined Lounger\u0027s Crop Top",
     "CharacterId": 16,
     "OutfitId": 1054,
     "Part": "Torso",
@@ -21520,7 +21520,7 @@
   },
   {
     "Id": 2392,
-    "Name": "Refined Lounger's Oceanside Pants",
+    "Name": "Refined Lounger\u0027s Oceanside Pants",
     "CharacterId": 16,
     "OutfitId": 1054,
     "Part": "Legs",
@@ -21664,7 +21664,7 @@
   },
   {
     "Id": 2408,
-    "Name": "Upcycled Painter's Shirt",
+    "Name": "Upcycled Painter\u0027s Shirt",
     "CharacterId": 16,
     "OutfitId": 1059,
     "Part": "Torso",
@@ -21673,7 +21673,7 @@
   },
   {
     "Id": 2409,
-    "Name": "Pablo's Custom Job",
+    "Name": "Pablo\u0027s Custom Job",
     "CharacterId": 17,
     "OutfitId": 1060,
     "Part": "Torso",
@@ -21754,7 +21754,7 @@
   },
   {
     "Id": 2418,
-    "Name": "Savior's Slacks",
+    "Name": "Savior\u0027s Slacks",
     "CharacterId": 17,
     "OutfitId": 1064,
     "Part": "Legs",
@@ -21853,7 +21853,7 @@
   },
   {
     "Id": 2429,
-    "Name": "Painter's Jeans",
+    "Name": "Painter\u0027s Jeans",
     "CharacterId": 18,
     "OutfitId": 1069,
     "Part": "Legs",
@@ -21943,11 +21943,11 @@
   },
   {
     "Id": 2439,
-    "Name": "Woolen Jacket & Sweater",
+    "Name": "Woolen Jacket \u0026 Sweater",
     "CharacterId": 18,
     "OutfitId": 1072,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/nancy wheeler/store/impulsive activist/Woolen Jacket & Sweater.webp",
+    "Image": "images/cosmetics/survivors/nancy wheeler/store/impulsive activist/Woolen Jacket \u0026 Sweater.webp",
     "IsSeparable": true
   },
   {
@@ -21961,11 +21961,11 @@
   },
   {
     "Id": 2441,
-    "Name": "Muddy Denim & Suede Boots",
+    "Name": "Muddy Denim \u0026 Suede Boots",
     "CharacterId": 18,
     "OutfitId": 1073,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/nancy wheeler/store/justice seeker/Muddy Denim & Suede Boots.webp",
+    "Image": "images/cosmetics/survivors/nancy wheeler/store/justice seeker/Muddy Denim \u0026 Suede Boots.webp",
     "IsSeparable": true
   },
   {
@@ -22078,11 +22078,11 @@
   },
   {
     "Id": 2454,
-    "Name": "Dirty Denim & Sneakers",
+    "Name": "Dirty Denim \u0026 Sneakers",
     "CharacterId": 19,
     "OutfitId": 1079,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/steve harrington/store/last-minute babysitter/Dirty Denim & Sneakers.webp",
+    "Image": "images/cosmetics/survivors/steve harrington/store/last-minute babysitter/Dirty Denim \u0026 Sneakers.webp",
     "IsSeparable": true
   },
   {
@@ -22177,7 +22177,7 @@
   },
   {
     "Id": 2465,
-    "Name": "That's-A-No Jacket",
+    "Name": "That\u0027s-A-No Jacket",
     "CharacterId": 19,
     "OutfitId": 1082,
     "Part": "Torso",
@@ -22195,7 +22195,7 @@
   },
   {
     "Id": 2467,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 20,
     "OutfitId": 1084,
     "Part": "Torso",
@@ -22204,7 +22204,7 @@
   },
   {
     "Id": 2468,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 20,
     "OutfitId": 1085,
     "Part": "Torso",
@@ -22294,7 +22294,7 @@
   },
   {
     "Id": 2478,
-    "Name": "Yui's Mask",
+    "Name": "Yui\u0027s Mask",
     "CharacterId": 20,
     "OutfitId": 1095,
     "Part": "Head",
@@ -22888,7 +22888,7 @@
   },
   {
     "Id": 2544,
-    "Name": "Rabbit's Coat",
+    "Name": "Rabbit\u0027s Coat",
     "CharacterId": 20,
     "OutfitId": 1118,
     "Part": "Torso",
@@ -22897,7 +22897,7 @@
   },
   {
     "Id": 2545,
-    "Name": "Rabbit's Mask",
+    "Name": "Rabbit\u0027s Mask",
     "CharacterId": 20,
     "OutfitId": 1118,
     "Part": "Head",
@@ -23095,7 +23095,7 @@
   },
   {
     "Id": 2567,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 21,
     "OutfitId": 1126,
     "Part": "Torso",
@@ -23104,7 +23104,7 @@
   },
   {
     "Id": 2568,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 21,
     "OutfitId": 1127,
     "Part": "Torso",
@@ -23212,7 +23212,7 @@
   },
   {
     "Id": 2580,
-    "Name": "Zarina's Mask",
+    "Name": "Zarina\u0027s Mask",
     "CharacterId": 21,
     "OutfitId": 1139,
     "Part": "Head",
@@ -23221,11 +23221,11 @@
   },
   {
     "Id": 2581,
-    "Name": "Glitter & Flow",
+    "Name": "Glitter \u0026 Flow",
     "CharacterId": 21,
     "OutfitId": 1140,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/zarina kassir/rift/brooklyn nights/Glitter & Flow.webp",
+    "Image": "images/cosmetics/survivors/zarina kassir/rift/brooklyn nights/Glitter \u0026 Flow.webp",
     "IsSeparable": true
   },
   {
@@ -23437,7 +23437,7 @@
   },
   {
     "Id": 2605,
-    "Name": "Auteur's Eye",
+    "Name": "Auteur\u0027s Eye",
     "CharacterId": 21,
     "OutfitId": 1148,
     "Part": "Head",
@@ -23464,7 +23464,7 @@
   },
   {
     "Id": 2608,
-    "Name": "Auteur's Eye (Deep Rift 1)",
+    "Name": "Auteur\u0027s Eye (Deep Rift 1)",
     "CharacterId": 21,
     "OutfitId": 1149,
     "Part": "Head",
@@ -23491,7 +23491,7 @@
   },
   {
     "Id": 2611,
-    "Name": "Auteur's Eye (Deep Rift 2)",
+    "Name": "Auteur\u0027s Eye (Deep Rift 2)",
     "CharacterId": 21,
     "OutfitId": 1150,
     "Part": "Head",
@@ -23545,7 +23545,7 @@
   },
   {
     "Id": 2617,
-    "Name": "Connoisseur's Eye",
+    "Name": "Connoisseur\u0027s Eye",
     "CharacterId": 21,
     "OutfitId": 1152,
     "Part": "Head",
@@ -23986,11 +23986,11 @@
   },
   {
     "Id": 2666,
-    "Name": "Retro Shades & Do",
+    "Name": "Retro Shades \u0026 Do",
     "CharacterId": 21,
     "OutfitId": 1168,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/zarina kassir/store/night-out in queens/Retro Shades & Do.webp",
+    "Image": "images/cosmetics/survivors/zarina kassir/store/night-out in queens/Retro Shades \u0026 Do.webp",
     "IsSeparable": true
   },
   {
@@ -24283,7 +24283,7 @@
   },
   {
     "Id": 2699,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 23,
     "OutfitId": 1184,
     "Part": "Torso",
@@ -24292,7 +24292,7 @@
   },
   {
     "Id": 2700,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 23,
     "OutfitId": 1185,
     "Part": "Torso",
@@ -24364,7 +24364,7 @@
   },
   {
     "Id": 2708,
-    "Name": "Felix's Mask",
+    "Name": "Felix\u0027s Mask",
     "CharacterId": 23,
     "OutfitId": 1193,
     "Part": "Head",
@@ -24976,7 +24976,7 @@
   },
   {
     "Id": 2776,
-    "Name": "Toolman's Breeches",
+    "Name": "Toolman\u0027s Breeches",
     "CharacterId": 23,
     "OutfitId": 1219,
     "Part": "Legs",
@@ -25048,11 +25048,11 @@
   },
   {
     "Id": 2784,
-    "Name": "Boots & Blues",
+    "Name": "Boots \u0026 Blues",
     "CharacterId": 23,
     "OutfitId": 1222,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/felix richter/store/larger than life/Boots & Blues.webp",
+    "Image": "images/cosmetics/survivors/felix richter/store/larger than life/Boots \u0026 Blues.webp",
     "IsSeparable": true
   },
   {
@@ -25183,7 +25183,7 @@
   },
   {
     "Id": 2799,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 24,
     "OutfitId": 1227,
     "Part": "Torso",
@@ -25192,7 +25192,7 @@
   },
   {
     "Id": 2800,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 24,
     "OutfitId": 1228,
     "Part": "Torso",
@@ -25264,11 +25264,11 @@
   },
   {
     "Id": 2808,
-    "Name": "Élodie's Mask",
+    "Name": "\u00C9lodie\u0027s Mask",
     "CharacterId": 24,
     "OutfitId": 1236,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/elodie rakoto/event/Élodie_s Mask.webp",
+    "Image": "images/cosmetics/survivors/elodie rakoto/event/\u00C9lodie_s Mask.webp",
     "IsSeparable": true
   },
   {
@@ -25300,7 +25300,7 @@
   },
   {
     "Id": 2812,
-    "Name": "Spelunker's Updo",
+    "Name": "Spelunker\u0027s Updo",
     "CharacterId": 24,
     "OutfitId": 1239,
     "Part": "Head",
@@ -25534,7 +25534,7 @@
   },
   {
     "Id": 2838,
-    "Name": "Cat's Eyes",
+    "Name": "Cat\u0027s Eyes",
     "CharacterId": 24,
     "OutfitId": 1248,
     "Part": "Head",
@@ -25588,11 +25588,11 @@
   },
   {
     "Id": 2844,
-    "Name": "Pathfinder’s Sweater",
+    "Name": "Pathfinder\u2019s Sweater",
     "CharacterId": 24,
     "OutfitId": 1250,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/elodie rakoto/store/Pathfinder’s Sweater.webp",
+    "Image": "images/cosmetics/survivors/elodie rakoto/store/Pathfinder\u2019s Sweater.webp",
     "IsSeparable": true
   },
   {
@@ -25651,11 +25651,11 @@
   },
   {
     "Id": 2851,
-    "Name": "Flowy Crop (Black & Blue)",
+    "Name": "Flowy Crop (Black \u0026 Blue)",
     "CharacterId": 24,
     "OutfitId": 1253,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/elodie rakoto/store/destination prague/Flowy Crop (Black & Blue).webp",
+    "Image": "images/cosmetics/survivors/elodie rakoto/store/destination prague/Flowy Crop (Black \u0026 Blue).webp",
     "IsSeparable": true
   },
   {
@@ -25678,11 +25678,11 @@
   },
   {
     "Id": 2854,
-    "Name": "Flowy Crop (Red & Gray)",
+    "Name": "Flowy Crop (Red \u0026 Gray)",
     "CharacterId": 24,
     "OutfitId": 1254,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/elodie rakoto/store/destination singapore/Flowy Crop (Red & Gray).webp",
+    "Image": "images/cosmetics/survivors/elodie rakoto/store/destination singapore/Flowy Crop (Red \u0026 Gray).webp",
     "IsSeparable": true
   },
   {
@@ -25786,11 +25786,11 @@
   },
   {
     "Id": 2866,
-    "Name": "Black & Gold Shoes",
+    "Name": "Black \u0026 Gold Shoes",
     "CharacterId": 24,
     "OutfitId": 1258,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/elodie rakoto/store/gala imposter/Black & Gold Shoes.webp",
+    "Image": "images/cosmetics/survivors/elodie rakoto/store/gala imposter/Black \u0026 Gold Shoes.webp",
     "IsSeparable": true
   },
   {
@@ -26047,7 +26047,7 @@
   },
   {
     "Id": 2895,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 25,
     "OutfitId": 1268,
     "Part": "Torso",
@@ -26056,7 +26056,7 @@
   },
   {
     "Id": 2896,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 25,
     "OutfitId": 1269,
     "Part": "Torso",
@@ -26155,7 +26155,7 @@
   },
   {
     "Id": 2907,
-    "Name": "Yun-Jin's Mask",
+    "Name": "Yun-Jin\u0027s Mask",
     "CharacterId": 25,
     "OutfitId": 1280,
     "Part": "Head",
@@ -26384,7 +26384,7 @@
     "CharacterId": 25,
     "OutfitId": 1289,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/yun-jin lee/rift/sunny rosé/Petal Bun.webp",
+    "Image": "images/cosmetics/survivors/yun-jin lee/rift/sunny ros\u00E9/Petal Bun.webp",
     "IsSeparable": true
   },
   {
@@ -26393,7 +26393,7 @@
     "CharacterId": 25,
     "OutfitId": 1289,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/yun-jin lee/rift/sunny rosé/Rio V.webp",
+    "Image": "images/cosmetics/survivors/yun-jin lee/rift/sunny ros\u00E9/Rio V.webp",
     "IsSeparable": true
   },
   {
@@ -26402,7 +26402,7 @@
     "CharacterId": 25,
     "OutfitId": 1289,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/yun-jin lee/rift/sunny rosé/Sunny Day Bottoms.webp",
+    "Image": "images/cosmetics/survivors/yun-jin lee/rift/sunny ros\u00E9/Sunny Day Bottoms.webp",
     "IsSeparable": true
   },
   {
@@ -26587,11 +26587,11 @@
   },
   {
     "Id": 2955,
-    "Name": "High Bun & Side Bang",
+    "Name": "High Bun \u0026 Side Bang",
     "CharacterId": 25,
     "OutfitId": 1298,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/yun-jin lee/store/fire moon mourner/High Bun & Side Bang.webp",
+    "Image": "images/cosmetics/survivors/yun-jin lee/store/fire moon mourner/High Bun \u0026 Side Bang.webp",
     "IsSeparable": true
   },
   {
@@ -26767,11 +26767,11 @@
   },
   {
     "Id": 2975,
-    "Name": "Smooth Pants & Slippers",
+    "Name": "Smooth Pants \u0026 Slippers",
     "CharacterId": 25,
     "OutfitId": 1304,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/yun-jin lee/store/photoshoot pyjamas/Smooth Pants & Slippers.webp",
+    "Image": "images/cosmetics/survivors/yun-jin lee/store/photoshoot pyjamas/Smooth Pants \u0026 Slippers.webp",
     "IsSeparable": true
   },
   {
@@ -27019,7 +27019,7 @@
   },
   {
     "Id": 3003,
-    "Name": "Season's Blasting",
+    "Name": "Season\u0027s Blasting",
     "CharacterId": 26,
     "OutfitId": 1314,
     "Part": "Torso",
@@ -27118,7 +27118,7 @@
   },
   {
     "Id": 3014,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 28,
     "OutfitId": 1319,
     "Part": "Torso",
@@ -27127,7 +27127,7 @@
   },
   {
     "Id": 3015,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 28,
     "OutfitId": 1320,
     "Part": "Torso",
@@ -27208,7 +27208,7 @@
   },
   {
     "Id": 3024,
-    "Name": "Mikaela's Mask",
+    "Name": "Mikaela\u0027s Mask",
     "CharacterId": 28,
     "OutfitId": 1329,
     "Part": "Head",
@@ -27685,11 +27685,11 @@
   },
   {
     "Id": 3077,
-    "Name": "Fire Opal Sun Top & Cape",
+    "Name": "Fire Opal Sun Top \u0026 Cape",
     "CharacterId": 28,
     "OutfitId": 1347,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/mikaela reid/store/fire quartz gazer/Fire Opal Sun Top & Cape.webp",
+    "Image": "images/cosmetics/survivors/mikaela reid/store/fire quartz gazer/Fire Opal Sun Top \u0026 Cape.webp",
     "IsSeparable": true
   },
   {
@@ -27766,11 +27766,11 @@
   },
   {
     "Id": 3086,
-    "Name": "Plum Torn Tights & Shorts",
+    "Name": "Plum Torn Tights \u0026 Shorts",
     "CharacterId": 28,
     "OutfitId": 1350,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/mikaela reid/store/moonstone diviner/Plum Torn Tights & Shorts.webp",
+    "Image": "images/cosmetics/survivors/mikaela reid/store/moonstone diviner/Plum Torn Tights \u0026 Shorts.webp",
     "IsSeparable": true
   },
   {
@@ -27973,11 +27973,11 @@
   },
   {
     "Id": 3109,
-    "Name": "Lime Plaid Top & Cape",
+    "Name": "Lime Plaid Top \u0026 Cape",
     "CharacterId": 28,
     "OutfitId": 1358,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/mikaela reid/store/spring quartz gazer/Lime Plaid Top & Cape.webp",
+    "Image": "images/cosmetics/survivors/mikaela reid/store/spring quartz gazer/Lime Plaid Top \u0026 Cape.webp",
     "IsSeparable": true
   },
   {
@@ -28072,11 +28072,11 @@
   },
   {
     "Id": 3120,
-    "Name": "Aqua-Amaranthine Top & Cape",
+    "Name": "Aqua-Amaranthine Top \u0026 Cape",
     "CharacterId": 28,
     "OutfitId": 1362,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/mikaela reid/store/water quartz gazer/Aqua-Amaranthine Top & Cape.webp",
+    "Image": "images/cosmetics/survivors/mikaela reid/store/water quartz gazer/Aqua-Amaranthine Top \u0026 Cape.webp",
     "IsSeparable": true
   },
   {
@@ -28126,7 +28126,7 @@
   },
   {
     "Id": 3126,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 29,
     "OutfitId": 1364,
     "Part": "Torso",
@@ -28135,7 +28135,7 @@
   },
   {
     "Id": 3127,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 29,
     "OutfitId": 1365,
     "Part": "Torso",
@@ -28216,7 +28216,7 @@
   },
   {
     "Id": 3136,
-    "Name": "Jonah's Mask",
+    "Name": "Jonah\u0027s Mask",
     "CharacterId": 29,
     "OutfitId": 1374,
     "Part": "Head",
@@ -28279,7 +28279,7 @@
   },
   {
     "Id": 3143,
-    "Name": "Fukurou's Mask",
+    "Name": "Fukurou\u0027s Mask",
     "CharacterId": 29,
     "OutfitId": 1377,
     "Part": "Head",
@@ -28774,7 +28774,7 @@
   },
   {
     "Id": 3198,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 31,
     "OutfitId": 1398,
     "Part": "Torso",
@@ -28783,7 +28783,7 @@
   },
   {
     "Id": 3199,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 31,
     "OutfitId": 1399,
     "Part": "Torso",
@@ -29008,7 +29008,7 @@
   },
   {
     "Id": 3224,
-    "Name": "Haddie's Mask",
+    "Name": "Haddie\u0027s Mask",
     "CharacterId": 31,
     "OutfitId": 1414,
     "Part": "Head",
@@ -29017,7 +29017,7 @@
   },
   {
     "Id": 3225,
-    "Name": "Reveler's Shroud",
+    "Name": "Reveler\u0027s Shroud",
     "CharacterId": 31,
     "OutfitId": 1414,
     "Part": "Legs",
@@ -29363,7 +29363,7 @@
     "CharacterId": 31,
     "OutfitId": 1428,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/haddie kaur/store/subscriber q&a get-up/Gutsy Aviators.webp",
+    "Image": "images/cosmetics/survivors/haddie kaur/store/subscriber q\u0026a get-up/Gutsy Aviators.webp",
     "IsSeparable": true
   },
   {
@@ -29372,7 +29372,7 @@
     "CharacterId": 31,
     "OutfitId": 1428,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/haddie kaur/store/subscriber q&a get-up/Oxblood Jacket.webp",
+    "Image": "images/cosmetics/survivors/haddie kaur/store/subscriber q\u0026a get-up/Oxblood Jacket.webp",
     "IsSeparable": true
   },
   {
@@ -29381,7 +29381,7 @@
     "CharacterId": 31,
     "OutfitId": 1428,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/haddie kaur/store/subscriber q&a get-up/Turquoise Long Shorts.webp",
+    "Image": "images/cosmetics/survivors/haddie kaur/store/subscriber q\u0026a get-up/Turquoise Long Shorts.webp",
     "IsSeparable": true
   },
   {
@@ -29467,7 +29467,7 @@
   },
   {
     "Id": 3275,
-    "Name": "Maverick's Eyes",
+    "Name": "Maverick\u0027s Eyes",
     "CharacterId": 32,
     "OutfitId": 1432,
     "Part": "Head",
@@ -29512,7 +29512,7 @@
   },
   {
     "Id": 3280,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 34,
     "OutfitId": 1435,
     "Part": "Torso",
@@ -29521,7 +29521,7 @@
   },
   {
     "Id": 3281,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 34,
     "OutfitId": 1436,
     "Part": "Torso",
@@ -29602,7 +29602,7 @@
   },
   {
     "Id": 3290,
-    "Name": "Vittorio's Mask",
+    "Name": "Vittorio\u0027s Mask",
     "CharacterId": 34,
     "OutfitId": 1445,
     "Part": "Head",
@@ -29809,7 +29809,7 @@
   },
   {
     "Id": 3313,
-    "Name": "Prisoner's Story",
+    "Name": "Prisoner\u0027s Story",
     "CharacterId": 34,
     "OutfitId": 1453,
     "Part": "Torso",
@@ -29836,7 +29836,7 @@
   },
   {
     "Id": 3316,
-    "Name": "Prisoner's Story (Altered)",
+    "Name": "Prisoner\u0027s Story (Altered)",
     "CharacterId": 34,
     "OutfitId": 1454,
     "Part": "Torso",
@@ -29863,7 +29863,7 @@
   },
   {
     "Id": 3319,
-    "Name": "Prisoner's Story (Deep Rift 1)",
+    "Name": "Prisoner\u0027s Story (Deep Rift 1)",
     "CharacterId": 34,
     "OutfitId": 1455,
     "Part": "Torso",
@@ -29890,7 +29890,7 @@
   },
   {
     "Id": 3322,
-    "Name": "Prisoner's Story (Deep Rift)",
+    "Name": "Prisoner\u0027s Story (Deep Rift)",
     "CharacterId": 34,
     "OutfitId": 1456,
     "Part": "Torso",
@@ -30304,7 +30304,7 @@
   },
   {
     "Id": 3368,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 35,
     "OutfitId": 1473,
     "Part": "Torso",
@@ -30313,7 +30313,7 @@
   },
   {
     "Id": 3369,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 35,
     "OutfitId": 1474,
     "Part": "Torso",
@@ -30376,7 +30376,7 @@
   },
   {
     "Id": 3376,
-    "Name": "Thalita's Mask",
+    "Name": "Thalita\u0027s Mask",
     "CharacterId": 35,
     "OutfitId": 1481,
     "Part": "Head",
@@ -30709,7 +30709,7 @@
   },
   {
     "Id": 3413,
-    "Name": "Band's Top",
+    "Name": "Band\u0027s Top",
     "CharacterId": 35,
     "OutfitId": 1494,
     "Part": "Torso",
@@ -30727,7 +30727,7 @@
   },
   {
     "Id": 3415,
-    "Name": "Singer's Haircut",
+    "Name": "Singer\u0027s Haircut",
     "CharacterId": 35,
     "OutfitId": 1494,
     "Part": "Head",
@@ -30736,7 +30736,7 @@
   },
   {
     "Id": 3416,
-    "Name": "Band's Top (Deep Rift)",
+    "Name": "Band\u0027s Top (Deep Rift)",
     "CharacterId": 35,
     "OutfitId": 1495,
     "Part": "Torso",
@@ -30754,7 +30754,7 @@
   },
   {
     "Id": 3418,
-    "Name": "Singer's Haircut (Deep Rift)",
+    "Name": "Singer\u0027s Haircut (Deep Rift)",
     "CharacterId": 35,
     "OutfitId": 1495,
     "Part": "Head",
@@ -31123,7 +31123,7 @@
   },
   {
     "Id": 3459,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 36,
     "OutfitId": 1510,
     "Part": "Torso",
@@ -31132,7 +31132,7 @@
   },
   {
     "Id": 3460,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 36,
     "OutfitId": 1511,
     "Part": "Torso",
@@ -31186,7 +31186,7 @@
   },
   {
     "Id": 3466,
-    "Name": "Renato's Mask",
+    "Name": "Renato\u0027s Mask",
     "CharacterId": 36,
     "OutfitId": 1517,
     "Part": "Head",
@@ -31213,7 +31213,7 @@
   },
   {
     "Id": 3469,
-    "Name": "S36'Head027",
+    "Name": "S36\u0027Head027",
     "CharacterId": 36,
     "OutfitId": 1519,
     "Part": "Head",
@@ -31258,7 +31258,7 @@
   },
   {
     "Id": 3474,
-    "Name": "Band's Glasses",
+    "Name": "Band\u0027s Glasses",
     "CharacterId": 36,
     "OutfitId": 1521,
     "Part": "Head",
@@ -31267,7 +31267,7 @@
   },
   {
     "Id": 3475,
-    "Name": "Band's Merch",
+    "Name": "Band\u0027s Merch",
     "CharacterId": 36,
     "OutfitId": 1521,
     "Part": "Torso",
@@ -31285,7 +31285,7 @@
   },
   {
     "Id": 3477,
-    "Name": "Band's Glasses (Deep Rift)",
+    "Name": "Band\u0027s Glasses (Deep Rift)",
     "CharacterId": 36,
     "OutfitId": 1522,
     "Part": "Head",
@@ -31294,7 +31294,7 @@
   },
   {
     "Id": 3478,
-    "Name": "Band's Merch (Deep Rift)",
+    "Name": "Band\u0027s Merch (Deep Rift)",
     "CharacterId": 36,
     "OutfitId": 1522,
     "Part": "Torso",
@@ -31339,7 +31339,7 @@
   },
   {
     "Id": 3483,
-    "Name": "Dad's Jacket",
+    "Name": "Dad\u0027s Jacket",
     "CharacterId": 36,
     "OutfitId": 1524,
     "Part": "Torso",
@@ -31807,7 +31807,7 @@
   },
   {
     "Id": 3535,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 37,
     "OutfitId": 1543,
     "Part": "Torso",
@@ -31816,7 +31816,7 @@
   },
   {
     "Id": 3536,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 37,
     "OutfitId": 1544,
     "Part": "Torso",
@@ -31870,7 +31870,7 @@
   },
   {
     "Id": 3542,
-    "Name": "Gabriel's Mask",
+    "Name": "Gabriel\u0027s Mask",
     "CharacterId": 37,
     "OutfitId": 1550,
     "Part": "Head",
@@ -32185,7 +32185,7 @@
   },
   {
     "Id": 3577,
-    "Name": "Tinker's Pouches",
+    "Name": "Tinker\u0027s Pouches",
     "CharacterId": 37,
     "OutfitId": 1563,
     "Part": "Legs",
@@ -32680,7 +32680,7 @@
   },
   {
     "Id": 3632,
-    "Name": "Imposter's Jeans",
+    "Name": "Imposter\u0027s Jeans",
     "CharacterId": 40,
     "OutfitId": 1583,
     "Part": "Legs",
@@ -32707,7 +32707,7 @@
   },
   {
     "Id": 3635,
-    "Name": "Imposter's Jacket (Deep Rift)",
+    "Name": "Imposter\u0027s Jacket (Deep Rift)",
     "CharacterId": 40,
     "OutfitId": 1584,
     "Part": "Legs",
@@ -32779,7 +32779,7 @@
   },
   {
     "Id": 3643,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 41,
     "OutfitId": 1587,
     "Part": "Torso",
@@ -32788,7 +32788,7 @@
   },
   {
     "Id": 3644,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 41,
     "OutfitId": 1588,
     "Part": "Torso",
@@ -32842,7 +32842,7 @@
   },
   {
     "Id": 3650,
-    "Name": "Sable's Mask",
+    "Name": "Sable\u0027s Mask",
     "CharacterId": 41,
     "OutfitId": 1594,
     "Part": "Head",
@@ -33049,7 +33049,7 @@
   },
   {
     "Id": 3673,
-    "Name": "Monster's Hood",
+    "Name": "Monster\u0027s Hood",
     "CharacterId": 41,
     "OutfitId": 1603,
     "Part": "Head",
@@ -33085,7 +33085,7 @@
   },
   {
     "Id": 3677,
-    "Name": "Creature's Hood",
+    "Name": "Creature\u0027s Hood",
     "CharacterId": 41,
     "OutfitId": 1604,
     "Part": "Head",
@@ -33364,7 +33364,7 @@
   },
   {
     "Id": 3708,
-    "Name": "S42'Accessory01'P01",
+    "Name": "S42\u0027Accessory01\u0027P01",
     "CharacterId": 42,
     "OutfitId": 1618,
     "Part": "Head",
@@ -33373,7 +33373,7 @@
   },
   {
     "Id": 3709,
-    "Name": "S42'Legs01'P01",
+    "Name": "S42\u0027Legs01\u0027P01",
     "CharacterId": 42,
     "OutfitId": 1619,
     "Part": "Legs",
@@ -33490,7 +33490,7 @@
   },
   {
     "Id": 3722,
-    "Name": "Drifter's Lute",
+    "Name": "Drifter\u0027s Lute",
     "CharacterId": 42,
     "OutfitId": 1632,
     "Part": "Head",
@@ -33517,7 +33517,7 @@
   },
   {
     "Id": 3725,
-    "Name": "Baermar's Mask",
+    "Name": "Baermar\u0027s Mask",
     "CharacterId": 42,
     "OutfitId": 1633,
     "Part": "Head",
@@ -33904,7 +33904,7 @@
   },
   {
     "Id": 3768,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 45,
     "OutfitId": 1649,
     "Part": "Torso",
@@ -33913,7 +33913,7 @@
   },
   {
     "Id": 3769,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 45,
     "OutfitId": 1650,
     "Part": "Torso",
@@ -34003,7 +34003,7 @@
   },
   {
     "Id": 3779,
-    "Name": "Taurie's Mask",
+    "Name": "Taurie\u0027s Mask",
     "CharacterId": 45,
     "OutfitId": 1660,
     "Part": "Head",
@@ -34048,7 +34048,7 @@
   },
   {
     "Id": 3784,
-    "Name": "S45'Legs016'01",
+    "Name": "S45\u0027Legs016\u002701",
     "CharacterId": 45,
     "OutfitId": 1662,
     "Part": "Legs",
@@ -34390,7 +34390,7 @@
   },
   {
     "Id": 3822,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 46,
     "OutfitId": 1675,
     "Part": "Torso",
@@ -34399,7 +34399,7 @@
   },
   {
     "Id": 3823,
-    "Name": "Freddy Fazbear's T-Shirt",
+    "Name": "Freddy Fazbear\u0027s T-Shirt",
     "CharacterId": 46,
     "OutfitId": 1676,
     "Part": "Torso",
@@ -34435,7 +34435,7 @@
   },
   {
     "Id": 3827,
-    "Name": "Orela's Mask",
+    "Name": "Orela\u0027s Mask",
     "CharacterId": 46,
     "OutfitId": 1680,
     "Part": "Head",
@@ -35002,7 +35002,7 @@
   },
   {
     "Id": 3890,
-    "Name": "Bomber's Gear",
+    "Name": "Bomber\u0027s Gear",
     "CharacterId": 47,
     "OutfitId": 1705,
     "Part": "Torso",
@@ -35038,7 +35038,7 @@
   },
   {
     "Id": 3894,
-    "Name": "Lawman's Hat",
+    "Name": "Lawman\u0027s Hat",
     "CharacterId": 47,
     "OutfitId": 1706,
     "Part": "Head",
@@ -35146,7 +35146,7 @@
   },
   {
     "Id": 3906,
-    "Name": "Eddie's Live Shirt",
+    "Name": "Eddie\u0027s Live Shirt",
     "CharacterId": 49,
     "OutfitId": 1713,
     "Part": "Torso",
@@ -35348,7 +35348,7 @@
     "CharacterId": 49,
     "OutfitId": 1725,
     "Part": "Head",
-    "Image": "images/cosmetics/survivors/vee boonyasak/store/cats & geckos/Pink Ears.webp",
+    "Image": "images/cosmetics/survivors/vee boonyasak/store/cats \u0026 geckos/Pink Ears.webp",
     "IsSeparable": true
   },
   {
@@ -35357,7 +35357,7 @@
     "CharacterId": 49,
     "OutfitId": 1725,
     "Part": "Torso",
-    "Image": "images/cosmetics/survivors/vee boonyasak/store/cats & geckos/Slick Beat.webp",
+    "Image": "images/cosmetics/survivors/vee boonyasak/store/cats \u0026 geckos/Slick Beat.webp",
     "IsSeparable": true
   },
   {
@@ -35366,7 +35366,7 @@
     "CharacterId": 49,
     "OutfitId": 1725,
     "Part": "Legs",
-    "Image": "images/cosmetics/survivors/vee boonyasak/store/cats & geckos/Stomping Boots.webp",
+    "Image": "images/cosmetics/survivors/vee boonyasak/store/cats \u0026 geckos/Stomping Boots.webp",
     "IsSeparable": true
   },
   {
@@ -35452,7 +35452,7 @@
   },
   {
     "Id": 3940,
-    "Name": "Girl's Not Grey",
+    "Name": "Girl\u0027s Not Grey",
     "CharacterId": 49,
     "OutfitId": 1729,
     "Part": "Legs",
@@ -35551,7 +35551,7 @@
   },
   {
     "Id": 3951,
-    "Name": "Sunbather's Bliss",
+    "Name": "Sunbather\u0027s Bliss",
     "CharacterId": 49,
     "OutfitId": 1732,
     "Part": "Torso",
@@ -35974,7 +35974,7 @@
   },
   {
     "Id": 3998,
-    "Name": "S53'Legs01'02",
+    "Name": "S53\u0027Legs01\u002702",
     "CharacterId": 53,
     "OutfitId": 1752,
     "Part": "Legs",
@@ -36028,7 +36028,7 @@
   },
   {
     "Id": 4004,
-    "Name": "S53'Head02'01",
+    "Name": "S53\u0027Head02\u002701",
     "CharacterId": 53,
     "OutfitId": 1754,
     "Part": "Head",
@@ -36082,7 +36082,7 @@
   },
   {
     "Id": 4010,
-    "Name": "Fate's Chosen",
+    "Name": "Fate\u0027s Chosen",
     "CharacterId": 54,
     "OutfitId": 1757,
     "Part": "Torso",
@@ -36091,7 +36091,7 @@
   },
   {
     "Id": 4011,
-    "Name": "Hatred's Retreat",
+    "Name": "Hatred\u0027s Retreat",
     "CharacterId": 54,
     "OutfitId": 1758,
     "Part": "Legs",
@@ -36136,7 +36136,7 @@
   },
   {
     "Id": 4016,
-    "Name": "Doubt's Retreat",
+    "Name": "Doubt\u0027s Retreat",
     "CharacterId": 54,
     "OutfitId": 1760,
     "Part": "Legs",
@@ -36163,7 +36163,7 @@
   },
   {
     "Id": 4019,
-    "Name": "Wrath's Retreat",
+    "Name": "Wrath\u0027s Retreat",
     "CharacterId": 54,
     "OutfitId": 1761,
     "Part": "Legs",
@@ -36244,7 +36244,7 @@
   },
   {
     "Id": 4028,
-    "Name": "Retribution's End",
+    "Name": "Retribution\u0027s End",
     "CharacterId": 54,
     "OutfitId": 1764,
     "Part": "Legs",
@@ -36262,7 +36262,7 @@
   },
   {
     "Id": 4030,
-    "Name": "Retribution's Fate",
+    "Name": "Retribution\u0027s Fate",
     "CharacterId": 54,
     "OutfitId": 1765,
     "Part": "Legs",
@@ -36298,7 +36298,7 @@
   },
   {
     "Id": 4034,
-    "Name": "Retribution's Downfall",
+    "Name": "Retribution\u0027s Downfall",
     "CharacterId": 54,
     "OutfitId": 1766,
     "Part": "Legs",
@@ -36307,7 +36307,7 @@
   },
   {
     "Id": 4035,
-    "Name": "Fear's Retreat",
+    "Name": "Fear\u0027s Retreat",
     "CharacterId": 54,
     "OutfitId": 1767,
     "Part": "Legs",
